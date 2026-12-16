@@ -49,6 +49,8 @@ Raw third-party data are not redistributed in this repository.
 14. `paper/scripts/prepare_human_endothelial_ahr_validation_v1.py`
 15. `paper/scripts/process_GSE201780_voom_v1.R`
 16. `paper/scripts/analyze_human_endothelial_ahr_validation_v1.py`
+17. `paper/scripts/analyze_NFKB1_siRNA_panel_v1.py`
+18. `paper/scripts/analyze_HIF1A_external_check_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -68,6 +70,12 @@ Adjust the project-root constants when running in another checkout.
 - Independent human HUVEC AHR-ligand validation is under
   `results/human_endothelial_ahr_validation_v1/`. AHR activation strongly
   induced M0 but did not suppress M1, so the selective-rescue hypothesis failed.
+- GSE27869 NFKB1 siRNA-panel validation is under `results/NFKB1_siRNA_panel_v1/`.
+  NFKB1_KD showed high rather than low M1, so NFKB1 inhibition was stopped.
+- GSE89839 HIF1A shRNA direction checking is under
+  `results/human_endothelial_ahr_validation_v1/HIF1A_external_check/`.
+- The wet-lab protocol and candidate-node decision retain ARNT as the only
+  computational candidate requiring direct endothelial validation.
 
 ## Computational environment
 

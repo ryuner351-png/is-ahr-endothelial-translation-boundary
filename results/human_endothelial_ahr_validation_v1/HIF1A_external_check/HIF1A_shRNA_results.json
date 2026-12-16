@@ -1,0 +1,35 @@
+{
+  "dataset": "GSE89839",
+  "limitation": "one biological replicate per condition; direction only, no donor-level inference",
+  "library_sizes": {
+    "NS_Nx": 24227706.0,
+    "shHIF_Nx": 25582663.0,
+    "NS_Hyp": 26324145.0,
+    "shHIF_Hyp": 40854240.0
+  },
+  "deltas": {
+    "M0_AHR_core": {
+      "hypoxia": 0.48997926986559664,
+      "normoxia": 0.917396592609959
+    },
+    "M1_endothelial_activation": {
+      "hypoxia": 1.3230174244775461,
+      "normoxia": 0.49077550915178275
+    },
+    "endothelial_content_proxy": {
+      "hypoxia": -0.5647805663748989,
+      "normoxia": -0.36130624923142984
+    },
+    "generic_ECM_EMT": {
+      "hypoxia": 0.1233485286649639,
+      "normoxia": 0.2109908310931864
+    },
+    "generic_inflammation": {
+      "hypoxia": 0.655924219557535,
+      "normoxia": 0.7570839952562853
+    }
+  },
+  "hypothesis_HIF1A_suppression_lowers_M1": false,
+  "M0_delta_hypoxia": 0.48997926986559664,
+  "M0_delta_normoxia": 0.917396592609959
+}
