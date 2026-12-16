@@ -1,0 +1,390 @@
+{
+  "analysis_id": "HUMAN_ENDOTHELIAL_AHR_ACTIVATION_VALIDATION_v1",
+  "hypothesis": "AHR ligand increases M0 and decreases M1 in both human endothelial datasets",
+  "module_availability": {
+    "GSE250196": {
+      "M0_AHR_core": {
+        "prespecified": 6,
+        "available": 6,
+        "unavailable": []
+      },
+      "M1_endothelial_activation": {
+        "prespecified": 6,
+        "available": 6,
+        "unavailable": []
+      },
+      "generic_inflammation": {
+        "prespecified": 194,
+        "available": 192,
+        "unavailable": [
+          "CCN1",
+          "RIGI"
+        ]
+      },
+      "generic_ECM_EMT": {
+        "prespecified": 198,
+        "available": 196,
+        "unavailable": [
+          "CCN1",
+          "CCN2"
+        ]
+      },
+      "endothelial_content_proxy": {
+        "prespecified": 8,
+        "available": 8,
+        "unavailable": []
+      }
+    },
+    "GSE201780": {
+      "M0_AHR_core": {
+        "prespecified": 6,
+        "available": 6,
+        "unavailable": []
+      },
+      "M1_endothelial_activation": {
+        "prespecified": 6,
+        "available": 6,
+        "unavailable": []
+      },
+      "generic_inflammation": {
+        "prespecified": 194,
+        "available": 172,
+        "unavailable": [
+          "AREG",
+          "CCL20",
+          "CCL4",
+          "CCL5",
+          "CD69",
+          "CD80",
+          "CSF2",
+          "CXCL10",
+          "EGR2",
+          "GPR183",
+          "IL12B",
+          "IL1B",
+          "KYNU",
+          "MARCKS",
+          "MSC",
+          "OLR1",
+          "PLEK",
+          "SOD2",
+          "TNC",
+          "TNF",
+          "TNFAIP6",
+          "TNFRSF9"
+        ]
+      },
+      "generic_ECM_EMT": {
+        "prespecified": 198,
+        "available": 175,
+        "unavailable": [
+          "AREG",
+          "COL11A1",
+          "COL5A3",
+          "ECM2",
+          "FAP",
+          "GAS1",
+          "GREM1",
+          "LRRC15",
+          "LUM",
+          "MMP3",
+          "MXRA5",
+          "PCOLCE2",
+          "PRRX1",
+          "PRSS2",
+          "SCG2",
+          "SFRP4",
+          "SGCD",
+          "SGCG",
+          "SLIT3",
+          "SPP1",
+          "TNC",
+          "VCAN",
+          "WNT5A"
+        ]
+      },
+      "endothelial_content_proxy": {
+        "prespecified": 8,
+        "available": 7,
+        "unavailable": [
+          "PECAM1"
+        ]
+      }
+    }
+  },
+  "effects": [
+    {
+      "control_mean": -0.754068927241904,
+      "disease_mean": 0.754068927241904,
+      "difference": 1.508137854483808,
+      "cohen_d": 4.126016742200519,
+      "cohen_d_ci95": [
+        2.9274511222780975,
+        6.969442304402419
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 9.676366976456318,
+      "welch_p_two_sided": 1.5593753760342392e-08,
+      "cohort": "GSE250196",
+      "treatment": "ITE",
+      "module": "M0_AHR_core",
+      "n_treated": 11,
+      "n_control": 11
+    },
+    {
+      "control_mean": -0.2863809144732879,
+      "disease_mean": 0.28638091447328856,
+      "difference": 0.5727618289465765,
+      "cohen_d": 0.6377260979075932,
+      "cohen_d_ci95": [
+        -0.16753317710597482,
+        1.5655517164044233
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 1.4956002700382374,
+      "welch_p_two_sided": 0.1504495380331045,
+      "cohort": "GSE250196",
+      "treatment": "ITE",
+      "module": "M1_endothelial_activation",
+      "n_treated": 11,
+      "n_control": 11
+    },
+    {
+      "control_mean": 0.06042132877357269,
+      "disease_mean": -0.060421328773571564,
+      "difference": -0.12084265754714425,
+      "cohen_d": -0.27537204818891553,
+      "cohen_d_ci95": [
+        -1.2547584533701126,
+        0.5331483542365428
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -0.6458046973200731,
+      "welch_p_two_sided": 0.5257634340088557,
+      "cohort": "GSE250196",
+      "treatment": "ITE",
+      "module": "generic_inflammation",
+      "n_treated": 11,
+      "n_control": 11
+    },
+    {
+      "control_mean": 0.1466264296402123,
+      "disease_mean": -0.14662642964021225,
+      "difference": -0.29325285928042455,
+      "cohen_d": -0.7604835561052941,
+      "cohen_d_ci95": [
+        -2.142267322081687,
+        0.04948505772386419
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -1.783492028321418,
+      "welch_p_two_sided": 0.08969374671690512,
+      "cohort": "GSE250196",
+      "treatment": "ITE",
+      "module": "generic_ECM_EMT",
+      "n_treated": 11,
+      "n_control": 11
+    },
+    {
+      "control_mean": 0.1836270186703812,
+      "disease_mean": -0.18362701867038075,
+      "difference": -0.36725403734076195,
+      "cohen_d": -0.5055559788848718,
+      "cohen_d_ci95": [
+        -1.546227358957308,
+        0.3262519686986073
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -1.185633865417282,
+      "welch_p_two_sided": 0.2497895627702219,
+      "cohort": "GSE250196",
+      "treatment": "ITE",
+      "module": "endothelial_content_proxy",
+      "n_treated": 11,
+      "n_control": 11
+    },
+    {
+      "control_mean": -0.9204554100700447,
+      "disease_mean": 0.9204554100700456,
+      "difference": 1.8409108201400903,
+      "cohen_d": 16.174186635141684,
+      "cohen_d_ci95": [
+        13.455287712427753,
+        32.05736963746701
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 25.573634533851255,
+      "welch_p_two_sided": 5.107988078026715e-08,
+      "cohort": "GSE201780",
+      "treatment": "FICZ",
+      "module": "M0_AHR_core",
+      "n_treated": 5,
+      "n_control": 5
+    },
+    {
+      "control_mean": -0.8229079973205131,
+      "disease_mean": 0.8229079973205116,
+      "difference": 1.6458159946410247,
+      "cohen_d": 4.403984897592853,
+      "cohen_d_ci95": [
+        3.5156430978105013,
+        9.673331655521848
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 6.963311528688403,
+      "welch_p_two_sided": 0.00011930972753064178,
+      "cohort": "GSE201780",
+      "treatment": "FICZ",
+      "module": "M1_endothelial_activation",
+      "n_treated": 5,
+      "n_control": 5
+    },
+    {
+      "control_mean": -0.0986454395479884,
+      "disease_mean": 0.09864543954798763,
+      "difference": 0.19729087909597604,
+      "cohen_d": 1.2133546118425655,
+      "cohen_d_ci95": [
+        0.14232054906898536,
+        3.642730358433611
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 1.9184820914460101,
+      "welch_p_two_sided": 0.09198006005864356,
+      "cohort": "GSE201780",
+      "treatment": "FICZ",
+      "module": "generic_inflammation",
+      "n_treated": 5,
+      "n_control": 5
+    },
+    {
+      "control_mean": 0.05213191471527484,
+      "disease_mean": -0.052131914715273966,
+      "difference": -0.10426382943054881,
+      "cohen_d": -0.5177872885951771,
+      "cohen_d_ci95": [
+        -2.052741632552557,
+        0.8361535102968122
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -0.8186935877218431,
+      "welch_p_two_sided": 0.43830242924623014,
+      "cohort": "GSE201780",
+      "treatment": "FICZ",
+      "module": "generic_ECM_EMT",
+      "n_treated": 5,
+      "n_control": 5
+    },
+    {
+      "control_mean": 0.4081592222251458,
+      "disease_mean": -0.40815922222514944,
+      "difference": -0.8163184444502952,
+      "cohen_d": -1.6479870248234079,
+      "cohen_d_ci95": [
+        -4.539917080628774,
+        -1.2601272523855855
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -2.6056962764232074,
+      "welch_p_two_sided": 0.057698394139400165,
+      "cohort": "GSE201780",
+      "treatment": "FICZ",
+      "module": "endothelial_content_proxy",
+      "n_treated": 5,
+      "n_control": 5
+    }
+  ],
+  "GSE250196_sex_adjusted_HC3": [
+    {
+      "outcome": "M0_AHR_core",
+      "n": 22,
+      "ITE_beta_standardized_outcome": 1.7737408133312162,
+      "HC3_se": 0.18616288069939743,
+      "HC3_t": 9.52789732661758,
+      "HC3_p": 1.6050105352039042e-21,
+      "HC3_ci95": [
+        1.4088682719021706,
+        2.138613354760262
+      ],
+      "model": "z(outcome) ~ ITE + sex_male (HC3)"
+    },
+    {
+      "outcome": "M1_endothelial_activation",
+      "n": 22,
+      "ITE_beta_standardized_outcome": 0.6197371000007588,
+      "HC3_se": 0.4568585775503805,
+      "HC3_t": 1.3565184730113045,
+      "HC3_p": 0.17493426181052363,
+      "HC3_ci95": [
+        -0.27568925802618627,
+        1.5151634580277038
+      ],
+      "model": "z(outcome) ~ ITE + sex_male (HC3)"
+    },
+    {
+      "outcome": "generic_inflammation",
+      "n": 22,
+      "ITE_beta_standardized_outcome": -0.2792755142870573,
+      "HC3_se": 0.4601938889473016,
+      "HC3_t": -0.6068648910699423,
+      "HC3_p": 0.5439405794707898,
+      "HC3_ci95": [
+        -1.1812389625291937,
+        0.6226879339550792
+      ],
+      "model": "z(outcome) ~ ITE + sex_male (HC3)"
+    },
+    {
+      "outcome": "generic_ECM_EMT",
+      "n": 22,
+      "ITE_beta_standardized_outcome": -0.723827126168435,
+      "HC3_se": 0.4132997117866634,
+      "HC3_t": -1.7513371181397275,
+      "HC3_p": 0.07988785759409113,
+      "HC3_ci95": [
+        -1.5338796760910798,
+        0.08622542375420972
+      ],
+      "model": "z(outcome) ~ ITE + sex_male (HC3)"
+    },
+    {
+      "outcome": "endothelial_content_proxy",
+      "n": 22,
+      "ITE_beta_standardized_outcome": -0.5007418625145125,
+      "HC3_se": 0.4535434570955676,
+      "HC3_t": -1.1040658941950066,
+      "HC3_p": 0.26956455461860307,
+      "HC3_ci95": [
+        -1.3896707038456122,
+        0.38818697881658726
+      ],
+      "model": "z(outcome) ~ ITE + sex_male (HC3)"
+    }
+  ],
+  "direction_summary": {
+    "M0_AHR_core": {
+      "GSE250196": 1.508137854483808,
+      "GSE201780": 1.8409108201400903
+    },
+    "M1_endothelial_activation": {
+      "GSE250196": 0.5727618289465765,
+      "GSE201780": 1.6458159946410247
+    },
+    "generic_inflammation": {
+      "GSE250196": -0.12084265754714425,
+      "GSE201780": 0.19729087909597604
+    },
+    "generic_ECM_EMT": {
+      "GSE250196": -0.29325285928042455,
+      "GSE201780": -0.10426382943054881
+    },
+    "endothelial_content_proxy": {
+      "GSE250196": -0.36725403734076195,
+      "GSE201780": -0.8163184444502952
+    }
+  },
+  "selective_M0_up_M1_down_in_both": false,
+  "controls_not_consistently_up_both": true,
+  "overall_selective_rescue_pass": false,
+  "interpretation_rule": "AHR ligand may upregulate M0 without selective M1 suppression. Failure rejects the stronger therapeutic-rescue interpretation, not acute AhR induction."
+}

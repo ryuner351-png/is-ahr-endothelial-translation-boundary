@@ -1,0 +1,11 @@
+{
+  "samples": ["DMSO_6_1", "DMSO_6_2", "DMSO_6_3", "DMSO_6_4", "DMSO_6_5", "FICZ_6_1", "FICZ_6_2", "FICZ_6_3", "FICZ_6_4", "FICZ_6_5"],
+  "groups": {
+    "DMSO": 5,
+    "FICZ": 5
+  },
+  "genes_after_filter": 19240,
+  "target_genes_in_voom": 347,
+  "missing_target_genes": ["GAS1", "ECM2", "PRRX1", "CXCL10", "SCG2", "VCAN", "GREM1", "CCL4", "TNC", "TNFAIP6", "MARCKS", "COL5A3", "PECAM1", "COL11A1", "CSF2", "IL12B", "AREG", "MXRA5", "TNFRSF9", "GPR183", "CD69", "IL1B", "LUM", "CD80", "LRRC15", "TNF", "SGCG", "SPP1", "PRSS2", "SFRP4", "FAP", "PLEK", "SGCD", "MSC", "SOD2", "MMP3", "PCOLCE2", "KYNU", "OLR1", "CCL5", "WNT5A", "SLIT3", "CCL20", "EGR2"],
+  "method": "TMM + limma-voom + lmFit + eBayes(trend=TRUE, robust=TRUE)"
+}

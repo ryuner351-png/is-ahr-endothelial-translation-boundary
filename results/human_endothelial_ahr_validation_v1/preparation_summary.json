@@ -1,0 +1,30 @@
+{
+  "target_symbol_count": 391,
+  "mapped_to_ensembl": 391,
+  "missing_ensembl_mapping": [],
+  "GSE250196_target_symbols_available": 388,
+  "GSE250196_samples": [
+    "HU01",
+    "HU02",
+    "HU03",
+    "HU04",
+    "HU05",
+    "HU06",
+    "HU07",
+    "HU08",
+    "HU11",
+    "HU12",
+    "HU17",
+    "HU18",
+    "HU19",
+    "HU20",
+    "HU21",
+    "HU22",
+    "HU23",
+    "HU24",
+    "HU25",
+    "HU26",
+    "HU27",
+    "HU28"
+  ]
+}

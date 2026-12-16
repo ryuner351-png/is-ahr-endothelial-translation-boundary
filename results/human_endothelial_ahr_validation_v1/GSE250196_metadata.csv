@@ -1,0 +1,23 @@
+sample_id,title,gsm,sex,cell type,treatment,sex_male,ITE
+HU01,"Control, Female HUVECs, Rep.01",GSM7975399,Female,Primary HUVECs,DMSO,0,0
+HU07,"Control, Female HUVECs, Rep.02",GSM7975400,Female,Primary HUVECs,DMSO,0,0
+HU11,"Control, Female HUVECs, Rep.03",GSM7975401,Female,Primary HUVECs,DMSO,0,0
+HU17,"Control, Female HUVECs, Rep.04",GSM7975402,Female,Primary HUVECs,DMSO,0,0
+HU23,"Control, Female HUVECs, Rep.05",GSM7975403,Female,Primary HUVECs,DMSO,0,0
+HU25,"Control, Female HUVECs, Rep.06",GSM7975404,Female,Primary HUVECs,DMSO,0,0
+HU03,"Control, Male HUVECs, Rep.01",GSM7975405,Male,Primary HUVECs,DMSO,1,0
+HU05,"Control, Male HUVECs, Rep.02",GSM7975406,Male,Primary HUVECs,DMSO,1,0
+HU19,"Control, Male HUVECs, Rep.03",GSM7975407,Male,Primary HUVECs,DMSO,1,0
+HU21,"Control, Male HUVECs, Rep.04",GSM7975408,Male,Primary HUVECs,DMSO,1,0
+HU27,"Control, Male HUVECs, Rep.05",GSM7975409,Male,Primary HUVECs,DMSO,1,0
+HU02,"ITE treated, Female HUVECs, Rep.01",GSM7975410,Female,Primary HUVECs,ITE,0,1
+HU08,"ITE treated, Female HUVECs, Rep.02",GSM7975411,Female,Primary HUVECs,ITE,0,1
+HU12,"ITE treated, Female HUVECs, Rep.03",GSM7975412,Female,Primary HUVECs,ITE,0,1
+HU18,"ITE treated, Female HUVECs, Rep.04",GSM7975413,Female,Primary HUVECs,ITE,0,1
+HU24,"ITE treated, Female HUVECs, Rep.05",GSM7975414,Female,Primary HUVECs,ITE,0,1
+HU26,"ITE treated, Female HUVECs, Rep.06",GSM7975415,Female,Primary HUVECs,ITE,0,1
+HU04,"ITE treated, Male HUVECs, Rep.01",GSM7975416,Male,Primary HUVECs,ITE,1,1
+HU06,"ITE treated, Male HUVECs, Rep.02",GSM7975417,Male,Primary HUVECs,ITE,1,1
+HU20,"ITE treated, Male HUVECs, Rep.03",GSM7975418,Male,Primary HUVECs,ITE,1,1
+HU22,"ITE treated, Male HUVECs, Rep.04",GSM7975419,Male,Primary HUVECs,ITE,1,1
+HU28,"ITE treated, Male HUVECs, Rep.05",GSM7975420,Male,Primary HUVECs,ITE,1,1

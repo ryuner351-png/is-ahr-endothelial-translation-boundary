@@ -46,6 +46,9 @@ Raw third-party data are not redistributed in this repository.
 11. `scripts/virtual_perturbation_model_v1.py`
 12. `paper/scripts/lincs_l1000_reversal_screen_v1.py`
 13. `paper/scripts/gene_perturbation_reversal_screen_v1.py`
+14. `paper/scripts/prepare_human_endothelial_ahr_validation_v1.py`
+15. `paper/scripts/process_GSE201780_voom_v1.R`
+16. `paper/scripts/analyze_human_endothelial_ahr_validation_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -62,6 +65,9 @@ Adjust the project-root constants when running in another checkout.
 - All negative, opposing, and null results are retained in aggregate tables.
 - Phase A exploratory perturbation and drug reversal results are under
   `results/virtual_perturbation_v1/`. No candidate passed the docking gate.
+- Independent human HUVEC AHR-ligand validation is under
+  `results/human_endothelial_ahr_validation_v1/`. AHR activation strongly
+  induced M0 but did not suppress M1, so the selective-rescue hypothesis failed.
 
 ## Computational environment
 
