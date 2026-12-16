@@ -1,0 +1,34 @@
+name: Fetch GSE209781 raw archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Download and verify public GEO archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p artifact
+          curl -4 -L --fail --retry 20 --retry-all-errors --retry-delay 5 \
+            -o artifact/GSE209781_RAW.tar \
+            https://ftp.ncbi.nlm.nih.gov/geo/series/GSE209nnn/GSE209781/suppl/GSE209781_RAW.tar
+          bytes="$(stat -c %s artifact/GSE209781_RAW.tar)"
+          test "$bytes" -eq 995747840
+          sha256sum artifact/GSE209781_RAW.tar | tee artifact/SHA256SUMS.txt
+
+      - name: Upload temporary transfer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gse209781-raw
+          path: |
+            artifact/GSE209781_RAW.tar
+            artifact/SHA256SUMS.txt
+          retention-days: 1
+          compression-level: 0
