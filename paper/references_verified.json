@@ -1637,5 +1637,236 @@
     "pages": "440",
     "doi_title_similarity": 1.0,
     "verified": true
+  },
+  {
+    "number": 47,
+    "pmid": "29724730",
+    "doi": "10.1136/annrheumdis-2017-212935",
+    "crossref_title": "Metabolic pathways and immunometabolism in rare kidney diseases",
+    "crossref_container": "Annals of the Rheumatic Diseases",
+    "crossref_issued": [
+      [
+        2018,
+        8
+      ]
+    ],
+    "title": "Metabolic pathways and immunometabolism in rare kidney diseases.",
+    "publisher_title": "Metabolic pathways and immunometabolism in rare kidney diseases.",
+    "authors": [
+      "Grayson PC",
+      "Eddy S",
+      "Taroni JN",
+      "Lightfoot YL",
+      "Mariani L",
+      "Parikh H",
+      "Lindenmeyer MT",
+      "Ju W",
+      "Greene CS",
+      "Godfrey B",
+      "Cohen CD",
+      "Krischer J",
+      "Kretzler M",
+      "Merkel PA",
+      "Vasculitis Clinical Research Consortium, the European Renal cDNA Bank cohort, and the Nephrotic Syndrome Study Network"
+    ],
+    "journal": "Annals of the rheumatic diseases",
+    "pubdate": "2018 Aug",
+    "volume": "77",
+    "issue": "8",
+    "pages": "1226-1233",
+    "doi_title_similarity": 1.0,
+    "verified": true
+  },
+  {
+    "number": 48,
+    "pmid": "39907700",
+    "doi": "10.1152/ajpcell.00849.2024",
+    "crossref_title": "An endogenous aryl hydrocarbon receptor ligand dysregulates endothelial functions, transcriptome, and phosphoproteome",
+    "crossref_container": "American Journal of Physiology-Cell Physiology",
+    "crossref_issued": [
+      [
+        2025,
+        3
+      ]
+    ],
+    "title": "An endogenous aryl hydrocarbon receptor ligand dysregulates endothelial functions, transcriptome, and phosphoproteome.",
+    "publisher_title": "An endogenous aryl hydrocarbon receptor ligand dysregulates endothelial functions, transcriptome, and phosphoproteome.",
+    "authors": [
+      "Zhao YJ",
+      "Zhang SY",
+      "Wei YY",
+      "Li HH",
+      "Lei W",
+      "Wang K",
+      "Kumar S",
+      "Zhou C",
+      "Zheng J"
+    ],
+    "journal": "American journal of physiology. Cell physiology",
+    "pubdate": "2025 Mar 1",
+    "volume": "328",
+    "issue": "3",
+    "pages": "C954-C966",
+    "doi_title_similarity": 1.0,
+    "verified": true
+  },
+  {
+    "number": 49,
+    "pmid": "37586410",
+    "doi": "10.1038/s41586-023-06508-4",
+    "crossref_title": "Endothelial sensing of AHR ligands regulates intestinal homeostasis",
+    "crossref_container": "Nature",
+    "crossref_issued": [
+      [
+        2023,
+        8,
+        16
+      ]
+    ],
+    "title": "Endothelial sensing of AHR ligands regulates intestinal homeostasis.",
+    "publisher_title": "Endothelial sensing of AHR ligands regulates intestinal homeostasis.",
+    "authors": [
+      "Wiggins BG",
+      "Wang YF",
+      "Burke A",
+      "Grunberg N",
+      "Vlachaki Walker JM",
+      "Dore M",
+      "Chahrour C",
+      "Pennycook BR",
+      "Sanchez-Garrido J",
+      "Vernia S",
+      "Barr AR",
+      "Frankel G",
+      "Birdsey GM",
+      "Randi AM",
+      "Schiering C"
+    ],
+    "journal": "Nature",
+    "pubdate": "2023 Sep",
+    "volume": "621",
+    "issue": "7980",
+    "pages": "821-829",
+    "doi_title_similarity": 1.0,
+    "verified": true
+  },
+  {
+    "number": 50,
+    "pmid": "22121215",
+    "doi": "10.1093/nar/gkr902",
+    "crossref_title": "Gene network inference and visualization tools for biologists: application to new human transcriptome datasets",
+    "crossref_container": "Nucleic Acids Research",
+    "crossref_issued": [
+      [
+        2011,
+        11,
+        24
+      ]
+    ],
+    "title": "Gene network inference and visualization tools for biologists: application to new human transcriptome datasets.",
+    "publisher_title": "Gene network inference and visualization tools for biologists: application to new human transcriptome datasets.",
+    "authors": [
+      "Hurley D",
+      "Araki H",
+      "Tamada Y",
+      "Dunmore B",
+      "Sanders D",
+      "Humphreys S",
+      "Affara M",
+      "Imoto S",
+      "Yasuda K",
+      "Tomiyasu Y",
+      "Tashiro K",
+      "Savoie C",
+      "Cho V",
+      "Smith S",
+      "Kuhara S",
+      "Miyano S",
+      "Charnock-Jones DS",
+      "Crampin EJ",
+      "Print CG"
+    ],
+    "journal": "Nucleic acids research",
+    "pubdate": "2012 Mar",
+    "volume": "40",
+    "issue": "6",
+    "pages": "2377-98",
+    "doi_title_similarity": 1.0,
+    "verified": true
+  },
+  {
+    "number": 51,
+    "pmid": "29059365",
+    "doi": "10.1093/nar/gkx951",
+    "crossref_title": "The SIN3A histone deacetylase complex is required for a complete transcriptional response to hypoxia",
+    "crossref_container": "Nucleic Acids Research",
+    "crossref_issued": [
+      [
+        2017,
+        10,
+        20
+      ]
+    ],
+    "title": "The SIN3A histone deacetylase complex is required for a complete transcriptional response to hypoxia.",
+    "publisher_title": "The SIN3A histone deacetylase complex is required for a complete transcriptional response to hypoxia.",
+    "authors": [
+      "Tiana M",
+      "Acosta-Iborra B",
+      "Puente-Santamaría L",
+      "Hernansanz-Agustin P",
+      "Worsley-Hunt R",
+      "Masson N",
+      "García-Rio F",
+      "Mole D",
+      "Ratcliffe P",
+      "Wasserman WW",
+      "Jimenez B",
+      "Del Peso L"
+    ],
+    "journal": "Nucleic acids research",
+    "pubdate": "2018 Jan 9",
+    "volume": "46",
+    "issue": "1",
+    "pages": "120-133",
+    "doi_title_similarity": 1.0,
+    "verified": true
+  },
+  {
+    "number": 52,
+    "pmid": "39571905",
+    "doi": "10.1016/j.kint.2024.10.026",
+    "crossref_title": "TRAIL induces podocyte PANoptosis via death receptor 5 in diabetic kidney disease",
+    "crossref_container": "Kidney International",
+    "crossref_issued": [
+      [
+        2025,
+        2
+      ]
+    ],
+    "title": "TRAIL induces podocyte PANoptosis via death receptor 5 in diabetic kidney disease.",
+    "publisher_title": "TRAIL induces podocyte PANoptosis via death receptor 5 in diabetic kidney disease.",
+    "authors": [
+      "Lv Z",
+      "Hu J",
+      "Su H",
+      "Yu Q",
+      "Lang Y",
+      "Yang M",
+      "Fan X",
+      "Liu Y",
+      "Liu B",
+      "Zhao Y",
+      "Wang C",
+      "Lu S",
+      "Shen N",
+      "Wang R"
+    ],
+    "journal": "Kidney international",
+    "pubdate": "2025 Feb",
+    "volume": "107",
+    "issue": "2",
+    "pages": "317-331",
+    "doi_title_similarity": 1.0,
+    "verified": true
   }
 ]

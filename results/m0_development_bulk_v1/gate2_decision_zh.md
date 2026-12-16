@@ -19,10 +19,15 @@
 - 合并效应 `d≥0.30`；
 - 合并 95% CI 不含零且 `P<0.05`。
 
-M0 在 GSE116250 的 DCM/ICM 分层中，DCM 为 `d=−0.420`
-（95% CI `−0.662` 至 `−0.179`，`P=0.0013`），ICM 为
-`d=+0.029`（95% CI `−0.234` 至 `0.293`，`P=0.829`）。这是反向且病因异质的
+M0 在 GSE116250 的 DCM/ICM 分层中，DCM 为 `d=−0.342`
+（95% CI `−1.085` 至 `0.172`，`P=0.236`），ICM 为
+`d=+0.155`（95% CI `−0.612` 至 `1.017`，`P=0.693`）。这是反向且病因异质的
 结果，不能翻转方向后宣称为阳性。
+
+> **2026-12-17 correction:** The previous version of this historical memo
+> accidentally repeated the GSE57338 subtype values under the GSE116250
+> label. The values above were recomputed directly from frozen GSE116250
+> donor scores. See `results/gse116250_subtype_correction_v1/`.
 
 ## 次要 activation 轴
 

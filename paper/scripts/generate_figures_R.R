@@ -1,6 +1,12 @@
+task_lib <- Sys.getenv("R_TASK_LIBS")
+if (nzchar(task_lib)) {
+  .libPaths(c(task_lib, .libPaths()))
+}
+
 suppressPackageStartupMessages({
   library(ggplot2)
   library(patchwork)
+  library(ggrepel)
 })
 
 project <- "C:/Users/yunar/Desktop/1214/IS_endothelial_program"
@@ -22,10 +28,10 @@ theme_pub <- theme_classic(base_family = "Times New Roman", base_size = 10) +
 
 # Figure 1: technical roadmap
 boxes <- data.frame(
-  xmin = c(1, 5, 1, 5, 1, 5, 1, 5),
-  xmax = c(4.1, 8.1, 4.1, 8.1, 4.1, 8.1, 4.1, 8.1),
-  ymin = c(8.0, 8.0, 5.3, 5.3, 2.6, 2.6, 0.2, 0.2),
-  ymax = c(9.4, 9.4, 6.7, 6.7, 4.0, 4.0, 1.6, 1.6),
+  xmin = rep(c(1, 5), 5),
+  xmax = rep(c(4, 8), 5),
+  ymin = rep(c(8.4, 6.4, 4.4, 2.4, 0.4), each = 2),
+  ymax = rep(c(9.6, 7.6, 5.6, 3.6, 1.6), each = 2),
   label = c(
     "GSE34259 raw Agilent scans\n7 IS vs 7 KCl HUVEC",
     "Perturbation-only module freeze\nM0 AHR core | M1 activation",
@@ -34,26 +40,31 @@ boxes <- data.frame(
     "Post-development hypothesis\nDCM-specific AHR suppression",
     "Locked validation outcome\nspecificity and direction failed",
     "Kidney endothelial snRNA\nGSE195460 donor pseudobulk",
-    "Exploratory interpretation\nsubmodule decoupling only"
+    "Independent kidney contexts\nGSE209781 endothelium + GSE273763 bulk",
+    "External human endothelial checks\nAHR ligands | NFKB1 | HIF1A | ARNT",
+    "Translational boundary\ncontext-dependent submodule structure"
   ),
-  fill = c("#D9E8F5", "#D9E8F5", "#E2EED8", "#F5DFDD", "#FFF1CC", "#F5DFDD", "#E9E1F4", "#E9E1F4")
+  fill = c(
+    "#D9E8F5", "#D9E8F5", "#E2EED8", "#F5DFDD", "#FFF1CC",
+    "#F5DFDD", "#E9E1F4", "#E9E1F4", "#F3E5D8", "#DDECEF"
+  )
 )
 arrows <- data.frame(
-  x = c(4.55, 2.55, 4.55, 6.55, 4.55, 2.55, 4.55, 6.55),
-  y = c(8.7, 8.0, 6.0, 6.0, 3.3, 2.6, 0.9, 3.3),
-  xend = c(5.0, 2.55, 5.0, 6.55, 5.0, 2.55, 5.0, 6.55),
-  yend = c(8.7, 6.7, 6.0, 4.0, 3.3, 1.6, 0.9, 1.6)
+  x = c(4.0, 6.5, 4.0, 6.5, 4.0, 6.5, 4.0, 6.5, 4.0),
+  y = c(9.0, 8.4, 7.0, 6.4, 5.0, 4.4, 3.0, 2.4, 1.0),
+  xend = c(5.0, 2.5, 5.0, 2.5, 5.0, 2.5, 5.0, 2.5, 5.0),
+  yend = c(9.0, 7.6, 7.0, 5.6, 5.0, 3.6, 3.0, 1.6, 1.0)
 )
 p1 <- ggplot() +
   geom_rect(data = boxes, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = fill), colour = "black", linewidth = 0.45) +
   geom_text(data = boxes, aes(x = (xmin + xmax) / 2, y = (ymin + ymax) / 2, label = label), family = "Times New Roman", colour = "black", size = 3.1, lineheight = 0.95) +
   geom_segment(data = arrows, aes(x = x, y = y, xend = xend, yend = yend), arrow = arrow(length = unit(0.12, "inches")), colour = "black", linewidth = 0.45) +
   scale_fill_identity() +
-  coord_cartesian(xlim = c(0.5, 8.6), ylim = c(0, 9.8), clip = "off") +
+  coord_cartesian(xlim = c(0.5, 8.5), ylim = c(0.2, 10.0), clip = "off") +
   labs(title = "Protocol-locked analytical workflow and translational boundaries") +
   theme_void(base_family = "Times New Roman") +
   theme(plot.title = element_text(face = "bold", colour = "black", size = 13, hjust = 0.5))
-ggsave(file.path(outdir, "Figure1_study_flow_R.png"), p1, width = 8.2, height = 6.0, dpi = 300, bg = "white")
+ggsave(file.path(outdir, "Figure1_study_flow_R.png"), p1, width = 9.0, height = 7.4, dpi = 300, bg = "white")
 
 # Figure 2: perturbation evidence
 markers <- read.csv(file.path(project, "results", "gse34259_raw_agilent_v1", "GSE34259_canonical_marker_results.csv"), check.names = FALSE)
@@ -73,15 +84,33 @@ p2a <- ggplot(markers, aes(x = log2FC, y = gene, fill = module_label)) +
   scale_fill_manual(values = c("M0 AHR core" = "#5C84B2", "M1 activation" = "#D58A84")) +
   labs(x = expression(IS~vs~KCl~log[2]~fold~change), y = NULL, fill = "Frozen module", title = "Primary perturbation effect") +
   theme_pub + theme(legend.position = "bottom")
-p2b <- ggplot(markers, aes(x = log2FC, y = no_quantile_log2FC, shape = module_label)) +
+p2b <- ggplot(markers, aes(x = log2FC, y = no_quantile_log2FC, shape = module_label, fill = module_label)) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, linewidth = 0.35) +
-  geom_point(size = 2.5, colour = "black", fill = "white", stroke = 0.6) +
-  geom_text(aes(label = gene), family = "Times New Roman", size = 2.6, colour = "black", nudge_y = 0.22, check_overlap = TRUE) +
-  scale_shape_manual(values = c("M0 AHR core" = 21, "M1 activation" = 24)) +
-  labs(x = "Quantile-normalized log2FC", y = "No-quantile sensitivity log2FC", shape = "Frozen module", title = "Technical sensitivity") +
+  geom_point(size = 2.8, colour = "black", stroke = 0.5) +
+  geom_label_repel(
+    aes(label = gene),
+    family = "Times New Roman",
+    size = 2.4,
+    colour = "black",
+    fill = "white",
+    label.size = 0.12,
+    label.padding = 0.1,
+    box.padding = 0.75,
+    point.padding = 0.35,
+    force = 10,
+    min.segment.length = 0,
+    max.overlaps = Inf,
+    max.time = 5,
+    max.iter = 10000,
+    seed = 20261216
+  ) +
+  scale_shape_manual(values = c("M0 AHR core" = 21, "M1 activation" = 22), guide = "none") +
+  scale_fill_manual(values = c("M0 AHR core" = "#5C84B2", "M1 activation" = "#D58A84"), name = "Frozen module") +
+  labs(x = "Quantile-normalized log2FC", y = "No-quantile sensitivity log2FC", fill = "Frozen module", title = "Technical sensitivity") +
+  guides(fill = guide_legend(override.aes = list(shape = c(21, 22), fill = c("#5C84B2", "#D58A84"), colour = "black"))) +
   theme_pub + theme(legend.position = "bottom")
 p2 <- (p2a | p2b) + plot_annotation(tag_levels = "A")
-ggsave(file.path(outdir, "Figure2_perturbation_modules_R.png"), p2, width = 9.2, height = 5.0, dpi = 300, bg = "white")
+ggsave(file.path(outdir, "Figure2_perturbation_modules_R.png"), p2, width = 9.6, height = 5.6, dpi = 300, bg = "white")
 
 # Figure 3: heart development and validation
 dev_all <- read.csv(file.path(project, "results", "m0_development_bulk_v1", "development_effect_sizes_v1.csv"), check.names = FALSE)
@@ -93,13 +122,27 @@ p3a <- ggplot(dev, aes(x = cohen_d, y = cohort2, shape = module)) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
   geom_point(size = 3.2, colour = "black", fill = "white", stroke = 0.9) +
   scale_shape_manual(values = c("M0 AHR" = 21, "M1 activation" = 22)) +
+  scale_x_continuous(limits = c(-0.5, 0.55), breaks = c(-0.4, -0.2, 0, 0.2, 0.4)) +
   labs(x = "Cohen's d (HF minus NF)", y = NULL, shape = "Module", title = "Development cohorts") +
   theme_pub + theme(legend.position = "bottom")
 
 val <- read.csv(file.path(project, "results", "dcm_ahr_suppression_validation_v1", "validation_effect_sizes_v1.csv"), check.names = FALSE)
 val_m0 <- subset(val, outcome == "M0_AHR_core" & as.character(estimable) == "True")
-heat <- subset(dev_all, outcome == "M0_AHR_core" & cohort == "GSE57338")[, c("contrast", "cohen_d")]
-heat$label <- c("GSE57338 HF vs NF", "GSE57338 DCM vs NF", "GSE57338 ICM vs NF")
+heat <- subset(
+  dev_all,
+  outcome == "M0_AHR_core" &
+    cohort %in% c("GSE116250", "GSE57338") &
+    contrast %in% c("DCM_vs_NF", "ICM_vs_NF")
+)[, c("cohort", "contrast", "cohen_d")]
+heat_corrected <- read.csv(
+  file.path(project, "results", "gse116250_subtype_correction_v1", "GSE116250_subtype_effects_v1.csv"),
+  check.names = FALSE
+)[, c("cohort", "contrast", "cohen_d")]
+heat <- rbind(heat, heat_corrected)
+heat$label <- paste(
+  heat$cohort,
+  ifelse(heat$contrast == "DCM_vs_NF", "DCM vs NF", "ICM vs NF")
+)
 heat$d <- heat$cohen_d
 val_labels <- c(
   DCM_vs_Control = "GSE55296 DCM vs control",
@@ -154,10 +197,12 @@ p4b <- ggplot(comp, aes(x = module, y = lineage, fill = cohen_d)) +
 
 bulk <- read.csv(file.path(project, "results", "module_decoupling_v1", "bulk_effect_sizes_v1.csv"), check.names = FALSE)
 keep <- c(
-  GSE30528_glomerulus_GPL571 = "GSE30528 glomerulus",
-  GSE104948_glomerulus_GPL22945 = "GSE104948 glomerulus 1",
-  GSE104948_glomerulus_GPL24120 = "GSE104948 glomerulus 2",
-  GSE142025_whole_kidney = "GSE142025 advanced kidney"
+  GSE30528_glomerulus_GPL571 = "GSE30528 glomerulus (GPL571)",
+  GSE104948_glomerulus_GPL22945 = "GSE104948 glomerulus (GPL22945)",
+  GSE104948_glomerulus_GPL24120 = "GSE104948 glomerulus (GPL24120)",
+  GSE104954_tubule_GPL22945 = "GSE104954 tubule (GPL22945)",
+  GSE104954_tubule_GPL24120 = "GSE104954 tubule (GPL24120)",
+  GSE142025_whole_kidney = "GSE142025 whole kidney"
 )
 bb <- subset(bulk, context_id %in% names(keep) & case_label %in% c("DKD", "Advanced_DKD") & outcome %in% c("AHR_core", "endothelial_activation", "metabolic_ER_stress_reprogramming"))
 bb$context <- unname(keep[bb$context_id])
@@ -218,10 +263,17 @@ p5a <- ggplot(ahr, aes(x = cohen_d, y = label, fill = module_label)) +
 
 nf <- read.csv(file.path(project, "results", "NFKB1_siRNA_panel_v1", "candidate_node_panel_effects.csv"), check.names = FALSE)
 nf <- subset(nf, perturbation == "NFKB1_KD")
+nf$module_label <- c(
+  M0_AHR_core = "M0 (AHR core)",
+  M1_endothelial_activation = "M1 (endothelial activation)",
+  generic_inflammation = "Generic inflammation",
+  generic_ECM_EMT = "Generic ECM/EMT",
+  endothelial_content_proxy = "Endothelial content proxy"
+)[nf$module]
 nf$module <- factor(nf$module, levels = nf$module[order(nf$percentile)])
-p5b <- ggplot(nf, aes(x = percentile, y = module)) +
+p5b <- ggplot(nf, aes(x = percentile, y = module_label)) +
   geom_vline(xintercept = 5, linetype = 2, colour = "black", linewidth = 0.4) +
-  geom_segment(aes(x = 0, xend = percentile, y = module, yend = module), colour = "grey45", linewidth = 0.8) +
+  geom_segment(aes(x = 0, xend = percentile, y = module_label, yend = module_label), colour = "grey45", linewidth = 0.8) +
   geom_point(size = 3.0, shape = 21, fill = "black", colour = "black") +
   labs(x = "Percentile among random siRNA background", y = NULL, title = "NFKB1 knockdown") +
   theme_pub

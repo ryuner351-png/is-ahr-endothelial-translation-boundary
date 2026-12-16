@@ -62,6 +62,7 @@ Raw third-party data are not redistributed in this repository.
 23. `scripts/integrate_label_gse209781_v1.py`
 24. `scripts/label_gse209781_from_work_v1.py`
 25. `scripts/score_gse209781_independent_replication_v1.py`
+26. `scripts/analyze_gse116250_subtype_correction_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -76,6 +77,9 @@ Adjust the project-root constants when running in another checkout.
 - A DCM-specific hypothesis formed afterward is labelled post-development.
 - Kidney composite and submodule results are reported separately.
 - All negative, opposing, and null results are retained in aggregate tables.
+- GSE116250 subtype effects are recomputed from frozen donor scores under
+  `results/gse116250_subtype_correction_v1/`. This corrects a historical memo
+  that accidentally repeated GSE57338 subtype numbers under a GSE116250 label.
 - Phase A exploratory perturbation and drug reversal results are under
   `results/virtual_perturbation_v1/`. No candidate passed the docking gate.
 - Independent human HUVEC AHR-ligand validation is under

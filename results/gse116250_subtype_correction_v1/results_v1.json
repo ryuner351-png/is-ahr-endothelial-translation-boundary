@@ -1,0 +1,32 @@
+{
+  "analysis_id": "GSE116250_SUBTYPE_CORRECTION_v1",
+  "reason": "Recompute subtype effects directly from frozen donor scores; historical gate summary contained GSE57338 values under a GSE116250 label.",
+  "input": "results\\m0_development_bulk_v1\\development_sample_scores_v1.csv",
+  "seed": 20261216,
+  "results": [
+    {
+      "cohort": "GSE116250",
+      "outcome": "M0_AHR_core",
+      "contrast": "DCM_vs_NF",
+      "n_disease": 37,
+      "n_control": 14,
+      "welch_p_two_sided": 0.2361665788237181,
+      "difference_disease_minus_control": -0.1537989827887666,
+      "cohen_d": -0.34203051100728754,
+      "cohen_d_ci95_low": -1.085340206456371,
+      "cohen_d_ci95_high": 0.1724604262941685
+    },
+    {
+      "cohort": "GSE116250",
+      "outcome": "M0_AHR_core",
+      "contrast": "ICM_vs_NF",
+      "n_disease": 13,
+      "n_control": 14,
+      "welch_p_two_sided": 0.6931185173182849,
+      "difference_disease_minus_control": 0.06540910421701712,
+      "cohen_d": 0.15515957780615885,
+      "cohen_d_ci95_low": -0.6118191988310491,
+      "cohen_d_ci95_high": 1.0171499805949795
+    }
+  ]
+}
