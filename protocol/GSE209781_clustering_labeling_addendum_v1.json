@@ -1,0 +1,36 @@
+{
+  "addendum_id": "GSE209781_CLUSTERING_LABELING_ADDENDUM_v1",
+  "date": "2026-12-16",
+  "frozen_before_module_scoring": true,
+  "reason": "The downloaded matrices are unfiltered Cell Ranger 4 matrices; protocol v1 specified marker-based labeling but did not specify numerical clustering and cluster-label thresholds.",
+  "cell_filter": {
+    "minimum_counts": 500,
+    "minimum_genes": 200,
+    "maximum_mt_fraction": 0.20
+  },
+  "integration": {
+    "normalization": "library_size_to_10000_then_log1p",
+    "highly_variable_genes": 3000,
+    "hvg_batch_key": "sample_id",
+    "scale_max_value": 10,
+    "pca_components": 50,
+    "harmony_batch_key": "sample_id",
+    "neighbor_count": 15,
+    "leiden_resolution": 0.8,
+    "leiden_random_state": 0
+  },
+  "endothelial_cluster_rule": {
+    "positive_markers": ["PECAM1", "VWF", "KDR", "EMCN", "CLDN5", "CDH5", "TEK", "FLT1"],
+    "negative_markers": ["PTPRC", "EPCAM", "LRP2", "SLC34A1", "PDGFRB", "ACTA2", "COL1A1"],
+    "require_mean_positive_detection_gt_mean_negative_detection": true,
+    "minimum_positive_markers_at_25_percent": 4,
+    "require_one_core_marker_at_40_percent": ["PECAM1", "VWF", "KDR"],
+    "maximum_negative_marker_detection_percent": 39.999999
+  },
+  "sealing_order": [
+    "write cluster marker table",
+    "write cellular endothelial labels",
+    "only then calculate frozen module scores"
+  ],
+  "no_result_dependent_changes": true
+}

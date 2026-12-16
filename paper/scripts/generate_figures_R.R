@@ -179,8 +179,29 @@ p4c <- ggplot(bb, aes(x = module, y = context, fill = cohen_d)) +
   labs(x = NULL, y = NULL, fill = "Cohen's d", title = "External kidney tissue contexts") +
   theme_pub
 
-p4 <- (p4a | (p4b / p4c)) + plot_layout(widths = c(1, 1.25)) + plot_annotation(tag_levels = "A")
-ggsave(file.path(outdir, "Figure4_kidney_submodules_R.png"), p4, width = 9.4, height = 5.2, dpi = 300, bg = "white")
+rep4 <- read.csv(file.path(project, "results", "GSE209781_independent_replication_v1", "donor_endothelial_module_effects_v1.csv"), check.names = FALSE)
+rep4 <- subset(rep4, module %in% c("M0_AHR_core", "M1_endothelial_activation", "paired_decoupling_activation_minus_AHR"))
+rep4$label <- c(
+  M0_AHR_core = "AHR core",
+  M1_endothelial_activation = "Activation",
+  paired_decoupling_activation_minus_AHR = "Activation - AHR"
+)[rep4$module]
+rep4$label <- factor(rep4$label, levels = c("Activation - AHR", "Activation", "AHR core"))
+p4d <- ggplot(rep4, aes(x = hedges_g, y = label, fill = hedges_g)) +
+  geom_col(width = 0.58, colour = "black", linewidth = 0.25) +
+  geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
+  scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0) +
+  labs(
+    x = "Hedges' g (DKD minus control)",
+    y = NULL,
+    title = "GSE209781 independent endothelial replication (3 vs 3)"
+  ) +
+  theme_pub + theme(legend.position = "none")
+
+p4 <- ((p4a | (p4b / p4c)) / p4d) +
+  plot_layout(widths = c(1, 1.25), heights = c(2.4, 1)) +
+  plot_annotation(tag_levels = "A")
+ggsave(file.path(outdir, "Figure4_kidney_submodules_R.png"), p4, width = 9.4, height = 7.4, dpi = 300, bg = "white")
 
 # Figure 5: external human endothelial candidate-node checks
 ahr <- read.csv(file.path(project, "results", "human_endothelial_ahr_validation_v1", "AHR_ligand_module_effects.csv"), check.names = FALSE)

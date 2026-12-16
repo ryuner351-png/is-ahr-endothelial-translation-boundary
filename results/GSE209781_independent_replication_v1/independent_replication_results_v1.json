@@ -1,0 +1,2676 @@
+{
+  "analysis_id": "GSE209781_INDEPENDENT_ENDOTHELIAL_REPLICATION_v1",
+  "unit": "donor endothelial pseudobulk",
+  "n_donors": 6,
+  "module_definition_source": "protocol/m0_m1_freeze_v1.json",
+  "gene_standardization": "within cohort across six donors",
+  "primary_interpretation": "two-axis replication",
+  "effects": [
+    {
+      "module": "M0_AHR_core",
+      "expected_direction": "lower",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.031735710166767676,
+      "dkd_mean": -0.031735710166767905,
+      "mean_difference_dkd_minus_control": -0.06347142033353559,
+      "welch_ci95_low": -1.7781588069170298,
+      "welch_ci95_high": 1.6512159662499586,
+      "welch_df": 2.056381965604286,
+      "welch_p_two_sided": 0.8905953749961707,
+      "cohens_d": -0.12668435267977673,
+      "hedges_g": -0.10134748214382139,
+      "exact_directional_p": 0.5,
+      "exact_two_sided_p": 1.0,
+      "direction_matches": true
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "expected_direction": "higher",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.2682535573466746,
+      "dkd_mean": 0.2682535573466744,
+      "mean_difference_dkd_minus_control": 0.536507114693349,
+      "welch_ci95_low": -1.4711575067102545,
+      "welch_ci95_high": 2.5441717360969522,
+      "welch_df": 3.9105311964969123,
+      "welch_p_two_sided": 0.4965591194992524,
+      "cohens_d": 0.6113033840366728,
+      "hedges_g": 0.4890427072293383,
+      "exact_directional_p": 0.25,
+      "exact_two_sided_p": 0.5,
+      "direction_matches": true
+    },
+    {
+      "module": "paired_decoupling_activation_minus_AHR",
+      "expected_direction": "higher",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.29998926751344224,
+      "dkd_mean": 0.2999892675134423,
+      "mean_difference_dkd_minus_control": 0.5999785350268845,
+      "welch_ci95_low": -1.0000721779077517,
+      "welch_ci95_high": 2.2000292479615204,
+      "welch_df": 2.8519020332005214,
+      "welch_p_two_sided": 0.3106980289574728,
+      "cohens_d": 1.0036146519507858,
+      "hedges_g": 0.8028917215606287,
+      "exact_directional_p": 0.2,
+      "exact_two_sided_p": 0.4,
+      "direction_matches": true
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "expected_direction": null,
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.11692810548005882,
+      "dkd_mean": -0.11692810548005957,
+      "mean_difference_dkd_minus_control": -0.23385621096011838,
+      "welch_ci95_low": -1.748010453830454,
+      "welch_ci95_high": 1.2802980319102173,
+      "welch_df": 2.9456830187988476,
+      "welch_p_two_sided": 0.6541069697914059,
+      "cohens_d": -0.4055422892652011,
+      "hedges_g": -0.32443383141216087,
+      "exact_directional_p": null,
+      "exact_two_sided_p": 0.7,
+      "direction_matches": null
+    },
+    {
+      "module": "generic_inflammation",
+      "expected_direction": null,
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.022120212135120082,
+      "dkd_mean": 0.02212021213511987,
+      "mean_difference_dkd_minus_control": 0.044240424270239956,
+      "welch_ci95_low": -1.4198071417838833,
+      "welch_ci95_high": 1.5082879903243631,
+      "welch_df": 3.5581484932735687,
+      "welch_p_two_sided": 0.9344755275629985,
+      "cohens_d": 0.07199156498032647,
+      "hedges_g": 0.05759325198426118,
+      "exact_directional_p": null,
+      "exact_two_sided_p": 0.9,
+      "direction_matches": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "expected_direction": null,
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.1034059216775622,
+      "dkd_mean": -0.10340592167756228,
+      "mean_difference_dkd_minus_control": -0.20681184335512448,
+      "welch_ci95_low": -0.7288630709599851,
+      "welch_ci95_high": 0.3152393842497362,
+      "welch_df": 3.1076810966479598,
+      "welch_p_two_sided": 0.30153730037752097,
+      "cohens_d": -1.00949778829717,
+      "hedges_g": -0.8075982306377361,
+      "exact_directional_p": null,
+      "exact_two_sided_p": 0.4,
+      "direction_matches": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "expected_direction": null,
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.4533063432979636,
+      "dkd_mean": -0.4533063432979639,
+      "mean_difference_dkd_minus_control": -0.9066126865959274,
+      "welch_ci95_low": -2.3087830442202173,
+      "welch_ci95_high": 0.49555767102836246,
+      "welch_df": 2.9152653673723328,
+      "welch_p_two_sided": 0.13017332120960243,
+      "cohens_d": -1.7080721127110283,
+      "hedges_g": -1.3664576901688228,
+      "exact_directional_p": null,
+      "exact_two_sided_p": 0.2,
+      "direction_matches": null
+    }
+  ],
+  "coverage": [
+    {
+      "module": "M0_AHR_core",
+      "gene": "CYP1A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M0_AHR_core",
+      "gene": "CYP1B1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M0_AHR_core",
+      "gene": "AHRR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M0_AHR_core",
+      "gene": "TIPARP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M0_AHR_core",
+      "gene": "NQO1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M0_AHR_core",
+      "gene": "F3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "ICAM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "SELE",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "CCL2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "CXCL8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "IL6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "gene": "PTGS2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "SLC2A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "HK2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "PFKFB3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "LDHA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "PGK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "ENO1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "HIF1A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "VEGFA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "DDIT3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "ATF3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "gene": "HSPA5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ABCA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ACKR3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "AREG",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ATF3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ATP2B1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "B4GALT1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "B4GALT5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BCL2A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BCL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BCL6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BHLHE40",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BIRC2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BIRC3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BMP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BTG1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BTG2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "BTG3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCL20",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCL4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCL5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCND1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCNL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CCRL2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CD44",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CD69",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CD80",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CD83",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CDKN1A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CEBPB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CEBPD",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CFLAR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CLCF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CSF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CSF2",
+      "status": "constant",
+      "value": 0.0
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL10",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL11",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "CXCL6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DENND5A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DNAJB4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DRAM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DUSP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DUSP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DUSP4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "DUSP5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EDN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EFNA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EGR1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EGR2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EGR3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EHD1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "EIF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ETS2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "F2RL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FJX1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FOS",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FOSB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FOSL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FOSL2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "FUT4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "G0S2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GADD45A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GADD45B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GCH1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GEM",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GFPT2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "GPR183",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "HBEGF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "HES1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ICOSLG",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ID2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IER2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IER3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IER5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IFIH1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IFIT2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IFNGR2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL12B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL15RA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL18",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL1A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL1B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL23A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL6ST",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IL7R",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "INHBA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IRF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "IRS2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "JAG1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "JUN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "JUNB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KDM6B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KLF10",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KLF2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KLF4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KLF6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KLF9",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "KYNU",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "LAMB3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "LDLR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "LIF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "LITAF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MAFF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MAP2K3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MAP3K8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MARCKS",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MCL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MSC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MXD1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "MYC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NAMPT",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFAT5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFE2L2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFIL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFKB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFKB2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFKBIA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NFKBIE",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NINJ1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NR4A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NR4A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "NR4A3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "OLR1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PANX1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PDE4B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PDLIM5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PER1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PFKFB3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PHLDA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PHLDA2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PLAU",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PLAUR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PLEK",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PLK2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PLPP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PMEPA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PNRC1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PPP1R15A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PTGER4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PTPRE",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "PTX3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RCAN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "REL",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RELA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RELB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RHOB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RIGI",
+      "status": "missing",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RIPK2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "RNF19B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SAT1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SDC4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SERPINB2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SERPINB8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SERPINE1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SGK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SIK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SLC16A6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SLC2A3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SLC2A6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SMAD3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SNN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SOCS3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SOD2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SPHK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SPSB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "SQSTM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "STAT5A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TANK",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TAP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TGIF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TLR2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFAIP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFAIP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFAIP6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFAIP8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFRSF9",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNFSF9",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNIP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TNIP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TRAF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TRIB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TRIP10",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TSC22D1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "TUBB2A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "VEGFA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "YRDC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ZBTB10",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ZC3H12A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_inflammation",
+      "gene": "ZFP36",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ABI3BP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ACTA2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ADAM12",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ANPEP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "APLP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "AREG",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "BASP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "BDNF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "BGN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "BMP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CADM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CALD1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CALU",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CAP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CAPG",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CCN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CCN2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CD44",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CD59",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CDH11",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CDH2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CDH6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL11A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL12A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL16A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL1A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL1A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL3A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL4A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL4A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL5A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL5A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL5A3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL6A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL6A3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL7A1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COL8A2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COLGALT1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COMP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "COPA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CRLF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CTHRC1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CXCL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CXCL12",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "CXCL6",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "DAB2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "DCN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "DKK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "DPYSL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "DST",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ECM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ECM2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "EDIL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "EFEMP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ELN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "EMP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ENO2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FAP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FAS",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FBLN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FBLN2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FBLN5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FBN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FBN2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FERMT2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FGF2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FLNA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FMOD",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FN1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FOXC2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FSTL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FSTL3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FUCA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "FZD8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GADD45A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GADD45B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GAS1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GEM",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GJA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GLIPR1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GPC1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GPX7",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "GREM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "HTRA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ID2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "IGFBP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "IGFBP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "IGFBP4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "IL15",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "IL32",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "INHBA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGA2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGA5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGAV",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGB3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "ITGB5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "JUN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LAMA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LAMA2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LAMA3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LAMC1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LAMC2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LGALS1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LOX",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LOXL1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LOXL2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LRP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LRRC15",
+      "status": "constant",
+      "value": 0.0
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "LUM",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MAGEE1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MATN2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MATN3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MCM7",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MEST",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MFAP5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MGP",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MMP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MMP14",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MMP2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MMP3",
+      "status": "constant",
+      "value": 0.0
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MSX1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MXRA5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MYL9",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "MYLK",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "NID2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "NNMT",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "NOTCH2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "NT5E",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "NTM",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "OXTR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "P3H1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PCOLCE",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PCOLCE2",
+      "status": "constant",
+      "value": 0.0
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PDGFRB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PDLIM4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PFN2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PLAUR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PLOD1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PLOD2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PLOD3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PMEPA1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PMP22",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "POSTN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PPIB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PRRX1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PRSS2",
+      "status": "constant",
+      "value": 0.0
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PTHLH",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PTX3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "PVR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "QSOX1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "RGS4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "RHOB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SAT1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SCG2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SDC1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SDC4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SERPINE1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SERPINE2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SERPINH1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SFRP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SFRP4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SGCB",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SGCD",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SGCG",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SLC6A8",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SLIT2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SLIT3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SNAI2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SNTB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SPARC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SPOCK1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "SPP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TAGLN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TFPI2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TGFB1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TGFBI",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TGFBR3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TGM2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "THBS1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "THBS2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "THY1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TIMP1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TIMP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TNC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TNFAIP3",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TNFRSF11B",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TNFRSF12A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TPM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TPM2",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "TPM4",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "VCAM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "VCAN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "VEGFA",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "VEGFC",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "VIM",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "WIPF1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "gene": "WNT5A",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "PECAM1",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "VWF",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "KDR",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "EMCN",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "CLDN5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "CDH5",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "TEK",
+      "status": "used",
+      "value": null
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "gene": "FLT1",
+      "status": "used",
+      "value": null
+    }
+  ]
+}

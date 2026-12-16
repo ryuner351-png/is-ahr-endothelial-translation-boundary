@@ -14,6 +14,8 @@ unpublished narrative drafts are intentionally excluded.
 - GSE116250 and GSE57338: heart-failure development cohorts
 - GSE55296 and GSE161472: independent heart-failure contexts
 - GSE195460: kidney cortex single-nucleus RNA sequencing
+- GSE209781: independent human DKD kidney single-cell RNA sequencing
+  (3 DKD and 3 non-diabetic controls)
 - GSE30528, GSE142025, GSE104948, and GSE104954: external kidney tissue contexts
 - GSE233064: published human endothelial ARNT perturbation source data
   (targeted qPCR and IL6 immunofluorescence; GSE233064 RNA-seq is mouse tissue)
@@ -56,6 +58,10 @@ Raw third-party data are not redistributed in this repository.
 19. `paper/scripts/process_GSE273763_limma_voom_v1.R`
 20. `paper/scripts/analyze_GSE273763_independent_bulk_v1.py`
 21. `scripts/analyze_gse233064_arnt_source_data.py`
+22. `scripts/prepare_gse209781_qc_v1.py`
+23. `scripts/integrate_label_gse209781_v1.py`
+24. `scripts/label_gse209781_from_work_v1.py`
+25. `scripts/score_gse209781_independent_replication_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -90,14 +96,18 @@ Adjust the project-root constants when running in another checkout.
   whereas AHR suppression did not. Independent DKD endothelial snRNA
   candidates and ARNT evidence gaps are documented under
   `results/candidate_node_review/`.
-- The GSE209781 independent DKD endothelial replication protocol is frozen
-  under `protocol/`. No GSE209781 disease score is included until the complete
-  lineage-labeled matrix passes the prespecified processing checks.
+- GSE209781 supplied an independent endothelial replication under
+  `results/GSE209781_independent_replication_v1/`. QC, integration, marker
+  labeling, modules, and statistics were frozen before scoring. Endothelial
+  pseudobulk reproduced the expected M0 and M1 directions and a positive
+  activation-AHR contrast, with wide confidence intervals in a 3-versus-3
+  donor design. Exact P values were not significant.
 
 ## Computational environment
 
 - Python 3.12
-- NumPy, pandas, SciPy, statsmodels, anndata, h5py
+- NumPy, pandas, SciPy, statsmodels, anndata, h5py, scanpy, harmonypy,
+  igraph, and leidenalg
 - R 4.6.2 with ggplot2 and patchwork
 - limma-compatible moderated t-statistics implemented through the
   InMoose-light Python port

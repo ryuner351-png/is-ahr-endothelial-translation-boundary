@@ -1,0 +1,54 @@
+{
+  "total_retained_cells": 37140,
+  "total_endothelial_cells": 3828,
+  "clusters": 29,
+  "endothelial_clusters": [
+    "9",
+    "11",
+    "26"
+  ],
+  "per_sample": [
+    {
+      "sample_id": "DKD01",
+      "group": "DKD",
+      "retained_cells": 3870,
+      "endothelial_cells": 345,
+      "endothelial_fraction": 0.08914728682170543
+    },
+    {
+      "sample_id": "DKD02",
+      "group": "DKD",
+      "retained_cells": 9475,
+      "endothelial_cells": 407,
+      "endothelial_fraction": 0.04295514511873351
+    },
+    {
+      "sample_id": "DKD03",
+      "group": "DKD",
+      "retained_cells": 5245,
+      "endothelial_cells": 146,
+      "endothelial_fraction": 0.027836034318398473
+    },
+    {
+      "sample_id": "NM01",
+      "group": "control",
+      "retained_cells": 7813,
+      "endothelial_cells": 665,
+      "endothelial_fraction": 0.0851145526686292
+    },
+    {
+      "sample_id": "NM02",
+      "group": "control",
+      "retained_cells": 6581,
+      "endothelial_cells": 1516,
+      "endothelial_fraction": 0.23036012764017627
+    },
+    {
+      "sample_id": "NM03",
+      "group": "control",
+      "retained_cells": 4156,
+      "endothelial_cells": 749,
+      "endothelial_fraction": 0.1802213666987488
+    }
+  ]
+}

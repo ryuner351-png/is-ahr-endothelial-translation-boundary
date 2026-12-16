@@ -8,10 +8,16 @@
 - Samples: NM01–NM03 and DKD01–DKD03.
 - Independent of GSE195460.
 - RAW.tar is approximately 996 MB; each sample is an approximately
-  150–195 MB archive. It is registered as a feasible future download but was
-  not available for the current analysis window. A frozen replication protocol
-  exists at `protocol/GSE209781_independent_endothelial_replication_v1.md`;
-  full-matrix download is in progress, and no disease score has been opened.
+  150–195 MB archive. The complete archive was downloaded and hash-checked.
+- Frozen QC retained 37,140 cells. Integrated marker labeling identified
+  3,828 endothelial cells across three clusters, with at least 146 endothelial
+  cells per donor.
+- Donor pseudobulk reproduced both expected directions: M0 Hedges g=-0.101,
+  M1 g=0.489, and paired activation-AHR g=0.803. Confidence intervals were wide
+  and exact directional P values were 0.500, 0.250, and 0.200.
+- The prespecified interpretation is directional two-axis replication without
+  statistical confirmation. Results are under
+  `results/GSE209781_independent_replication_v1/`.
 
 ### GSE271188
 
@@ -52,10 +58,10 @@
   no eligible human endothelial ARNT perturbation transcriptome. It remains a
   provisional candidate, not a validated causal rescue node.
 
-## Interim conclusion
+## Updated conclusion
 
-Independent DKD endothelial snRNA replication requires a future large-data
-download. Current tissue-context strengthening uses independent human DKD bulk
-GSE273763. Direct human endothelial ARNT functional evidence narrows the ARNT
-gap, but cell-type-specific replication and transcriptome-wide ARNT
-perturbation remain explicit open gaps.
+GSE209781 supplies an independent endothelial directional replication of the
+two-axis structure. Its three-versus-three donor size limits statistical
+certainty. GSE271188 remains a possible second replication with four DKD and
+seven controls. Direct human endothelial ARNT functional evidence narrows that
+candidate gap, but transcriptome-wide ARNT perturbation remains unavailable.
