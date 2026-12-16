@@ -51,6 +51,8 @@ Raw third-party data are not redistributed in this repository.
 16. `paper/scripts/analyze_human_endothelial_ahr_validation_v1.py`
 17. `paper/scripts/analyze_NFKB1_siRNA_panel_v1.py`
 18. `paper/scripts/analyze_HIF1A_external_check_v1.py`
+19. `paper/scripts/process_GSE273763_limma_voom_v1.R`
+20. `paper/scripts/analyze_GSE273763_independent_bulk_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -76,6 +78,11 @@ Adjust the project-root constants when running in another checkout.
   `results/human_endothelial_ahr_validation_v1/HIF1A_external_check/`.
 - The candidate-node decision retains ARNT as the only unresolved dry-lab
   candidate pending independent human endothelial perturbation data.
+- GSE273763 independent kidney bulk validation is under
+  `results/GSE273763_independent_bulk_v1/`. Activation elevation replicated,
+  whereas AHR suppression did not. Independent DKD endothelial snRNA
+  candidates and ARNT evidence gaps are documented under
+  `results/candidate_node_review/`.
 
 ## Computational environment
 

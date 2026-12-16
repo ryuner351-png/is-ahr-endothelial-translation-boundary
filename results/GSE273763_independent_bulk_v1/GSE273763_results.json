@@ -1,0 +1,151 @@
+{
+  "analysis_id": "GSE273763_INDEPENDENT_KIDNEY_BULK_v1",
+  "role": "independent tissue-level context; not endothelial-specific",
+  "n_DKD": 50,
+  "n_Donor": 13,
+  "module_availability": {
+    "generic_inflammation": {
+      "prespecified": 194,
+      "available": 188,
+      "unavailable": [
+        "AREG",
+        "CCL4",
+        "CCL5",
+        "CSF2",
+        "MARCKS",
+        "SOD2"
+      ]
+    },
+    "generic_ECM_EMT": {
+      "prespecified": 198,
+      "available": 196,
+      "unavailable": [
+        "AREG",
+        "PRSS2"
+      ]
+    },
+    "endothelial_content_proxy": {
+      "prespecified": 8,
+      "available": 7,
+      "unavailable": [
+        "PECAM1"
+      ]
+    },
+    "M0_AHR_core": {
+      "prespecified": 7,
+      "available": 7,
+      "unavailable": []
+    },
+    "M1_endothelial_activation": {
+      "prespecified": 12,
+      "available": 12,
+      "unavailable": []
+    },
+    "metabolic_ER_stress_reprogramming": {
+      "prespecified": 11,
+      "available": 11,
+      "unavailable": []
+    }
+  },
+  "constant_genes": [],
+  "effects": [
+    {
+      "module": "generic_inflammation",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": -0.46537138542889145,
+      "disease_mean": 0.12099656021151148,
+      "difference": 0.586367945640403,
+      "cohen_d": 2.0013347285061824,
+      "cohen_d_ci95": [
+        1.5307838669809561,
+        2.748827542722271
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 11.00910122678211,
+      "welch_p_two_sided": 5.754177794164608e-16
+    },
+    {
+      "module": "generic_ECM_EMT",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": -0.242338444884845,
+      "disease_mean": 0.06300799567005957,
+      "difference": 0.30534644055490456,
+      "cohen_d": 1.081949339951979,
+      "cohen_d_ci95": [
+        0.6007680157024644,
+        1.6627331169928958
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 4.338887258834618,
+      "welch_p_two_sided": 0.00017767907277821374
+    },
+    {
+      "module": "endothelial_content_proxy",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": 0.620440494621991,
+      "disease_mean": -0.161314528601717,
+      "difference": -0.781755023223708,
+      "cohen_d": -1.2409443214773201,
+      "cohen_d_ci95": [
+        -1.8769445265996834,
+        -0.7617518565793815
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -4.922042867523757,
+      "welch_p_two_sided": 3.919718082781197e-05
+    },
+    {
+      "module": "M0_AHR_core",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": -0.057725080850527126,
+      "disease_mean": 0.015008521021137986,
+      "difference": 0.07273360187166511,
+      "cohen_d": 0.24077584965142465,
+      "cohen_d_ci95": [
+        -0.28544867273628727,
+        0.7780636987467431
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 0.8968692628073921,
+      "welch_p_two_sided": 0.3788888791682435
+    },
+    {
+      "module": "M1_endothelial_activation",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": -0.9438533998201784,
+      "disease_mean": 0.24540188395324614,
+      "difference": 1.1892552837734245,
+      "cohen_d": 3.834056415330922,
+      "cohen_d_ci95": [
+        3.1851977650031618,
+        4.8842238144425485
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": 13.53713672559383,
+      "welch_p_two_sided": 5.570743014372509e-12
+    },
+    {
+      "module": "metabolic_ER_stress_reprogramming",
+      "n_DKD": 50,
+      "n_Donor": 13,
+      "control_mean": 0.13116597035702135,
+      "disease_mean": -0.03410315229282613,
+      "difference": -0.16526912264984747,
+      "cohen_d": -0.3807151722277015,
+      "cohen_d_ci95": [
+        -1.0250031787950256,
+        0.19329618500012813
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216",
+      "welch_t": -1.2314953335546897,
+      "welch_p_two_sided": 0.23323335745626503
+    }
+  ],
+  "two_axis_AHR_low_activation_high": false,
+  "three_axis_strict_pattern": false
+}

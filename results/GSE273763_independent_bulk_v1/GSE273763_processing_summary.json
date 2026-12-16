@@ -1,0 +1,12 @@
+{
+  "samples": ["S7_Donor", "S14_Donor", "S17_Donor", "S18_Donor", "S28_Donor", "S29_Donor", "S30_Donor", "S34_Donor", "S35_Donor", "S43_Donor", "S45_Donor", "S47_Donor", "S48_Donor", "S1_DKD", "S2_DKD", "S3_DKD", "S4_DKD", "S5_DKD", "S6_DKD", "S8_DKD", "S9_DKD", "S10_DKD", "S11_DKD", "S12_DKD", "S13_DKD", "S15_DKD", "S19_DKD", "S20_DKD", "S21_DKD", "S23_DKD", "S24_DKD", "S26_DKD", "S31_DKD", "S32_DKD", "S33_DKD", "S36_DKD", "S38_DKD", "S40_DKD", "S49_DKD", "S50_DKD", "S51_DKD", "S52_DKD", "S53_DKD", "S54_DKD", "S55_DKD", "S56_DKD", "S57_DKD", "S58_DKD", "S59_DKD", "S60_DKD", "S61_DKD", "S62_DKD", "S63_DKD", "S64_DKD", "S65_DKD", "S66_DKD", "S67_DKD", "S68_DKD", "S69_DKD", "S70_DKD", "S71_DKD", "S72_DKD", "S73_DKD"],
+  "groups": {
+    "Donor": 13,
+    "DKD": 50
+  },
+  "genes_after_filter": 19244,
+  "target_genes_included": 393,
+  "missing_target_genes": ["CCL4", "MARCKS", "PECAM1", "CSF2", "AREG", "PRSS2", "SOD2", "CCL5"],
+  "design": ["Intercept", "DKD_vs_Donor"],
+  "method": "TMM + limma-voom + lmFit + eBayes(trend=TRUE, robust=TRUE)"
+}

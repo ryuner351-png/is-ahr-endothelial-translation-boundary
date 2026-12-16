@@ -162,6 +162,14 @@ keep <- c(
 bb <- subset(bulk, context_id %in% names(keep) & case_label %in% c("DKD", "Advanced_DKD") & outcome %in% c("AHR_core", "endothelial_activation", "metabolic_ER_stress_reprogramming"))
 bb$context <- unname(keep[bb$context_id])
 bb$module <- c(AHR_core = "AHR", endothelial_activation = "ACT", metabolic_ER_stress_reprogramming = "MET")[bb$outcome]
+indep <- read.csv(file.path(project, "results", "GSE273763_independent_bulk_v1", "GSE273763_module_effects.csv"), check.names = FALSE)
+indep <- subset(indep, module %in% c("M0_AHR_core", "M1_endothelial_activation", "metabolic_ER_stress_reprogramming"))
+indep_row <- data.frame(
+  context = "GSE273763 independent bulk",
+  module = c("AHR", "ACT", "MET")[match(indep$module, c("M0_AHR_core", "M1_endothelial_activation", "metabolic_ER_stress_reprogramming"))],
+  cohen_d = indep$cohen_d
+)
+bb <- rbind(bb[, c("context", "module", "cohen_d")], indep_row)
 bb$text_colour <- ifelse(bb$cohen_d < -1.2, "white", "black")
 p4c <- ggplot(bb, aes(x = module, y = context, fill = cohen_d)) +
   geom_tile(colour = "white", linewidth = 0.8) +
