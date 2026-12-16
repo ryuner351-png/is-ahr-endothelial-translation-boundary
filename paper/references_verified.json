@@ -1596,5 +1596,46 @@
     "pages": "",
     "doi_title_similarity": 1.0,
     "verified": true
+  },
+  {
+    "number": 46,
+    "pmid": "40089572",
+    "doi": "10.1038/s42003-025-07753-1",
+    "crossref_title": "ARNT-dependent HIF-2α signaling protects cardiac microvascular barrier integrity and heart function post-myocardial infarction",
+    "crossref_container": "Communications Biology",
+    "crossref_issued": [
+      [
+        2025,
+        3,
+        15
+      ]
+    ],
+    "title": "ARNT-dependent HIF-2α signaling protects cardiac microvascular barrier integrity and heart function post-myocardial infarction.",
+    "publisher_title": "ARNT-dependent HIF-2α signaling protects cardiac microvascular barrier integrity and heart function post-myocardial infarction.",
+    "authors": [
+      "Ullah K",
+      "Ai L",
+      "Li Y",
+      "Liu L",
+      "Zhang Q",
+      "Pan K",
+      "Humayun Z",
+      "Piao L",
+      "Sitikov A",
+      "Zhao Q",
+      "Su Q",
+      "Sharp W",
+      "Fang Y",
+      "Wu D",
+      "Liao JK",
+      "Wu R"
+    ],
+    "journal": "Communications biology",
+    "pubdate": "2025 Mar 15",
+    "volume": "8",
+    "issue": "1",
+    "pages": "440",
+    "doi_title_similarity": 1.0,
+    "verified": true
   }
 ]

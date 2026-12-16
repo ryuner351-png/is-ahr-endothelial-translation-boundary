@@ -218,8 +218,8 @@ p5c <- ggplot(hif, aes(x = context, y = delta_shHIF_minus_NS, fill = module_labe
 
 decision <- data.frame(
   node = factor(c("AHR", "NFKB1", "HIF1A", "ARNT"), levels = rev(c("AHR", "NFKB1", "HIF1A", "ARNT"))),
-  evidence = c("M0 up; M1 up", "M1 high", "M1 up", "No direct human data"),
-  status = factor(c("Stopped", "Stopped", "Deprioritized", "Unresolved"), levels = c("Stopped", "Deprioritized", "Unresolved")),
+  evidence = c("M0 up; M1 up", "M1 high", "M1 up", "Targeted qPCR/IF only"),
+  status = factor(c("Stopped", "Stopped", "Deprioritized", "Provisional"), levels = c("Stopped", "Deprioritized", "Provisional")),
   fill = c("#C95A57", "#C95A57", "#E2A65B", "#8CA6C4")
 )
 p5d <- ggplot(decision, aes(x = "Evidence status", y = node, fill = fill)) +

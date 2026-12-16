@@ -9,7 +9,9 @@
 - Independent of GSE195460.
 - RAW.tar is approximately 996 MB; each sample is an approximately
   150–195 MB archive. It is registered as a feasible future download but was
-  not available for the current analysis window.
+  not available for the current analysis window. A frozen replication protocol
+  exists at `protocol/GSE209781_independent_endothelial_replication_v1.md`;
+  full-matrix download is in progress, and no disease score has been opened.
 
 ### GSE271188
 
@@ -31,14 +33,29 @@
 ## Direct human endothelial ARNT perturbation search
 
 - GEO searches returned no human endothelial ARNT knockdown, knockout,
-  overexpression, or activation RNA-seq/array dataset.
+  overexpression, or activation whole-transcriptome RNA-seq/array dataset.
 - GSE294617 is human trophoblast differentiation, not endothelium.
 - GSE233064 is mouse heart tissue with endothelial conditional Hif2a knockout;
-  the RNA-seq is tissue-level, not ARNT perturbation in human endothelium.
-- ARNT remains unresolved and must not be promoted as a validated node.
+  its deposited RNA-seq is tissue-level and is not ARNT perturbation in human
+  endothelium.
+- The publication linked to GSE233064 (PMID 40089572, DOI
+  `10.1038/s42003-025-07753-1`) does contain direct targeted human endothelial
+  ARNT perturbations. In HCMVEC, siARNT reduced ARNT mRNA and increased IL6
+  immunofluorescence and ICAM1/VCAM1 mRNA. In HAEC, ARNT overexpression after
+  HIF2A siRNA reduced IL6, ICAM1, VCAM1, and TNF mRNA.
+- Quantitative re-analysis of Supplementary Data 1 is recorded in
+  `results/GSE233064_arnt_source_data_v1/`. The frozen M1 genes IL6 and ICAM1
+  support an activation-suppressive ARNT direction, but M0 was not measured,
+  the full M1 module was not tested, and the overexpression experiment had a
+  HIF2A-knockdown background.
+- ARNT therefore has direct targeted human endothelial functional support but
+  no eligible human endothelial ARNT perturbation transcriptome. It remains a
+  provisional candidate, not a validated causal rescue node.
 
 ## Interim conclusion
 
 Independent DKD endothelial snRNA replication requires a future large-data
 download. Current tissue-context strengthening uses independent human DKD bulk
-GSE273763; cell-type-specific replication remains an explicit open gap.
+GSE273763. Direct human endothelial ARNT functional evidence narrows the ARNT
+gap, but cell-type-specific replication and transcriptome-wide ARNT
+perturbation remain explicit open gaps.

@@ -15,6 +15,8 @@ unpublished narrative drafts are intentionally excluded.
 - GSE55296 and GSE161472: independent heart-failure contexts
 - GSE195460: kidney cortex single-nucleus RNA sequencing
 - GSE30528, GSE142025, GSE104948, and GSE104954: external kidney tissue contexts
+- GSE233064: published human endothelial ARNT perturbation source data
+  (targeted qPCR and IL6 immunofluorescence; GSE233064 RNA-seq is mouse tissue)
 - MSigDB 2026.2.Hs Hallmark
 
 Raw third-party data are not redistributed in this repository.
@@ -53,6 +55,7 @@ Raw third-party data are not redistributed in this repository.
 18. `paper/scripts/analyze_HIF1A_external_check_v1.py`
 19. `paper/scripts/process_GSE273763_limma_voom_v1.R`
 20. `paper/scripts/analyze_GSE273763_independent_bulk_v1.py`
+21. `scripts/analyze_gse233064_arnt_source_data.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -76,13 +79,20 @@ Adjust the project-root constants when running in another checkout.
   NFKB1_KD showed high rather than low M1, so NFKB1 inhibition was stopped.
 - GSE89839 HIF1A shRNA direction checking is under
   `results/human_endothelial_ahr_validation_v1/HIF1A_external_check/`.
-- The candidate-node decision retains ARNT as the only unresolved dry-lab
-  candidate pending independent human endothelial perturbation data.
+- GSE233064 linked publication source data provide direct targeted human
+  endothelial ARNT perturbations: HCMVEC siARNT increased IL6 and ICAM1,
+  whereas HAEC ARNT overexpression after HIF2A siRNA reduced both. ARNT
+  therefore has provisional activation-suppressive support, but no human
+  endothelial ARNT perturbation transcriptome, M0 measurement, or IS/DKD
+  validation.
 - GSE273763 independent kidney bulk validation is under
   `results/GSE273763_independent_bulk_v1/`. Activation elevation replicated,
   whereas AHR suppression did not. Independent DKD endothelial snRNA
   candidates and ARNT evidence gaps are documented under
   `results/candidate_node_review/`.
+- The GSE209781 independent DKD endothelial replication protocol is frozen
+  under `protocol/`. No GSE209781 disease score is included until the complete
+  lineage-labeled matrix passes the prespecified processing checks.
 
 ## Computational environment
 

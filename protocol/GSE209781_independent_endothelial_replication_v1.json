@@ -1,0 +1,52 @@
+{
+  "protocol_id": "GSE209781_INDEPENDENT_ENDOTHELIAL_REPLICATION_v1",
+  "date": "2026-12-16",
+  "frozen_before_outcome_inspection": true,
+  "dataset": "GSE209781",
+  "groups": {
+    "DKD": ["DKD01", "DKD02", "DKD03"],
+    "control": ["NM01", "NM02", "NM03"]
+  },
+  "statistical_unit": "donor_endothelial_pseudobulk",
+  "qc": {
+    "minimum_counts": 500,
+    "minimum_genes": 200,
+    "maximum_mitochondrial_fraction": 0.2,
+    "minimum_endothelial_nuclei_per_donor": 20
+  },
+  "normalization": "sum raw counts per donor; log2(CPM + 1)",
+  "scoring": "within-cohort gene z-score across donors; equal mean of available genes",
+  "primary_modules": {
+    "M0_AHR_core": {
+      "expected_DKD_direction": "lower",
+      "genes": ["CYP1A1", "CYP1B1", "AHRR", "TIPARP", "NQO1", "F3"]
+    },
+    "M1_endothelial_activation": {
+      "expected_DKD_direction": "higher",
+      "genes": ["ICAM1", "SELE", "CCL2", "CXCL8", "IL6", "PTGS2"]
+    },
+    "paired_decoupling": "M1_endothelial_activation - M0_AHR_core",
+    "paired_expected_DKD_direction": "higher"
+  },
+  "secondary_modules": {
+    "metabolic_ER_stress_reprogramming": [
+      "SLC2A1", "HK2", "PFKFB3", "LDHA", "PGK1", "ENO1",
+      "HIF1A", "VEGFA", "DDIT3", "ATF3", "HSPA5"
+    ],
+    "endothelial_content_proxy": [
+      "PECAM1", "VWF", "KDR", "EMCN", "CLDN5", "CDH5", "TEK", "FLT1"
+    ],
+    "generic_controls": [
+      "HALLMARK_TNFA_SIGNALING_VIA_NFKB minus M0 and M1",
+      "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION minus M0 and M1"
+    ]
+  },
+  "effect_size": "Hedges g DKD minus control with Welch 95% CI",
+  "exact_inference": "enumerate all 20 assignments of 3 DKD labels among 6 donors; one-sided permutation P",
+  "allowed_interpretations": [
+    "two-axis replication",
+    "partial replication",
+    "failed replication"
+  ],
+  "no_result_dependent_changes": true
+}
