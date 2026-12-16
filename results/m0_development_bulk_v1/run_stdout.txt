@@ -1,0 +1,145 @@
+{
+  "M0_effects": [
+    {
+      "cohort": "GSE116250",
+      "contrast": "HF_vs_NF",
+      "difference_disease_minus_control": -0.09680488016726284,
+      "cohen_d": -0.2116419309846419,
+      "cohen_d_ci95": [
+        -0.8200474882371442,
+        0.2789265047315813
+      ],
+      "welch_p_two_sided": 0.4312732019878908
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "HF_vs_NF",
+      "difference_disease_minus_control": -0.07961521901708615,
+      "cohen_d": -0.16477222826492274,
+      "cohen_d_ci95": [
+        -0.3955853515292179,
+        0.05950273557868991
+      ],
+      "welch_p_two_sided": 0.15275960293352153
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "DCM_vs_NF",
+      "difference_disease_minus_control": -0.189334500253347,
+      "cohen_d": -0.4204678815565752,
+      "cohen_d_ci95": [
+        -0.6623361882854465,
+        -0.1785783828233379
+      ],
+      "welch_p_two_sided": 0.0012711239644733834
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "ICM_vs_NF",
+      "difference_disease_minus_control": 0.01508984478684429,
+      "cohen_d": 0.02932590998496833,
+      "cohen_d_ci95": [
+        -0.23398565994195344,
+        0.29258844542186324
+      ],
+      "welch_p_two_sided": 0.8287523228830483
+    }
+  ],
+  "M1_HF_effects": [
+    {
+      "cohort": "GSE116250",
+      "difference_disease_minus_control": 0.38553740219837984,
+      "cohen_d": 0.4562541177842004,
+      "cohen_d_ci95": [
+        0.1051697706084738,
+        0.8332692846641749
+      ],
+      "welch_p_two_sided": 0.028431554730448897
+    },
+    {
+      "cohort": "GSE57338",
+      "difference_disease_minus_control": -0.15007770232144357,
+      "cohen_d": -0.18652220115034315,
+      "cohen_d_ci95": [
+        -0.4333586087969614,
+        0.02898495256772532
+      ],
+      "welch_p_two_sided": 0.08885057058419307
+    }
+  ],
+  "M0_meta": {
+    "n_contexts": 2,
+    "estimable": true,
+    "random_effects_d": -0.17060543777690382,
+    "se": 0.1068755081674662,
+    "ci95": [
+      -0.3800814337851376,
+      0.03887055823132993
+    ],
+    "Q": 0.020956629275250407,
+    "I2_percent": 0.0,
+    "tau2": 0.0,
+    "note": "Descriptive DerSimonian-Laird summary; not a substitute for cross-organ or endothelial validation.",
+    "p_two_sided": 0.11042169628718042
+  },
+  "M1_meta": {
+    "n_contexts": 2,
+    "estimable": true,
+    "random_effects_d": 0.07263851966817737,
+    "se": 0.31530635091126286,
+    "ci95": [
+      -0.5453619281178979,
+      0.6906389674542526
+    ],
+    "Q": 3.8935939996073032,
+    "I2_percent": 74.31678803437501,
+    "tau2": 0.15352413952060784,
+    "note": "Descriptive DerSimonian-Laird summary; not a substitute for cross-organ or endothelial validation.",
+    "p_two_sided": 0.817800831687432
+  },
+  "generic_independent_variance": {
+    "GSE116250": {
+      "M0_AHR_core": {
+        "r2_explained_by_three_generic_controls": 0.264542540877466,
+        "independent_variance_fraction": 0.735457459122534,
+        "independent_variance_percent": 73.54574591225341
+      },
+      "M1_endothelial_activation": {
+        "r2_explained_by_three_generic_controls": 0.6998615910313564,
+        "independent_variance_fraction": 0.30013840896864363,
+        "independent_variance_percent": 30.013840896864362
+      },
+      "M0_M1_equal_composite": {
+        "r2_explained_by_three_generic_controls": 0.7410486533035006,
+        "independent_variance_fraction": 0.25895134669649944,
+        "independent_variance_percent": 25.895134669649945
+      }
+    },
+    "GSE57338": {
+      "M0_AHR_core": {
+        "r2_explained_by_three_generic_controls": 0.25996093759547645,
+        "independent_variance_fraction": 0.7400390624045236,
+        "independent_variance_percent": 74.00390624045235
+      },
+      "M1_endothelial_activation": {
+        "r2_explained_by_three_generic_controls": 0.6128133678810108,
+        "independent_variance_fraction": 0.3871866321189892,
+        "independent_variance_percent": 38.71866321189892
+      },
+      "M0_M1_equal_composite": {
+        "r2_explained_by_three_generic_controls": 0.6474397982568962,
+        "independent_variance_fraction": 0.35256020174310376,
+        "independent_variance_percent": 35.25602017431038
+      }
+    }
+  },
+  "gate2_requirements": {
+    "M0_positive_in_both_cohorts": false,
+    "meta_d_at_least_0_30": false,
+    "meta_ci_excludes_zero": false,
+    "meta_p_lt_0_05": false,
+    "I2_le_50_percent": true,
+    "independent_variance_at_least_25pct_both": true
+  },
+  "gate2_pass": false
+}

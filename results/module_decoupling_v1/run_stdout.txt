@@ -1,0 +1,323 @@
+{
+  "output": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\results\\module_decoupling_v1",
+  "snrna_endothelial_effects": [
+    {
+      "outcome": "A_AHR_core",
+      "difference_disease_minus_control": -0.493398445545918,
+      "cohen_d": -1.1968302670127093,
+      "cohen_d_ci95": [
+        -3.3921344422067725,
+        -0.17932133614598555
+      ],
+      "welch_p_two_sided": 0.07727256613775814
+    },
+    {
+      "outcome": "A_endothelial_activation",
+      "difference_disease_minus_control": 0.444351664706384,
+      "cohen_d": 1.095628141334459,
+      "cohen_d_ci95": [
+        0.16853286713199597,
+        2.626349878735687
+      ],
+      "welch_p_two_sided": 0.1575184997381785
+    },
+    {
+      "outcome": "A_metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": -0.4000094696945127,
+      "cohen_d": -0.7977427249792113,
+      "cohen_d_ci95": [
+        -3.8646767210805897,
+        0.43215750856123997
+      ],
+      "welch_p_two_sided": 0.257391828345154
+    },
+    {
+      "outcome": "Module_A",
+      "difference_disease_minus_control": -0.14968541684468223,
+      "cohen_d": -0.4346896788883839,
+      "cohen_d_ci95": [
+        -2.9436620623826126,
+        0.7828537701581049
+      ],
+      "welch_p_two_sided": 0.523283756216838
+    },
+    {
+      "outcome": "generic_inflammation",
+      "difference_disease_minus_control": -0.05027055489931946,
+      "cohen_d": -0.22458281218849832,
+      "cohen_d_ci95": [
+        -2.7973747105970226,
+        1.0406981668280595
+      ],
+      "welch_p_two_sided": 0.7391344512850588
+    },
+    {
+      "outcome": "generic_ECM_EMT",
+      "difference_disease_minus_control": -0.11032355447470502,
+      "cohen_d": -0.5257979839760645,
+      "cohen_d_ci95": [
+        -2.40583770797324,
+        0.6864665339684528
+      ],
+      "welch_p_two_sided": 0.42728496826614737
+    },
+    {
+      "outcome": "endothelial_content_proxy",
+      "difference_disease_minus_control": 0.5839270898047251,
+      "cohen_d": 1.311940782027706,
+      "cohen_d_ci95": [
+        0.39480444543894694,
+        3.1896137532630267
+      ],
+      "welch_p_two_sided": 0.05194933943688431
+    }
+  ],
+  "snrna_endothelial_contrasts": [
+    {
+      "outcome": "activation_minus_AHR",
+      "difference_disease_minus_control": 0.937750110252302,
+      "cohen_d": 1.7019210195066823,
+      "cohen_d_ci95": [
+        0.7091452138739243,
+        4.180967742319576
+      ],
+      "welch_p_two_sided": 0.03345648991570649,
+      "bh_q_across_three_contrasts": 0.05018473487355973
+    },
+    {
+      "outcome": "activation_minus_metabolic",
+      "difference_disease_minus_control": 0.8443611344008968,
+      "cohen_d": 2.308689569460028,
+      "cohen_d_ci95": [
+        1.6875445631553636,
+        4.48544263631419
+      ],
+      "welch_p_two_sided": 0.003530990178330403,
+      "bh_q_across_three_contrasts": 0.010592970534991208
+    },
+    {
+      "outcome": "AHR_minus_metabolic",
+      "difference_disease_minus_control": -0.0933889758514053,
+      "cohen_d": -0.1856470672480899,
+      "cohen_d_ci95": [
+        -1.3884154727936573,
+        1.6788169226980894
+      ],
+      "welch_p_two_sided": 0.771798451778348,
+      "bh_q_across_three_contrasts": 0.771798451778348
+    }
+  ],
+  "bulk_primary_submodules": [
+    {
+      "context_id": "GSE30528_glomerulus_GPL571",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.811204630304821,
+      "cohen_d": -2.164168180950593,
+      "cohen_d_ci95": [
+        -3.651615548679384,
+        -1.4764858973136397
+      ]
+    },
+    {
+      "context_id": "GSE30528_glomerulus_GPL571",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.30013785351868344,
+      "cohen_d": 0.5186746261967521,
+      "cohen_d_ci95": [
+        -0.3600647142385637,
+        1.763418227948853
+      ]
+    },
+    {
+      "context_id": "GSE30528_glomerulus_GPL571",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": 0.03719187325594455,
+      "cohen_d": 0.13748971373684987,
+      "cohen_d_ci95": [
+        -0.6729059803340384,
+        1.0811578246259226
+      ]
+    },
+    {
+      "context_id": "GSE30529_tubule_GPL571",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": 0.24459704399686005,
+      "cohen_d": 0.4982655604187827,
+      "cohen_d_ci95": [
+        -0.3175485144100508,
+        1.4141887060197713
+      ]
+    },
+    {
+      "context_id": "GSE30529_tubule_GPL571",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.7587990914268999,
+      "cohen_d": 1.3860246933488956,
+      "cohen_d_ci95": [
+        0.637545121499038,
+        2.599272238644673
+      ]
+    },
+    {
+      "context_id": "GSE30529_tubule_GPL571",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": 0.2995675968983067,
+      "cohen_d": 0.6908471225731136,
+      "cohen_d_ci95": [
+        -0.05158526818850078,
+        1.5552757113681395
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL22945",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.8042977762059519,
+      "cohen_d": -1.7046596728835695,
+      "cohen_d_ci95": [
+        -4.728613276076151,
+        -0.46053592572139146
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL22945",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.7169961929505246,
+      "cohen_d": 1.5362539445793557,
+      "cohen_d_ci95": [
+        0.8308196179164093,
+        2.6318706322992997
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL22945",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": 0.5115706320593901,
+      "cohen_d": 0.9277505025075298,
+      "cohen_d_ci95": [
+        0.2155175099973402,
+        1.8473158536943877
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL24120",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.433558860473816,
+      "cohen_d": -0.6407703809703257,
+      "cohen_d_ci95": [
+        -3.1374008098783674,
+        0.7434843669779646
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL24120",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.4748910308142963,
+      "cohen_d": 0.930532222772729,
+      "cohen_d_ci95": [
+        -0.24964175807954328,
+        3.2932123719752395
+      ]
+    },
+    {
+      "context_id": "GSE104948_glomerulus_GPL24120",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": 0.23403530473988318,
+      "cohen_d": 0.7986955011855842,
+      "cohen_d_ci95": [
+        -0.3613886724561124,
+        2.7178437735572216
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL22945",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.385808532578493,
+      "cohen_d": -0.8022292991594508,
+      "cohen_d_ci95": [
+        -1.907698106110034,
+        -0.04055151430490724
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL22945",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.8171775951736946,
+      "cohen_d": 1.3869462449718168,
+      "cohen_d_ci95": [
+        0.4282171071478047,
+        2.8649753014715826
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL22945",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": -0.2606289718347904,
+      "cohen_d": -0.7157080256017232,
+      "cohen_d_ci95": [
+        -1.640805278512526,
+        0.08103020217599959
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL24120",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.18509052029686324,
+      "cohen_d": -0.4695712143311226,
+      "cohen_d_ci95": [
+        -2.761486231940222,
+        0.6467968115432953
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL24120",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.1408794471295537,
+      "cohen_d": 0.23687343786868648,
+      "cohen_d_ci95": [
+        -0.9377952608548105,
+        1.5286357821765537
+      ]
+    },
+    {
+      "context_id": "GSE104954_tubule_GPL24120",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": -0.14325998506215332,
+      "cohen_d": -0.4354513644692434,
+      "cohen_d_ci95": [
+        -1.793942471651062,
+        0.6006402026947688
+      ]
+    },
+    {
+      "context_id": "GSE142025_whole_kidney",
+      "outcome": "AHR_core",
+      "difference_disease_minus_control": -0.34934494110030545,
+      "cohen_d": -1.000259257983407,
+      "cohen_d_ci95": [
+        -2.0154562144508024,
+        -0.28900728763755595
+      ]
+    },
+    {
+      "context_id": "GSE142025_whole_kidney",
+      "outcome": "endothelial_activation",
+      "difference_disease_minus_control": 0.1855756844119482,
+      "cohen_d": 0.29601570874408956,
+      "cohen_d_ci95": [
+        -0.5669742386628548,
+        1.4509975219676587
+      ]
+    },
+    {
+      "context_id": "GSE142025_whole_kidney",
+      "outcome": "metabolic_ER_stress_reprogramming",
+      "difference_disease_minus_control": -0.04511576518042829,
+      "cohen_d": -0.101979894465258,
+      "cohen_d_ci95": [
+        -0.9213856997137752,
+        0.516835053023719
+      ]
+    }
+  ],
+  "four_source_pattern_count": 1
+}

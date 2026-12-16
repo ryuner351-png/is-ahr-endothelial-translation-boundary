@@ -1,0 +1,11 @@
+{
+  "addendum_id": "CELLTYPE_MODULE_LOCK_20261216_v1_ADDENDUM_LEUKOCYTE",
+  "created_before": "any module score, disease-coefficient or module-level statistical result",
+  "reason": "The locked myeloid mapping requires an explicit macrophage, monocyte, myeloid, dendritic, neutrophil or mast-cell label. The H5AD contains 210 generic leukocyte/LEUK nuclei but no label satisfying that locked mapping.",
+  "action": {
+    "locked_primary_analysis": "Unchanged. Generic leukocyte/LEUK is not reclassified as myeloid.",
+    "technical_sensitivity": "A separately labelled broad leukocyte comparator is fixed in advance using cell_type == leukocyte or author_cell_type == LEUK. Its results cannot be promoted to the locked myeloid comparison and cannot by themselves satisfy route 1.",
+    "module_direction_scoring_and_models": "Unchanged from celltype_module_lock_v1.json."
+  },
+  "parent_sha256": "305b43b3d57d3500932ff4b7bb358e762307c0731d87d458618bd34199b819a9"
+}

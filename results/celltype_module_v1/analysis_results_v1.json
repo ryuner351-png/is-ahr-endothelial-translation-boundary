@@ -1,0 +1,1189 @@
+{
+  "protocol_id": "CELLTYPE_MODULE_LOCK_20261216_v1",
+  "protocol_path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\protocol\\celltype_module_lock_v1.json",
+  "protocol_sha256_verified": "305b43b3d57d3500932ff4b7bb358e762307c0731d87d458618bd34199b819a9",
+  "technical_addendum": {
+    "addendum_id": "CELLTYPE_MODULE_LOCK_20261216_v1_ADDENDUM_LEUKOCYTE",
+    "created_before": "any module score, disease-coefficient or module-level statistical result",
+    "reason": "The locked myeloid mapping requires an explicit macrophage, monocyte, myeloid, dendritic, neutrophil or mast-cell label. The H5AD contains 210 generic leukocyte/LEUK nuclei but no label satisfying that locked mapping.",
+    "action": {
+      "locked_primary_analysis": "Unchanged. Generic leukocyte/LEUK is not reclassified as myeloid.",
+      "technical_sensitivity": "A separately labelled broad leukocyte comparator is fixed in advance using cell_type == leukocyte or author_cell_type == LEUK. Its results cannot be promoted to the locked myeloid comparison and cannot by themselves satisfy route 1.",
+      "module_direction_scoring_and_models": "Unchanged from celltype_module_lock_v1.json."
+    },
+    "parent_sha256": "305b43b3d57d3500932ff4b7bb358e762307c0731d87d458618bd34199b819a9"
+  },
+  "dataset": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE195460_CELLxGENE\\kidney_cortex_snRNA-seq_GSE195460.h5ad",
+  "input_shape": {
+    "n_nuclei": 39176,
+    "n_features": 35469,
+    "raw_shape": [
+      39176,
+      35469
+    ]
+  },
+  "gene_mapping": {
+    "locked_unique_genes": 40,
+    "missing": [],
+    "ambiguous": {}
+  },
+  "donor_covariates": [
+    {
+      "donor_id": "control_1",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 54
+    },
+    {
+      "donor_id": "control_2",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 62
+    },
+    {
+      "donor_id": "control_3",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 61
+    },
+    {
+      "donor_id": "diabetic_1",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 52
+    },
+    {
+      "donor_id": "diabetic_2",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 74
+    },
+    {
+      "donor_id": "diabetic_3",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 57
+    },
+    {
+      "donor_id": "diabetic_4",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 78
+    },
+    {
+      "donor_id": "diabetic_5",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 51
+    },
+    {
+      "donor_id": "healthy_4",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 50
+    },
+    {
+      "donor_id": "healthy_5",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 52
+    },
+    {
+      "donor_id": "healthy_6",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 59
+    }
+  ],
+  "nuclei_counts": {
+    "strict": [
+      {
+        "donor_id": "control_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 163
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 60
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 741
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 81
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 22
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1049
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 259
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 145
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1559
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 164
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 57
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 767
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 140
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 119
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 527
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 142
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 38
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 406
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 68
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 23
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 810
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 21
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 8
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 150
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 125
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 61
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 772
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 144
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 110
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1117
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Endothelial",
+        "n_nuclei": 395
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 80
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 3580
+      }
+    ],
+    "leukocyte_sensitivity": [
+      {
+        "donor_id": "control_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 163
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 60
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 2
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 741
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 81
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 22
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 4
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1049
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 259
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 145
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 14
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1559
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 164
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 57
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 29
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 767
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 140
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 119
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 102
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 527
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 142
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 38
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 6
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 406
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 68
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 23
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 7
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 810
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 21
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 8
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 12
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 150
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 125
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 61
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 2
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 772
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 144
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 110
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 18
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1117
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Endothelial",
+        "n_nuclei": 395
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 80
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 14
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 3580
+      }
+    ]
+  },
+  "eligible_samples": {
+    "strict": [
+      {
+        "donor_id": "control_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 163
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 60
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 741
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 81
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 22
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1049
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 259
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 145
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1559
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 164
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 57
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 767
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 140
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 119
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 527
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 142
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 38
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 406
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 68
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 23
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 810
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 21
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 150
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 125
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 61
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 772
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 144
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 110
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1117
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Endothelial",
+        "n_nuclei": 395
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 80
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 3580
+      }
+    ],
+    "leukocyte_sensitivity": [
+      {
+        "donor_id": "control_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 163
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 60
+      },
+      {
+        "donor_id": "control_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 741
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 81
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 22
+      },
+      {
+        "donor_id": "control_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1049
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 259
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 145
+      },
+      {
+        "donor_id": "control_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1559
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Endothelial",
+        "n_nuclei": 164
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 57
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 29
+      },
+      {
+        "donor_id": "diabetic_1",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 767
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Endothelial",
+        "n_nuclei": 140
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 119
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "Leukocyte_broad",
+        "n_nuclei": 102
+      },
+      {
+        "donor_id": "diabetic_2",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 527
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Endothelial",
+        "n_nuclei": 142
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 38
+      },
+      {
+        "donor_id": "diabetic_3",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 406
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 68
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 23
+      },
+      {
+        "donor_id": "diabetic_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 810
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 21
+      },
+      {
+        "donor_id": "diabetic_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 150
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Endothelial",
+        "n_nuclei": 125
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 61
+      },
+      {
+        "donor_id": "healthy_4",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 772
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Endothelial",
+        "n_nuclei": 144
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 110
+      },
+      {
+        "donor_id": "healthy_5",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 1117
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Endothelial",
+        "n_nuclei": 395
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "Fibroblast/stromal",
+        "n_nuclei": 80
+      },
+      {
+        "donor_id": "healthy_6",
+        "lineage": "RTEC/PCT",
+        "n_nuclei": 3580
+      }
+    ]
+  },
+  "score_gene_availability": {
+    "strict": {
+      "Endothelial": {
+        "n_donors": 11,
+        "constant_or_nonestimable_genes": [
+          "CYP1A1",
+          "UGT1A1",
+          "IL1B"
+        ]
+      },
+      "Fibroblast/stromal": {
+        "n_donors": 10,
+        "constant_or_nonestimable_genes": [
+          "CYP1A1",
+          "UGT1A1",
+          "CXCL8",
+          "IL6",
+          "CXCL9",
+          "CXCL10",
+          "GBP5"
+        ]
+      },
+      "RTEC/PCT": {
+        "n_donors": 11,
+        "constant_or_nonestimable_genes": [
+          "UGT1A1",
+          "IL6"
+        ]
+      }
+    },
+    "leukocyte_sensitivity": {
+      "Endothelial": {
+        "n_donors": 11,
+        "constant_or_nonestimable_genes": [
+          "CYP1A1",
+          "UGT1A1",
+          "IL1B"
+        ]
+      },
+      "Fibroblast/stromal": {
+        "n_donors": 10,
+        "constant_or_nonestimable_genes": [
+          "CYP1A1",
+          "UGT1A1",
+          "CXCL8",
+          "IL6",
+          "CXCL9",
+          "CXCL10",
+          "GBP5"
+        ]
+      },
+      "Leukocyte_broad": {
+        "n_donors": 2,
+        "constant_or_nonestimable_genes": [
+          "CYP1A1",
+          "CYP1B1",
+          "AHRR",
+          "NQO1",
+          "UGT1A1",
+          "SELE",
+          "CXCL8",
+          "IL6",
+          "IL1B",
+          "EDN1",
+          "DDIT3",
+          "SNAI1",
+          "CXCL9",
+          "CXCL10"
+        ]
+      },
+      "RTEC/PCT": {
+        "n_donors": 11,
+        "constant_or_nonestimable_genes": [
+          "UGT1A1",
+          "IL6"
+        ]
+      }
+    }
+  },
+  "module_A_descriptive_effects": {
+    "Endothelial": {
+      "n_control": 6,
+      "n_disease": 5,
+      "control_mean": 0.06803882583849183,
+      "disease_mean": -0.08164659100619039,
+      "difference": -0.14968541684468223,
+      "cohen_d": -0.4346896788883839,
+      "cohen_d_ci95": [
+        -2.9436620623826126,
+        0.7828537701581049
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216"
+    },
+    "Fibroblast/stromal": {
+      "n_control": 6,
+      "n_disease": 4,
+      "control_mean": 0.122691045460397,
+      "disease_mean": -0.18403656819059588,
+      "difference": -0.3067276136509929,
+      "cohen_d": -0.8043183297670427,
+      "cohen_d_ci95": [
+        -2.4194319842353043,
+        0.5871018142754417
+      ],
+      "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216"
+    },
+    "Leukocyte_broad_sensitivity": {
+      "n_control": 0,
+      "n_disease": 2
+    }
+  },
+  "module_A_mixedlm_strict": {
+    "formula": "Module_A ~ disease * lineage + age + sex_male",
+    "reference_lineage": "Endothelial",
+    "observed_lineages": [
+      "Endothelial",
+      "Fibroblast/stromal"
+    ],
+    "n_observations": 21,
+    "n_donors": 11,
+    "converged": true,
+    "warnings": [],
+    "random_intercept_variance": 0.022175823988013703,
+    "coefficients": {
+      "Intercept": {
+        "estimate": 1.2257813789809215,
+        "se": 0.5698196838464714,
+        "z": 2.15117415865049,
+        "p_two_sided": 0.03146245588803277,
+        "ci95": [
+          0.10895532095983751,
+          2.3426074370020054
+        ]
+      },
+      "lineage[T.Fibroblast/stromal]": {
+        "estimate": 0.05465221962190433,
+        "se": 0.17144850118685834,
+        "z": 0.31876755552584246,
+        "p_two_sided": 0.7499027827253661,
+        "ci95": [
+          -0.28138066790771077,
+          0.3906851071515194
+        ]
+      },
+      "disease": {
+        "estimate": -0.026123583946536758,
+        "se": 0.20975543869867586,
+        "z": -0.12454305885276513,
+        "p_two_sided": 0.9008853097120912,
+        "ci95": [
+          -0.4372366893573405,
+          0.384989521464267
+        ]
+      },
+      "disease:lineage[T.Fibroblast/stromal]": {
+        "estimate": -0.11938156153684017,
+        "se": 0.268599025505919,
+        "z": -0.4444601439338037,
+        "p_two_sided": 0.6567099382642198,
+        "ci95": [
+          -0.6458259778109968,
+          0.40706285473731646
+        ]
+      },
+      "age": {
+        "estimate": -0.020766668794296006,
+        "se": 0.01006436112397653,
+        "z": -2.0633866907679965,
+        "p_two_sided": 0.03907590344050811,
+        "ci95": [
+          -0.04049245412469506,
+          -0.0010408834638969515
+        ]
+      },
+      "sex_male": {
+        "estimate": 0.024226244539159583,
+        "se": 0.168028837415888,
+        "z": 0.14417908801688148,
+        "p_two_sided": 0.8853590537431049,
+        "ci95": [
+          -0.3051042251601172,
+          0.3535567142384363
+        ]
+      },
+      "Group Var": {
+        "estimate": 0.25147286257964213,
+        "se": 0.5994451902647128,
+        "z": 0.4195093507524727,
+        "p_two_sided": 0.6748439223270886,
+        "ci95": [
+          -0.9234181210449552,
+          1.4263638462042394
+        ]
+      }
+    }
+  },
+  "module_A_interactions_strict": {
+    "endothelial_vs_myeloid": {
+      "evaluable": false,
+      "reason": "missing coefficient disease:lineage[T.Myeloid]"
+    },
+    "endothelial_vs_fibroblast_stromal": {
+      "evaluable": true,
+      "coefficient_name": "disease:lineage[T.Fibroblast/stromal]",
+      "estimate": -0.11938156153684017,
+      "ci95": [
+        -0.6458259778109968,
+        0.40706285473731646
+      ],
+      "p_two_sided": 0.6567099382642198,
+      "supports_endothelial_stronger_if_negative": true,
+      "holm_q_over_evaluable_locked_contrasts": 0.6567099382642198
+    }
+  },
+  "module_A_mixedlm_leukocyte_sensitivity": {
+    "formula": "Module_A ~ disease * lineage + age + sex_male",
+    "reference_lineage": "Endothelial",
+    "observed_lineages": [
+      "Endothelial",
+      "Leukocyte_broad",
+      "Fibroblast/stromal"
+    ],
+    "n_observations": 23,
+    "n_donors": 11,
+    "converged": false,
+    "error": "LinAlgError('Singular matrix')",
+    "warnings": []
+  },
+  "module_A_interactions_leukocyte_sensitivity": {
+    "endothelial_vs_leukocyte_broad": {
+      "evaluable": false,
+      "reason": "LinAlgError('Singular matrix')"
+    },
+    "endothelial_vs_fibroblast_stromal": {
+      "evaluable": false,
+      "reason": "LinAlgError('Singular matrix')"
+    }
+  },
+  "module_B_OLS": {
+    "B_core": {
+      "formula": "outcome ~ disease + age + sex_male",
+      "n_donors": 11,
+      "n_control": 6,
+      "n_disease": 5,
+      "disease_coefficient": -1.605641205115201,
+      "se": 0.6892674570125612,
+      "t": -2.329489356822978,
+      "p_two_sided": 0.05265347623183291,
+      "ci95": [
+        -3.23549974980079,
+        0.024217339570387963
+      ],
+      "model_r2": 0.5514345068989362,
+      "descriptive_standardized_effect": {
+        "n_control": 6,
+        "n_disease": 5,
+        "control_mean": 0.8131342400693806,
+        "disease_mean": -0.9757610880832555,
+        "difference": -1.788895328152636,
+        "cohen_d": -1.7731667048403532,
+        "cohen_d_ci95": [
+          -5.278618430808672,
+          -0.6512715484645591
+        ],
+        "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216"
+      },
+      "bh_q": 0.15400721015854169
+    },
+    "B_inflammatory_poising": {
+      "formula": "outcome ~ disease + age + sex_male",
+      "n_donors": 11,
+      "n_control": 6,
+      "n_disease": 5,
+      "disease_coefficient": 0.24076861997425242,
+      "se": 0.3300261481010546,
+      "t": 0.7295440720670674,
+      "p_two_sided": 0.4893554488672085,
+      "ci95": [
+        -0.5396192134852531,
+        1.0211564534337578
+      ],
+      "model_r2": 0.3169146247439977,
+      "descriptive_standardized_effect": {
+        "n_control": 6,
+        "n_disease": 5,
+        "control_mean": -0.17563683277196693,
+        "disease_mean": 0.2107641993263603,
+        "difference": 0.3864010320983272,
+        "cohen_d": 0.7667274451568648,
+        "cohen_d_ci95": [
+          -0.3324179665704256,
+          3.0774610877415323
+        ],
+        "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216"
+      },
+      "bh_q": 0.4893554488672085
+    },
+    "B_EZH2_alone": {
+      "formula": "outcome ~ disease + age + sex_male",
+      "n_donors": 11,
+      "n_control": 6,
+      "n_disease": 5,
+      "disease_coefficient": 1.0413162872780761,
+      "se": 0.554883317609252,
+      "t": 1.8766401047424703,
+      "p_two_sided": 0.1026714734390278,
+      "ci95": [
+        -0.27077426234502244,
+        2.3534068369011747
+      ],
+      "model_r2": 0.4799841598879966,
+      "descriptive_standardized_effect": {
+        "n_control": 6,
+        "n_disease": 5,
+        "control_mean": -0.5325902707302222,
+        "disease_mean": 0.639108324876265,
+        "difference": 1.1716985956064874,
+        "cohen_d": 1.405387673423505,
+        "cohen_d_ci95": [
+          0.24476323663473307,
+          4.734289941962487
+        ],
+        "cohen_d_ci95_method": "donor-resampling percentile bootstrap; 10000 replicates; seed 20261216"
+      },
+      "bh_q": 0.15400721015854169
+    }
+  },
+  "module_B_directional_BH_significant": {
+    "B_core": false,
+    "B_inflammatory_poising": false,
+    "B_EZH2_alone": false
+  },
+  "route_decision": {
+    "selected_route": "route_3",
+    "selected_route_label_zh": "路线3：保留限定性/阴性报告，停止强阳性挽救",
+    "locked_route1_satisfied": false,
+    "locked_route1_evaluable": false,
+    "route1_reason": "锁定髓系映射在本数据中无合格供体；不能宣称满足路线1的髓系比较",
+    "broad_leukocyte_sensitivity_only_satisfies_route1_pattern": false,
+    "module_B_any_directional_bh_signal": false,
+    "interpretive_rule": "敏感性结果不能替代锁定髓系证据；若严格路线1不可评估，只能依据肾脏重塑结果选择路线2暂定方向，或保留路线3。"
+  }
+}

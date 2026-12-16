@@ -1,0 +1,129 @@
+{
+  "protocol_id": "CELLTYPE_MODULE_LOCK_20261216_v1",
+  "locked_before": "any CELLxGENE disease-level gene/module result",
+  "date": "2026-12-16",
+  "dataset": {
+    "file": "data/raw/GSE195460_CELLxGENE/kidney_cortex_snRNA-seq_GSE195460.h5ad",
+    "cohort": "CELLxGENE collection b3e2c6e3-9b05-4da9-8f42-da38a664b45b",
+    "disease_contrast": "type 2 diabetes mellitus vs normal",
+    "statistical_unit": "donor_id",
+    "minimum_nuclei_per_donor_lineage": 20
+  },
+  "module_A_endothelial": {
+    "direction": "higher score expected in DKD endothelial cells",
+    "scoring": "Equal mean of three submodule z-scores: AHR/IS core, endothelial activation, and endothelial metabolic/ER-stress reprogramming.",
+    "AHR_core": [
+      "CYP1A1",
+      "CYP1B1",
+      "AHRR",
+      "TIPARP",
+      "NQO1",
+      "UGT1A1",
+      "F3"
+    ],
+    "endothelial_activation": [
+      "ICAM1",
+      "VCAM1",
+      "SELE",
+      "SELP",
+      "CCL2",
+      "CXCL8",
+      "IL6",
+      "IL1B",
+      "PTGS2",
+      "NFKBIA",
+      "TNFAIP3",
+      "EDN1"
+    ],
+    "metabolic_ER_stress_reprogramming": [
+      "SLC2A1",
+      "HK2",
+      "PFKFB3",
+      "LDHA",
+      "PGK1",
+      "ENO1",
+      "HIF1A",
+      "VEGFA",
+      "DDIT3",
+      "ATF3",
+      "HSPA5"
+    ],
+    "lineages": [
+      "Endothelial",
+      "Myeloid",
+      "Fibroblast/stromal"
+    ],
+    "primary_question": "Is the DKD disease effect on Module A stronger in endothelial cells than in myeloid and fibroblast/stromal lineages?",
+    "primary_contrasts": [
+      "disease x endothelial-vs-myeloid interaction",
+      "disease x endothelial-vs-fibroblast/stromal interaction"
+    ],
+    "supporting_evidence": [
+      "PMID 23636172: indoxyl sulfate/IAA activate AhR and increase F3 in human endothelial cells",
+      "PMID 26860885: AhR is required for indoxyl sulfate-induced vascular inflammation",
+      "PMID 39105397: indoxyl sulfate induces ICAM1/MCP1 in human endothelial cells",
+      "PMID 26659566: indoxyl sulfate enhances E-selectin via ROS/MAPKs/NF-kB/AP-1",
+      "PMID 36394956: uremic/endothelial inflammatory-metabolic reprogramming including ER stress, mitoROS and glycolysis"
+    ]
+  },
+  "module_B_RTEC": {
+    "direction": "EZH2 expected lower; fibrotic/metabolic-memory markers expected higher",
+    "primary_core": {
+      "down": [
+        "EZH2"
+      ],
+      "up": [
+        "CCN2",
+        "SNAI1",
+        "CDKN1B"
+      ],
+      "score": "mean(z(CCN2), z(SNAI1), z(CDKN1B)) - z(EZH2)"
+    },
+    "secondary_inflammatory_poising": {
+      "up": [
+        "STAT1",
+        "IRF1",
+        "CXCL9",
+        "CXCL10",
+        "GBP1",
+        "GBP5",
+        "ICAM1",
+        "CCL2"
+      ],
+      "score": "mean z-score of listed genes"
+    },
+    "lineage": "proximal tubule epithelial cells (RTEC/PCT)",
+    "primary_question": "Does the RTEC EZH2-fibrotic metabolic-memory axis move in the literature-specified direction in DKD?",
+    "supporting_evidence": [
+      "PMID 41227374: AGEs suppress EZH2 and H3K27me3 in proximal tubular cells and increase Ctgf, Snai1 and Cdkn1b/p27Kip1; metabolic-memory model",
+      "PMID 29775417: EZH2 targeting inhibits renal epithelial-mesenchymal transition and fibrosis",
+      "PMID 42575456: proximal tubular EZH2 is implicated in DKD oxidative-stress regulation"
+    ]
+  },
+  "preprocessing": {
+    "counts": "H5AD raw counts (raw.X); no imputation",
+    "pseudobulk": "sum raw counts across nuclei within donor_id x lineage",
+    "normalization": "log2(counts per million + 1) within each pseudobulk sample",
+    "gene_mapping": "H5AD var.feature_name to approved gene symbols; missing genes reported and never substituted",
+    "gene_standardization": "z-score each available module gene across donor pseudobulk samples within each lineage before scoring",
+    "no_result_dependent_changes": true
+  },
+  "statistics": {
+    "celltype_model": "Linear mixed model with donor_id random intercept, disease x lineage interaction, age and sex fixed covariates when complete; endothelial reference.",
+    "interaction_rule": "An interaction coefficient <0 for Myeloid or Fibroblast/stromal means the disease effect is less positive than in Endothelial.",
+    "rtc_model": "Within-RTEC disease model with age and sex when complete; OLS for n donors.",
+    "multiplicity": "Holm adjustment for the two Module A lineage contrasts; BH adjustment for the three Module B outcomes (core, inflammatory poising, EZH2 alone).",
+    "effect_reporting": "Report donor-level means, standardized disease effects and 95% CIs; do not rely only on p-values.",
+    "celltype_labels": {
+      "Endothelial": "cell_type == endothelial cell",
+      "Myeloid": "cell_type or author_cell_type matches macrophage, monocyte, myeloid, dendritic, neutrophil or mast cell",
+      "Fibroblast/stromal": "cell_type or author_cell_type matches fibroblast, mesangial, pericyte, stromal or vascular smooth muscle",
+      "RTEC/PCT": "cell_type or author_cell_type matches proximal tubule/PCT labels"
+    }
+  },
+  "route_rules": {
+    "route_1": "Module A is significantly positive in DKD endothelial cells AND stronger than both myeloid and fibroblast/stromal; then test Module A in GSE116250/GSE57338 as the positive cross-organ route.",
+    "route_2": "If route_1 fails while RTEC Module B is directionally positive or strong renal remodeling emerges, move the main paper to kidney endothelial + RTEC remodeling and demote heart to secondary.",
+    "route_3": "If neither route shows a coherent positive program, stop the positive-recovery attempt and preserve the negative/limited report."
+  }
+}

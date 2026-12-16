@@ -1,0 +1,471 @@
+{
+  "analysis_id": "GSE34259_raw_Agilent_limma_v1",
+  "protocol_path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\protocol\\gse34259_raw_agilent_v1.md",
+  "protocol_sha256": "ece98dcb719443498fd1adc68f5f35e9b0655bd27d7dc59b3f44f79d6d4c71d2",
+  "input_files": [
+    {
+      "gsm": "GSM846018",
+      "sample": "KCl 4 hours replicate 1",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846018_US83400191_251485038524_S01_GE1-v5_10_Apr08_1_3.txt.gz",
+      "sha256": "353c7f8c1586eaea65eb40ea6861c2040bab30d5b15006dfba727e1d8a5bd59b"
+    },
+    {
+      "gsm": "GSM846019",
+      "sample": "KCl 4 hours replicate 2",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846019_US83400191_251485038523_S01_GE1-v5_10_Apr08_1_3.txt.gz",
+      "sha256": "804eeb4e414423c4a260c5f10a488e1900cdd467d356c8d2296f47ce24f24a1a"
+    },
+    {
+      "gsm": "GSM846020",
+      "sample": "KCl 4 hours replicate 3",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846020_US22502631_251485066748_S01_GE1_107_Sep09_1_2.txt.gz",
+      "sha256": "39fe2fab1134c57c673e4062494d74fd8cda9dba3a589a963a18c756e5216461"
+    },
+    {
+      "gsm": "GSM846021",
+      "sample": "KCl 4 hours replicate 4",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846021_US22502631_251485066749_S01_GE1_107_Sep09_1_3.txt.gz",
+      "sha256": "fbe201c55b77945fc456ec8266cafb806af64a3e3c2c6a645e9c79d5574f475c"
+    },
+    {
+      "gsm": "GSM846022",
+      "sample": "KCl 4 hours replicate 5",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846022_US22502631_251485066751_S01_GE1_107_Sep09_1_2.txt.gz",
+      "sha256": "49d43d8d67f2e1a33f74556da04bfc65c2531155e9158cae6c99277286abd47c"
+    },
+    {
+      "gsm": "GSM846023",
+      "sample": "KCl 4 hours replicate 6",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846023_US22502631_251485067448_S01_GE1_107_Sep09_1_1.txt.gz",
+      "sha256": "0ce354be8f48c57626de4f4e8e438f7c45dc1e7a3265d58a6d87d81e658d84a9"
+    },
+    {
+      "gsm": "GSM846024",
+      "sample": "KCl 4 hours replicate 7",
+      "group": "KCl",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846024_US22502631_251485066752_S01_GE1_107_Sep09_1_3.txt.gz",
+      "sha256": "629c2a9ed556797bf6089cfa02d46ecde96e551d25d91d86552bdd5111e3a23a"
+    },
+    {
+      "gsm": "GSM846025",
+      "sample": "IS 4 hours replicate 1",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846025_US83400191_251485038524_S01_GE1-v5_10_Apr08_1_2.txt.gz",
+      "sha256": "51d5fc155039f71aa1fef914bb0ddc1f49919fa79044782511ed8ddb238aa65d"
+    },
+    {
+      "gsm": "GSM846026",
+      "sample": "IS 4 hours replicate 2",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846026_US83400191_251485038523_S01_GE1-v5_10_Apr08_1_2.txt.gz",
+      "sha256": "e756ce17201974e3b64e443ed14992e879a0fad724ba330727b3c993c7ffa3db"
+    },
+    {
+      "gsm": "GSM846027",
+      "sample": "IS 4 hours replicate 3",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846027_US22502631_251485066748_S01_GE1_107_Sep09_1_3.txt.gz",
+      "sha256": "c3c68681c78cbceafa31811e5706c44b89c7462a3f32f9ae42917a66a1368a72"
+    },
+    {
+      "gsm": "GSM846028",
+      "sample": "IS 4 hours replicate 4",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846028_US22502631_251485066749_S01_GE1_107_Sep09_1_4.txt.gz",
+      "sha256": "676282d2db58c8b69c266f9e7beff3e0b390bc3b3be93b917566df664a14e87c"
+    },
+    {
+      "gsm": "GSM846029",
+      "sample": "IS 4 hours replicate 5",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846029_US22502631_251485066751_S01_GE1_107_Sep09_1_3.txt.gz",
+      "sha256": "ef15a20318d1afca5cce0baf1902f238807e33b45f53ba011298479b5b8f8e04"
+    },
+    {
+      "gsm": "GSM846030",
+      "sample": "IS 4 hours replicate 6",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846030_US22502631_251485067448_S01_GE1_107_Sep09_1_2.txt.gz",
+      "sha256": "5ca3bf6692d500b0822cfda9137a3f6aa876018ad9b503e9f7dc024a2a5f982b"
+    },
+    {
+      "gsm": "GSM846031",
+      "sample": "IS 4 hours replicate 7",
+      "group": "IS",
+      "path": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GSE34259\\raw_scans\\GSM846031_US22502631_251485066752_S01_GE1_107_Sep09_1_4.txt.gz",
+      "sha256": "c5f0a42c076633a78316bfc2162b6401508d50c79897bcde284f0a4778376519"
+    }
+  ],
+  "annotation_file": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\data\\raw\\GPL6480\\GPL6480.annot.gz",
+  "annotation_sha256": "aacec81b2d95f183f0827b43e769388a92917811b81920c13ecc8fe148c5a3ab",
+  "retained_probes": 23379,
+  "genes": 15066,
+  "samples": [
+    "KCl 4 hours replicate 1",
+    "KCl 4 hours replicate 2",
+    "KCl 4 hours replicate 3",
+    "KCl 4 hours replicate 4",
+    "KCl 4 hours replicate 5",
+    "KCl 4 hours replicate 6",
+    "KCl 4 hours replicate 7",
+    "IS 4 hours replicate 1",
+    "IS 4 hours replicate 2",
+    "IS 4 hours replicate 3",
+    "IS 4 hours replicate 4",
+    "IS 4 hours replicate 5",
+    "IS 4 hours replicate 6",
+    "IS 4 hours replicate 7"
+  ],
+  "groups": {
+    "IS": 7,
+    "KCl": 7
+  },
+  "method": {
+    "primary": "log2 gProcessedSignal; QC/detection filter; within-probe median imputation; between-array quantile normalization; equal mean across symbol-matched probes; limma lmFit/eBayes",
+    "sensitivity": "same pipeline without between-array quantile normalization",
+    "multiple_testing": "BH within each limma table"
+  },
+  "technical_sensitivity": {
+    "genomewide_log2FC_pearson_r": 0.9935017844480326,
+    "n_genes_compared": 15066
+  },
+  "canonical_markers": [
+    {
+      "module": "AHR_core",
+      "gene": "CYP1A1",
+      "present": true,
+      "log2FC": 3.177681000078306,
+      "moderated_t": 4.549140477262586,
+      "p_value": 0.0004016565896461082,
+      "q_value": 0.3361865655337926,
+      "no_quantile_log2FC": 3.140940993269387,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "AHR_core",
+      "gene": "CYP1B1",
+      "present": true,
+      "log2FC": 5.935488412200508,
+      "moderated_t": 7.991169923230763,
+      "p_value": 9.897695894399882e-07,
+      "q_value": 0.007455934317251431,
+      "no_quantile_log2FC": 5.868762347778329,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "AHR_core",
+      "gene": "AHRR",
+      "present": true,
+      "log2FC": 2.0281144615317,
+      "moderated_t": 5.694432540455259,
+      "p_value": 4.566305879903396e-05,
+      "q_value": 0.13759192877324913,
+      "no_quantile_log2FC": 1.9923670003911709,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "AHR_core",
+      "gene": "TIPARP",
+      "present": true,
+      "log2FC": 1.8242701351437485,
+      "moderated_t": 11.086438729653173,
+      "p_value": 1.5346040726749977e-08,
+      "q_value": 0.00023120344958921514,
+      "no_quantile_log2FC": 1.7855665225073434,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "AHR_core",
+      "gene": "NQO1",
+      "present": true,
+      "log2FC": 0.5422609553867531,
+      "moderated_t": 1.690537674597074,
+      "p_value": 0.1119784987136032,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.5010862314615743,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "AHR_core",
+      "gene": "UGT1A1",
+      "present": false,
+      "log2FC": NaN,
+      "moderated_t": NaN,
+      "p_value": NaN,
+      "q_value": NaN,
+      "no_quantile_log2FC": NaN,
+      "same_direction_sensitivity": NaN
+    },
+    {
+      "module": "AHR_core",
+      "gene": "F3",
+      "present": true,
+      "log2FC": 1.6607266402840715,
+      "moderated_t": 5.040604024126746,
+      "p_value": 0.00015487050528053054,
+      "q_value": 0.2058608863014399,
+      "no_quantile_log2FC": 1.6625043648108302,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "ICAM1",
+      "present": true,
+      "log2FC": 0.6942164295033547,
+      "moderated_t": 2.6560296809241555,
+      "p_value": 0.0181912954825797,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.6641715973659007,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "VCAM1",
+      "present": true,
+      "log2FC": -0.11385550284374032,
+      "moderated_t": -0.12840727298333504,
+      "p_value": 0.8995642203958826,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.15502080154522452,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "SELE",
+      "present": true,
+      "log2FC": 0.8826753374563455,
+      "moderated_t": 1.5095254437269336,
+      "p_value": 0.1523239043376281,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.8488440717342366,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "SELP",
+      "present": true,
+      "log2FC": 0.063298041340907,
+      "moderated_t": 0.05388726607637772,
+      "p_value": 0.9577493698953663,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.016505019211898862,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "CCL2",
+      "present": true,
+      "log2FC": 0.4832626028558169,
+      "moderated_t": 1.1652005658337328,
+      "p_value": 0.2624690645469158,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.44496673242682927,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "CXCL8",
+      "present": true,
+      "log2FC": 0.8376044664036167,
+      "moderated_t": 1.1315427691017677,
+      "p_value": 0.2759208917161992,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.83468235842108,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "IL6",
+      "present": true,
+      "log2FC": 0.28066487445918425,
+      "moderated_t": 1.4487137153191638,
+      "p_value": 0.168379660368271,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.2518867297326602,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "IL1B",
+      "present": false,
+      "log2FC": NaN,
+      "moderated_t": NaN,
+      "p_value": NaN,
+      "q_value": NaN,
+      "no_quantile_log2FC": NaN,
+      "same_direction_sensitivity": NaN
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "PTGS2",
+      "present": true,
+      "log2FC": 1.6483307928018476,
+      "moderated_t": 4.438484340687127,
+      "p_value": 0.0004996137006501983,
+      "q_value": 0.3918898125072699,
+      "no_quantile_log2FC": 1.612529224726899,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "NFKBIA",
+      "present": true,
+      "log2FC": 0.0455846350623638,
+      "moderated_t": 0.1856536368082152,
+      "p_value": 0.855249851394083,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.005266016804447446,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "TNFAIP3",
+      "present": true,
+      "log2FC": 0.10733850619799551,
+      "moderated_t": 0.2986395553908506,
+      "p_value": 0.7693886062389172,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.10051569645138043,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "endothelial_activation",
+      "gene": "EDN1",
+      "present": true,
+      "log2FC": -0.04570968722224877,
+      "moderated_t": -0.223621240945132,
+      "p_value": 0.8261251782740673,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.08160384747145358,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "SLC2A1",
+      "present": true,
+      "log2FC": 0.1214472838318339,
+      "moderated_t": 0.7758864331520604,
+      "p_value": 0.4501003021088605,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.08439368652655678,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "HK2",
+      "present": true,
+      "log2FC": -0.3900146153807373,
+      "moderated_t": -1.4847791588118435,
+      "p_value": 0.15869579273311146,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.3952270240783094,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "PFKFB3",
+      "present": true,
+      "log2FC": 0.055120868813427835,
+      "moderated_t": 0.35270510239763087,
+      "p_value": 0.729307859691635,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.03997074953767981,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "LDHA",
+      "present": true,
+      "log2FC": -0.0759084987607725,
+      "moderated_t": -0.3684669306215324,
+      "p_value": 0.7177692162183409,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.12503229529708296,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "PGK1",
+      "present": true,
+      "log2FC": 0.02684586045969356,
+      "moderated_t": 0.21871140134380643,
+      "p_value": 0.8298776206852518,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.011894522148222847,
+      "same_direction_sensitivity": false
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "ENO1",
+      "present": true,
+      "log2FC": 0.02098354030293184,
+      "moderated_t": 0.13914220730885174,
+      "p_value": 0.8912231603927203,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.02746438425910411,
+      "same_direction_sensitivity": false
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "HIF1A",
+      "present": true,
+      "log2FC": -0.1091336976926534,
+      "moderated_t": -0.534035612306248,
+      "p_value": 0.6012877763758119,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.14764170353216977,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "VEGFA",
+      "present": true,
+      "log2FC": 0.22575547734933707,
+      "moderated_t": 1.1852150172828193,
+      "p_value": 0.2547103788800089,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.21909033576099463,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "DDIT3",
+      "present": true,
+      "log2FC": 0.11903849212738846,
+      "moderated_t": 0.4081759567003013,
+      "p_value": 0.6890187157280028,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.0904110585300936,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "ATF3",
+      "present": true,
+      "log2FC": 0.8041095064143633,
+      "moderated_t": 1.6253895328044212,
+      "p_value": 0.12528775926832114,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": 0.8011974291442907,
+      "same_direction_sensitivity": true
+    },
+    {
+      "module": "metabolic_ER_stress",
+      "gene": "HSPA5",
+      "present": true,
+      "log2FC": -0.13145675470048468,
+      "moderated_t": -0.509858692932776,
+      "p_value": 0.6177075496205927,
+      "q_value": 0.9999723950332969,
+      "no_quantile_log2FC": -0.17401853426089944,
+      "same_direction_sensitivity": true
+    }
+  ],
+  "status": "M0_not_yet_selected; perturbation_data_only"
+}

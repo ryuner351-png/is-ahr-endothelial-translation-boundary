@@ -1,0 +1,44 @@
+<mxfile host="app.diagrams.net" modified="2026-12-16T00:00:00.000Z" agent="Codex" version="24.0.0" type="device">
+  <diagram id="protocol-workflow" name="Figure 1 workflow">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Protocol-locked analytical workflow and translational boundaries" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="180" y="20" width="500" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="b1" value="GSE34259 raw Agilent scans&#xa;7 IS vs 7 KCl HUVEC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E8F5;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b2" value="Perturbation-only module freeze&#xa;M0 AHR core | M1 activation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E8F5;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="510" y="90" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b3" value="Heart development&#xa;GSE116250 + GSE57338" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2EED8;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b4" value="Gate 2 outcome&#xa;original positive hypothesis failed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5DFDD;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="510" y="250" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b5" value="Post-development hypothesis&#xa;DCM-specific AHR suppression" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1CC;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="410" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b6" value="Locked validation outcome&#xa;specificity and direction failed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5DFDD;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="510" y="410" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b7" value="Kidney endothelial snRNA&#xa;GSE195460 donor pseudobulk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9E1F4;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="570" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="b8" value="Exploratory interpretation&#xa;submodule decoupling only" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9E1F4;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="510" y="570" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b1" target="b2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b1" target="b3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b3" target="b4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b5" target="b6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b4" target="b5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b5" target="b7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="b7" target="b8"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

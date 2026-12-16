@@ -1,0 +1,125 @@
+{
+  "freeze_id": "M0_M1_FREEZE_20261216_v1",
+  "created_after": "GSE34259 raw Agilent perturbation-only reanalysis",
+  "created_before": "any M0_AHR_core or M1_endothelial_activation score in GSE116250, GSE57338, GSE161472, GSE55296, GSE183852, GSE142025 or GSE30528; previous EUT-IS-v2 results were already known but did not enter module selection",
+  "source_experiments": {
+    "perturbation": "GSE34259 raw Agilent Feature Extraction scans, 7 IS vs 7 KCl HUVEC samples",
+    "raw_analysis": "results/gse34259_raw_agilent_v1/GSE34259_raw_primary_limma.csv",
+    "prior": "canonical AhR target and endothelial activation biology fixed in the raw reanalysis script before examining perturbation effects"
+  },
+  "selection_rule": {
+    "M0": "all prelisted canonical AhR-core genes that were present after QC and had positive IS-vs-KCl log2FC under the primary Agilent pipeline",
+    "M1": "all prelisted canonical endothelial-activation genes that were present after QC and had positive IS-vs-KCl log2FC under the primary Agilent pipeline",
+    "not_used": [
+      "heart or kidney disease labels",
+      "disease-cohort P values",
+      "selection of genes by response magnitude threshold",
+      "direction reversal after disease results"
+    ]
+  },
+  "M0_AHR_core": {
+    "direction_in_disease": "higher",
+    "genes": [
+      "CYP1A1",
+      "CYP1B1",
+      "AHRR",
+      "TIPARP",
+      "NQO1",
+      "F3"
+    ],
+    "perturbation_log2FC_IS_vs_KCl": {
+      "CYP1A1": 3.177681000078306,
+      "CYP1B1": 5.935488412200508,
+      "AHRR": 2.0281144615317,
+      "TIPARP": 1.8242701351437485,
+      "NQO1": 0.5422609553867531,
+      "F3": 1.6607266402840715
+    },
+    "excluded_prelisted": {
+      "UGT1A1": "not retained by the locked QC/detection filter"
+    }
+  },
+  "M1_endothelial_activation": {
+    "direction_in_disease": "higher",
+    "genes": [
+      "ICAM1",
+      "SELE",
+      "CCL2",
+      "CXCL8",
+      "IL6",
+      "PTGS2"
+    ],
+    "perturbation_log2FC_IS_vs_KCl": {
+      "ICAM1": 0.6942164295033547,
+      "SELE": 0.8826753374563455,
+      "CCL2": 0.4832626028558169,
+      "CXCL8": 0.8376044664036167,
+      "IL6": 0.28066487445918425,
+      "PTGS2": 1.6483307928018476
+    },
+    "excluded_prelisted": {
+      "VCAM1": "non-positive perturbation effect",
+      "SELP": "non-positive perturbation effect",
+      "IL1B": "not retained by the locked QC/detection filter",
+      "NFKBIA": "non-positive perturbation effect",
+      "TNFAIP3": "non-positive perturbation effect",
+      "EDN1": "non-positive perturbation effect"
+    }
+  },
+  "composite_secondary_only": {
+    "name": "M0_M1_equal_composite",
+    "definition": "equal mean of M0_AHR_core and M1_endothelial_activation module scores",
+    "status": "secondary sensitivity only; not the primary success endpoint"
+  },
+  "scoring": {
+    "gene_standardization": "within each cohort and analysis set, z-standardize each available gene across samples before scoring",
+    "module_score": "equal mean of available gene z-scores",
+    "no_imputation": true,
+    "missing_gene_rule": "report every unavailable/constant gene; never substitute another symbol",
+    "GSE116250": "log2(RPKM + 1)",
+    "GSE57338": "use the provided normalized expression scale",
+    "GSE161472": "log2(FPKM + 1)",
+    "GSE55296": "log2(provided normalized continuous expression + 1)",
+    "GSE183852": "donor-level compartment pseudobulk on raw counts; log2(CPM + 1); no disease-outcome-driven compartment pooling"
+  },
+  "locked_controls": {
+    "generic_inflammation": "HALLMARK_TNFA_SIGNALING_VIA_NFKB excluding all M0 and M1 genes",
+    "generic_ECM_EMT": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION excluding all M0 and M1 genes",
+    "endothelial_content_proxy": [
+      "PECAM1",
+      "VWF",
+      "KDR",
+      "EMCN",
+      "CLDN5",
+      "CDH5",
+      "TEK",
+      "FLT1"
+    ]
+  },
+  "disease_endpoints": {
+    "primary": {
+      "score": "M0_AHR_core",
+      "direction": "HF minus NF/control greater than zero in both GSE116250 and GSE57338",
+      "gate2_thresholds": {
+        "random_effects_d_min": 0.30,
+        "random_effects_ci_excludes_zero": true,
+        "random_effects_p_lt": 0.05,
+        "I2_percent_max": 50,
+        "generic_injury_check": "report patient-level independent variance retained after generic inflammation, generic ECM/EMT and endothelial-content proxy; require at least 25% independent variance or an externally interpretable advantage over the prespecified Hallmark controls"
+      }
+    },
+    "secondary": [
+      "M1_endothelial_activation disease effect and 95% CI in every cohort",
+      "M1 cannot rescue a failed M0 primary gate"
+    ],
+    "report_all": [
+      "standardized disease effect and 95% CI in every cohort",
+      "both primary axes whether positive, null or negative",
+      "composite, generic-injury controls and endothelial-content proxy",
+      "age/sex-adjusted analysis where covariates are available",
+      "GSE116250 and GSE57338 as development cohorts",
+      "GSE161472 as primary independent validation and GSE55296 as secondary replication"
+    ],
+    "no_result_dependent_changes": true
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "GSE55296_primary_M0": [
+    {
+      "contrast": "DCM_vs_Control",
+      "difference": -0.7167884783652334,
+      "cohen_d": -1.764053459725759,
+      "ci95": [
+        -3.009079591093482,
+        -1.0784037058319411
+      ],
+      "welch_p": 0.0016045387950566416,
+      "holm_q": 0.003209077590113283
+    },
+    {
+      "contrast": "DCM_vs_ICM",
+      "difference": -0.03289173659789202,
+      "cohen_d": -0.09277203730877753,
+      "ci95": [
+        -0.9445916024099456,
+        0.8130410751601698
+      ],
+      "welch_p": 0.8292622222500383,
+      "holm_q": 0.8292622222500383
+    }
+  ],
+  "GSE161472_M0": {
+    "difference": 0.2677318987844074,
+    "cohen_d": 0.5570688954518656,
+    "ci95": [
+      -0.3200831058338423,
+      1.8898489380362689
+    ],
+    "welch_p": 0.24396054905959094
+  },
+  "independent_variance_GSE55296": {
+    "M0_AHR_core": {
+      "r2_explained_by_three_generic_controls": 0.4205221691962189,
+      "independent_variance_fraction": 0.5794778308037811,
+      "independent_variance_percent": 57.947783080378116
+    },
+    "M1_endothelial_activation": {
+      "r2_explained_by_three_generic_controls": 0.7472757808148609,
+      "independent_variance_fraction": 0.2527242191851391,
+      "independent_variance_percent": 25.27242191851391
+    },
+    "M0_M1_equal_composite": {
+      "r2_explained_by_three_generic_controls": 0.7311971302925846,
+      "independent_variance_fraction": 0.2688028697074154,
+      "independent_variance_percent": 26.88028697074154
+    }
+  },
+  "criteria": {
+    "dcm_vs_control_negative_direction": true,
+    "dcm_vs_control_d_le_minus_0_30": true,
+    "dcm_vs_control_ci_excludes_zero": true,
+    "dcm_vs_control_p_lt_0_05": true,
+    "dcm_vs_control_holm_q_lt_0_05": true,
+    "dcm_vs_icm_negative_direction": true,
+    "dcm_vs_icm_d_le_minus_0_30": false,
+    "dcm_vs_icm_ci_excludes_zero": false,
+    "dcm_vs_icm_p_lt_0_05": false,
+    "dcm_vs_icm_holm_q_lt_0_05": false,
+    "independent_variance_M0_ge_25pct": true,
+    "GSE161472_HFrEF_vs_NF_negative_direction": false
+  },
+  "validation_pass": false
+}

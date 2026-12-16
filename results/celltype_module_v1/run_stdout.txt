@@ -1,0 +1,78 @@
+{
+  "output": "C:\\Users\\yunar\\Desktop\\1214\\IS_endothelial_program\\results\\celltype_module_v1",
+  "protocol_sha256": "305b43b3d57d3500932ff4b7bb358e762307c0731d87d458618bd34199b819a9",
+  "n_eligible_strict": 32,
+  "n_eligible_broad_sensitivity": 34,
+  "module_A_strict_model": {
+    "converged": true,
+    "warnings": [],
+    "interactions": {
+      "endothelial_vs_myeloid": {
+        "evaluable": false,
+        "reason": "missing coefficient disease:lineage[T.Myeloid]"
+      },
+      "endothelial_vs_fibroblast_stromal": {
+        "evaluable": true,
+        "coefficient_name": "disease:lineage[T.Fibroblast/stromal]",
+        "estimate": -0.11938156153684017,
+        "ci95": [
+          -0.6458259778109968,
+          0.40706285473731646
+        ],
+        "p_two_sided": 0.6567099382642198,
+        "supports_endothelial_stronger_if_negative": true,
+        "holm_q_over_evaluable_locked_contrasts": 0.6567099382642198
+      }
+    }
+  },
+  "module_A_broad_sensitivity": {
+    "endothelial_vs_leukocyte_broad": {
+      "evaluable": false,
+      "reason": "LinAlgError('Singular matrix')"
+    },
+    "endothelial_vs_fibroblast_stromal": {
+      "evaluable": false,
+      "reason": "LinAlgError('Singular matrix')"
+    }
+  },
+  "module_B": {
+    "B_core": {
+      "disease_coefficient": -1.605641205115201,
+      "ci95": [
+        -3.23549974980079,
+        0.024217339570387963
+      ],
+      "p_two_sided": 0.05265347623183291,
+      "bh_q": 0.15400721015854169,
+      "cohen_d": -1.7731667048403532
+    },
+    "B_inflammatory_poising": {
+      "disease_coefficient": 0.24076861997425242,
+      "ci95": [
+        -0.5396192134852531,
+        1.0211564534337578
+      ],
+      "p_two_sided": 0.4893554488672085,
+      "bh_q": 0.4893554488672085,
+      "cohen_d": 0.7667274451568648
+    },
+    "B_EZH2_alone": {
+      "disease_coefficient": 1.0413162872780761,
+      "ci95": [
+        -0.27077426234502244,
+        2.3534068369011747
+      ],
+      "p_two_sided": 0.1026714734390278,
+      "bh_q": 0.15400721015854169,
+      "cohen_d": 1.405387673423505
+    }
+  },
+  "route_decision": {
+    "locked_route1_satisfied": false,
+    "locked_route1_evaluable": false,
+    "route1_reason": "������ϵӳ���ڱ��������޺ϸ��壻������������·��1����ϵ�Ƚ�",
+    "broad_leukocyte_sensitivity_only_satisfies_route1_pattern": false,
+    "module_B_any_directional_bh_signal": false,
+    "interpretive_rule": "�����Խ���������������ϵ֤�ݣ����ϸ�·��1����������ֻ�������������ܽ��ѡ��·��2�ݶ����򣬻���·��3��"
+  }
+}
