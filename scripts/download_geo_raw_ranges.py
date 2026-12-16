@@ -62,17 +62,20 @@ def download_chunk(
                 os.replace(temp_path, part_path)
                 return expected
             request_start = start + existing
+            # NCBI connections are more reliable with bounded subrange requests.
+            # Resume from the exact byte after any completed subrange.
+            request_end = min(end, request_start + 256 * 1024 - 1)
             request = urllib.request.Request(
                 url,
                 headers={
-                    "Range": f"bytes={request_start}-{end}",
+                    "Range": f"bytes={request_start}-{request_end}",
                     "User-Agent": "Codex-GEO-resumable-downloader/1.0",
                 },
                 method="GET",
             )
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 content_range = response.headers.get("Content-Range", "")
-                expected_range = f"bytes {request_start}-{end}/"
+                expected_range = f"bytes {request_start}-{request_end}/"
                 if response.status != 206 or not content_range.startswith(expected_range):
                     raise RuntimeError(
                         f"Unexpected range response {response.status}: {content_range!r}"
@@ -88,10 +91,13 @@ def download_chunk(
                             written += len(block)
                         else:
                             break
-                if written != expected:
-                    raise RuntimeError(f"Short chunk: wrote {written}, expected {expected}")
-                os.replace(temp_path, part_path)
-                return expected
+                if written == expected:
+                    os.replace(temp_path, part_path)
+                    return expected
+                if written > existing:
+                    attempt = 0
+                    continue
+                raise RuntimeError(f"No progress: wrote {written}, expected {expected}")
         except Exception as exc:
             code = getattr(exc, "code", None)
             delay = 1 if code is None else min(20, 2 ** min(attempt - 1, 4))
