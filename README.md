@@ -74,8 +74,8 @@ Adjust the project-root constants when running in another checkout.
   NFKB1_KD showed high rather than low M1, so NFKB1 inhibition was stopped.
 - GSE89839 HIF1A shRNA direction checking is under
   `results/human_endothelial_ahr_validation_v1/HIF1A_external_check/`.
-- The wet-lab protocol and candidate-node decision retain ARNT as the only
-  computational candidate requiring direct endothelial validation.
+- The candidate-node decision retains ARNT as the only unresolved dry-lab
+  candidate pending independent human endothelial perturbation data.
 
 ## Computational environment
 

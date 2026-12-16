@@ -173,3 +173,53 @@ p4c <- ggplot(bb, aes(x = module, y = context, fill = cohen_d)) +
 
 p4 <- (p4a | (p4b / p4c)) + plot_layout(widths = c(1, 1.25)) + plot_annotation(tag_levels = "A")
 ggsave(file.path(outdir, "Figure4_kidney_submodules_R.png"), p4, width = 9.4, height = 5.2, dpi = 300, bg = "white")
+
+# Figure 5: external human endothelial candidate-node checks
+ahr <- read.csv(file.path(project, "results", "human_endothelial_ahr_validation_v1", "AHR_ligand_module_effects.csv"), check.names = FALSE)
+ahr <- subset(ahr, module %in% c("M0_AHR_core", "M1_endothelial_activation"))
+ahr$module_label <- ifelse(ahr$module == "M0_AHR_core", "M0 AHR", "M1 activation")
+ahr$cohort_label <- ifelse(ahr$cohort == "GSE250196", "ITE", "FICZ")
+ahr$label <- paste(ahr$cohort_label, ahr$module_label, sep = " | ")
+p5a <- ggplot(ahr, aes(x = cohen_d, y = label, fill = module_label)) +
+  geom_col(width = 0.62, colour = "black", linewidth = 0.25) +
+  geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
+  scale_fill_manual(values = c("M0 AHR" = "#5C84B2", "M1 activation" = "#D58A84")) +
+  labs(x = "Cohen's d (ligand minus DMSO)", y = NULL, fill = "Module", title = "Human HUVEC AHR ligands") +
+  theme_pub + theme(legend.position = "bottom")
+
+nf <- read.csv(file.path(project, "results", "NFKB1_siRNA_panel_v1", "candidate_node_panel_effects.csv"), check.names = FALSE)
+nf <- subset(nf, perturbation == "NFKB1_KD")
+nf$module <- factor(nf$module, levels = nf$module[order(nf$percentile)])
+p5b <- ggplot(nf, aes(x = percentile, y = module)) +
+  geom_vline(xintercept = 5, linetype = 2, colour = "black", linewidth = 0.4) +
+  geom_segment(aes(x = 0, xend = percentile, y = module, yend = module), colour = "grey45", linewidth = 0.8) +
+  geom_point(size = 3.0, shape = 21, fill = "black", colour = "black") +
+  labs(x = "Percentile among random siRNA background", y = NULL, title = "NFKB1 knockdown") +
+  theme_pub
+
+hif <- read.csv(file.path(project, "results", "human_endothelial_ahr_validation_v1", "HIF1A_external_check", "HIF1A_shRNA_module_direction.csv"), check.names = FALSE)
+hif <- subset(hif, module %in% c("M0_AHR_core", "M1_endothelial_activation"))
+hif$module_label <- ifelse(hif$module == "M0_AHR_core", "M0 AHR", "M1 activation")
+hif$context <- factor(hif$context, levels = c("normoxia", "hypoxia"))
+p5c <- ggplot(hif, aes(x = context, y = delta_shHIF_minus_NS, fill = module_label)) +
+  geom_col(position = position_dodge(width = 0.72), width = 0.65, colour = "black", linewidth = 0.25) +
+  geom_hline(yintercept = 0, colour = "black", linewidth = 0.4) +
+  scale_fill_manual(values = c("M0 AHR" = "#5C84B2", "M1 activation" = "#D58A84")) +
+  labs(x = NULL, y = "shHIF1A minus control (z)", fill = "Module", title = "HIF1A shRNA (single replicate)") +
+  theme_pub + theme(legend.position = "bottom")
+
+decision <- data.frame(
+  node = factor(c("AHR", "NFKB1", "HIF1A", "ARNT"), levels = rev(c("AHR", "NFKB1", "HIF1A", "ARNT"))),
+  evidence = c("M0 up; M1 up", "M1 high", "M1 up", "No direct human data"),
+  status = factor(c("Stopped", "Stopped", "Deprioritized", "Unresolved"), levels = c("Stopped", "Deprioritized", "Unresolved")),
+  fill = c("#C95A57", "#C95A57", "#E2A65B", "#8CA6C4")
+)
+p5d <- ggplot(decision, aes(x = "Evidence status", y = node, fill = fill)) +
+  geom_tile(colour = "white", linewidth = 0.8) +
+  geom_text(aes(label = paste(status, evidence, sep = "\n")), family = "Times New Roman", colour = "black", size = 2.8, lineheight = 0.95) +
+  scale_fill_identity() +
+  labs(x = NULL, y = NULL, title = "Candidate decision") +
+  theme_pub
+
+p5 <- ((p5a | p5b) / (p5c | p5d)) + plot_layout(heights = c(1, 1)) + plot_annotation(tag_levels = "A")
+ggsave(file.path(outdir, "Figure5_candidate_node_validation_R.png"), p5, width = 10.0, height = 7.0, dpi = 300, bg = "white")
