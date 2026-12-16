@@ -1,0 +1,11 @@
+{
+  "method": "donor-level limma-voom with disease + age + sex",
+  "donors": 11,
+  "genes_after_filter": 8256,
+  "nominal_eligible": 768,
+  "selected_up": 150,
+  "selected_down": 150,
+  "selection_rule": "abs(logFC)>=0.25, P<0.05, top 150 per direction by |moderated t|",
+  "fdr_bh_significant": 1,
+  "design": ["(Intercept)", "disease", "age", "sex_male"]
+}

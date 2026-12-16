@@ -41,6 +41,11 @@ Raw third-party data are not redistributed in this repository.
 6. `paper/scripts/generate_figures_R.R`
 7. `paper/scripts/official_limma_sensitivity.R`
 8. `paper/scripts/statistical_sensitivity_v1.py`
+9. `scripts/build_endothelial_pseudobulk_full_v1.py`
+10. `paper/scripts/endothelial_signature_limma_voom.R`
+11. `scripts/virtual_perturbation_model_v1.py`
+12. `paper/scripts/lincs_l1000_reversal_screen_v1.py`
+13. `paper/scripts/gene_perturbation_reversal_screen_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.
@@ -55,6 +60,8 @@ Adjust the project-root constants when running in another checkout.
 - A DCM-specific hypothesis formed afterward is labelled post-development.
 - Kidney composite and submodule results are reported separately.
 - All negative, opposing, and null results are retained in aggregate tables.
+- Phase A exploratory perturbation and drug reversal results are under
+  `results/virtual_perturbation_v1/`. No candidate passed the docking gate.
 
 ## Computational environment
 

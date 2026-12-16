@@ -1,0 +1,418 @@
+{
+  "user_lists": {
+    "up": 143639300,
+    "down": 143639302
+  },
+  "directions": {
+    "high_genes_perturbation_down": {
+      "n_terms": 2126,
+      "top20": [
+        {
+          "rank": 1,
+          "term": "PARK2 KD human GSE50864 sample 1796",
+          "p": 2.40551928163235e-07,
+          "z": 6.2627359354956935,
+          "combined": 95.44616144037317,
+          "fdr": 0.0004658731907308923,
+          "n_genes": 14,
+          "genes": "PPP1R15A|CDKN1A|VCAM1|SERPINE2|IGFBP5|SDC2|SEMA3A|VEGFC|RASGRP3|NR4A2|ANKMY2|FAS|GBP2|IL13RA2"
+        },
+        {
+          "rank": 2,
+          "term": "ERBB3 drugactivation human GSE22288 sample 1877",
+          "p": 4.3826264414947534e-07,
+          "z": 6.4680943055520235,
+          "combined": 94.6957948603931,
+          "fdr": 0.0004658731907308923,
+          "n_genes": 13,
+          "genes": "THRB|SERPINE2|SEMA3A|TM4SF1|PBX1|PARP8|NR4A2|ANKMY2|STS|BHLHE40|FOSB|FAM171B|GBP2"
+        },
+        {
+          "rank": 3,
+          "term": "LMO3 KD human GSE41712 sample 1785",
+          "p": 1.3682400650263597e-06,
+          "z": 5.809738461890488,
+          "combined": 78.4430031235493,
+          "fdr": 0.0009696261260820136,
+          "n_genes": 13,
+          "genes": "IGFBP5|IL1R1|SEMA3A|ARRDC3|PTPRK|LDB2|TM4SF1|ROBO1|NR4A2|RPS6KA3|PDCD4|PDE7B|CD200"
+        },
+        {
+          "rank": 4,
+          "term": "RRP1B OE human GSE53979 sample 821",
+          "p": 3.997530825774693e-06,
+          "z": 5.2410206571410844,
+          "combined": 65.14501508697427,
+          "fdr": 0.002124687633899249,
+          "n_genes": 13,
+          "genes": "SERPINE2|SEMA3A|TMTC2|ANTXR2|PARP8|ROBO1|NR4A2|ADAMTSL1|BANK1|LYPD6B|CACHD1|EMB|CREB5"
+        },
+        {
+          "rank": 5,
+          "term": "CDK9 knockdown human GSE21751 sample 1900",
+          "p": 1.119074544692969e-05,
+          "z": 5.612397038890626,
+          "combined": 63.983702647975875,
+          "fdr": 0.004758304964034504,
+          "n_genes": 11,
+          "genes": "TCF7L2|IL1R1|DOK5|SEMA3D|SEMA3A|TMTC2|VEGFC|FOSB|AHR|LDB2|LGR4"
+        },
+        {
+          "rank": 6,
+          "term": "Cldn2 OE mouse GSE46006 sample 1551",
+          "p": 2.0892255278503095e-05,
+          "z": 4.171917302485848,
+          "combined": 44.95713166359324,
+          "fdr": 0.00740282245368293,
+          "n_genes": 14,
+          "genes": "CD74|SERPINE2|IGFBP5|CACNA2D1|SEMA3A|LDB2|PARP8|MVB12B|FAM171B|PDE7B|CD36|CD200|JAM2|FERMT2"
+        },
+        {
+          "rank": 7,
+          "term": "ZNF207 OE human GSE9951 sample 1581",
+          "p": 2.5439090539532758e-05,
+          "z": 4.694447789955438,
+          "combined": 49.66361270464331,
+          "fdr": 0.007726215212435235,
+          "n_genes": 12,
+          "genes": "NR4A2|ARL5B|HS3ST3A1|RASSF3|IL1R1|PIR|FAS|IKZF2|TM4SF1|CD200|FERMT2|CREB5"
+        },
+        {
+          "rank": 8,
+          "term": "Inha KO mouse GSE20466 sample 2993",
+          "p": 3.527771041074255e-05,
+          "z": 4.923612702194932,
+          "combined": 50.478153754215576,
+          "fdr": 0.00921245285471483,
+          "n_genes": 11,
+          "genes": "PPP1R15A|IGFBP5|TMTC2|FOSB|PDE7B|AHR|GBP2|IL13RA2|PAM|PBX1|PARP8"
+        },
+        {
+          "rank": 9,
+          "term": "Cd47 KO mouse GSE43133 sample 1832",
+          "p": 3.996561187270936e-05,
+          "z": 4.166595105195363,
+          "combined": 42.197155165119604,
+          "fdr": 0.00921245285471483,
+          "n_genes": 13,
+          "genes": "CALCRL|ARRDC3|NCAPG2|VEGFC|ICAM1|NR4A2|CACHD1|CD38|CD36|GBP2|RAPGEF5|LMCD1|JAM2"
+        },
+        {
+          "rank": 10,
+          "term": "PARK7 KD human GSE17204 sample 2446",
+          "p": 4.3332327632713214e-05,
+          "z": 4.431595720464375,
+          "combined": 44.522520993539935,
+          "fdr": 0.00921245285471483,
+          "n_genes": 12,
+          "genes": "TCF7L2|SERPINB1|HS3ST3A1|ATXN1|SERPINE2|SEMA3A|PIR|LDB2|GBP2|JAM2|PBX1|FERMT2"
+        },
+        {
+          "rank": 11,
+          "term": "AGR2 OE human GSE12513 sample 1844",
+          "p": 5.802117982434291e-05,
+          "z": 5.103232533889468,
+          "combined": 49.780514874156935,
+          "fdr": 0.011213911664232093,
+          "n_genes": 10,
+          "genes": "GALNT7|CRIM1|PIR|FAM171B|AHR|PTPRK|EMB|IKZF2|PAM|ROBO1"
+        },
+        {
+          "rank": 12,
+          "term": "Hif1a KO mouse GSE35111 sample 1406",
+          "p": 6.964878300928226e-05,
+          "z": 4.206792126324897,
+          "combined": 40.267604930592306,
+          "fdr": 0.012339442723144505,
+          "n_genes": 12,
+          "genes": "CD74|ARHGEF12|CALCRL|IGFBP5|BHLHE40|TMTC2|PDCD1LG2|CD36|ANTXR2|RAPGEF5|FERMT2|RASGRP3"
+        },
+        {
+          "rank": 13,
+          "term": "CCAR2 KD human GSE54707 sample 1072",
+          "p": 8.35192959082157e-05,
+          "z": 4.123011664899257,
+          "combined": 38.71686423706839,
+          "fdr": 0.013658617161605121,
+          "n_genes": 12,
+          "genes": "GALNT7|ARNT2|VCAM1|IL1R1|CACNA2D1|BHLHE40|NFATC2|SERPINB9|PDE7B|EMB|PBX1|LGR4"
+        },
+        {
+          "rank": 14,
+          "term": "PDGFRA activemutant human GSE17743 sample 1891",
+          "p": 0.00012951273553121433,
+          "z": 4.607967939651108,
+          "combined": 41.24929100890525,
+          "fdr": 0.019667433981382976,
+          "n_genes": 10,
+          "genes": "SERPINE2|CACNA2D1|GPD2|BHLHE40|FAM171B|EMB|CD36|RAPGEF5|TMEM140|ROBO1"
+        },
+        {
+          "rank": 15,
+          "term": "CDK19 knockdown human GSE38061 sample 1939",
+          "p": 0.00016967885546112068,
+          "z": 4.924442955268889,
+          "combined": 42.752058699365634,
+          "fdr": 0.0240491497806895,
+          "n_genes": 9,
+          "genes": "TTLL7|NR5A2|IL1R1|LYPD6B|ATG4A|AMOTL1|ASCC3|PBX1|LGR4"
+        },
+        {
+          "rank": 16,
+          "term": "Tnfaip6 KO mouse GSE17160 sample 1685",
+          "p": 0.00019399437668143042,
+          "z": 4.373264666368114,
+          "combined": 37.381272982576306,
+          "fdr": 0.025777002801545067,
+          "n_genes": 10,
+          "genes": "CALCRL|ICAM2|TMTC2|CD38|SERPINB9|RAPGEF5|SELE|CD200|FLI1|RASGRP3"
+        },
+        {
+          "rank": 17,
+          "term": "Grhl2 KD mouse GSE40729 sample 2534",
+          "p": 0.00021378098246267375,
+          "z": 4.318222025652366,
+          "combined": 36.49138790187603,
+          "fdr": 0.02673519815974379,
+          "n_genes": 10,
+          "genes": "CDKN1A|VCAM1|ATXN1|THRB|IL1R1|SEMA3A|CACHD1|PIR|SERPINB9|TM4SF1"
+        },
+        {
+          "rank": 18,
+          "term": "DNMT1 Inhibition -  (laccaic acid A) human GSE45804 sample 2762",
+          "p": 0.00023645075132718482,
+          "z": 4.6994080947048475,
+          "combined": 39.23897959989989,
+          "fdr": 0.02792746096231083,
+          "n_genes": 9,
+          "genes": "TCF7L2|CDKN1A|NR5A2|IGFBP5|SDC2|SIDT1|PDCD4|AMOTL1|TMEM140"
+        },
+        {
+          "rank": 19,
+          "term": "EGFR drugactivation human GSE22288 sample 1876",
+          "p": 0.00026305322227954456,
+          "z": 4.628841607565012,
+          "combined": 38.156255046780664,
+          "fdr": 0.029434271082437458,
+          "n_genes": 9,
+          "genes": "NR4A2|STS|ARRDC3|FOSB|FAM171B|PTPRK|GBP2|TM4SF1|PBX1"
+        },
+        {
+          "rank": 20,
+          "term": "Apod KO mouse GSE28643 sample 1266",
+          "p": 0.00029019749915810706,
+          "z": 4.148384353741497,
+          "combined": 33.78837830997222,
+          "fdr": 0.03034648207376919,
+          "n_genes": 10,
+          "genes": "CD74|TCF7L2|CDKN1A|HS3ST3A1|CACNA2D1|GPD2|CRIM1|SIDT1|GAB3|ROBO1"
+        }
+      ]
+    },
+    "low_genes_perturbation_up": {
+      "n_terms": 1997,
+      "top20": [
+        {
+          "rank": 1,
+          "term": "FGFR3 druginhibition human GSE52452 sample 1881",
+          "p": 0.0002158819784645627,
+          "z": 6.260648442466624,
+          "combined": 52.84474799385239,
+          "fdr": 0.2074160977422559,
+          "n_genes": 7,
+          "genes": "TOX3|COL4A3|TMPRSS2|KLHL24|FREM1|MUC20|CYP3A5"
+        },
+        {
+          "rank": 2,
+          "term": "COMMD3-BMI1 KD human GSE7578 sample 129",
+          "p": 0.00032511889237079266,
+          "z": 4.086510263929619,
+          "combined": 32.820070059424424,
+          "fdr": 0.2074160977422559,
+          "n_genes": 10,
+          "genes": "SLC38A1|TENM2|PTPRO|LRRC8A|ATP1A1|SLC39A14|CD99|NFE2L1|DHRS3|LGMN"
+        },
+        {
+          "rank": 3,
+          "term": "PARP2 KD human GSE43981 sample 703",
+          "p": 0.00041087566333863895,
+          "z": 5.60034151894617,
+          "combined": 43.667094402881546,
+          "fdr": 0.2074160977422559,
+          "n_genes": 7,
+          "genes": "TOX3|C1S|BHMT2|WNK3|COBL|PPARGC1A|KNG1"
+        },
+        {
+          "rank": 4,
+          "term": "Ikbkb KO mouse GSE30049 sample 2246",
+          "p": 0.0004154553785523403,
+          "z": 4.335549645390071,
+          "combined": 33.75717631926848,
+          "fdr": 0.2074160977422559,
+          "n_genes": 9,
+          "genes": "CECR2|MME|TMEM116|VEPH1|SLC16A12|KCNJ15|TFCP2L1|PPARGC1A|SGPP2"
+        },
+        {
+          "rank": 5,
+          "term": "Cd47 KO mouse GSE43133 sample 1832",
+          "p": 0.0007956042037756897,
+          "z": 5.90857314148681,
+          "combined": 42.16599293231241,
+          "fdr": 0.31776431898801044,
+          "n_genes": 6,
+          "genes": "DAAM2|STRBP|PTGER3|TFCP2L1|KIFC3|FGFR2"
+        },
+        {
+          "rank": 6,
+          "term": "FLI1 KD human GSE27524 sample 1604",
+          "p": 0.0011786606527881749,
+          "z": 3.718323277230867,
+          "combined": 25.0740539006359,
+          "fdr": 0.39229755393633087,
+          "n_genes": 9,
+          "genes": "PDZD2|MME|DAAM2|PTPRO|SHROOM2|PCTP|KLHL24|IQGAP2|MXD4"
+        },
+        {
+          "rank": 7,
+          "term": "HIF1A KD human GSE44943 sample 2234",
+          "p": 0.0016163870887556898,
+          "z": 3.895286915841338,
+          "combined": 25.03719742878271,
+          "fdr": 0.45885942902908206,
+          "n_genes": 8,
+          "genes": "SULT1C2|STK33|C1S|CDH1|COBL|ABAT|KNG1|DHRS3"
+        },
+        {
+          "rank": 8,
+          "term": "GATA3 Ectopic expression human GSE24249 sample 649",
+          "p": 0.0018381950086292721,
+          "z": 3.4753357898490433,
+          "combined": 21.891039919921873,
+          "fdr": 0.45885942902908206,
+          "n_genes": 9,
+          "genes": "CYFIP2|KIAA1549|CDH1|TFEB|SHROOM2|KLHL24|PPARGC1A|DHRS3|CPEB4"
+        },
+        {
+          "rank": 9,
+          "term": "NR2C2 KO human GSE52452 sample 2714",
+          "p": 0.0021667261757318114,
+          "z": 3.709015032958695,
+          "combined": 22.753093385576665,
+          "fdr": 0.480772463659603,
+          "n_genes": 8,
+          "genes": "FHOD3|PXK|TENM2|SLC35D1|KLHL24|EGFR|FGFR2|DHRS3"
+        },
+        {
+          "rank": 10,
+          "term": "ERBB2 OE human GSE18938 sample 1232",
+          "p": 0.0026429805176579214,
+          "z": 3.586365096114144,
+          "combined": 21.288118135707258,
+          "fdr": 0.5183041857249819,
+          "n_genes": 8,
+          "genes": "CYFIP2|IL4R|MME|ATAD2|ABAT|SLC39A14|EGFR|DHRS3"
+        },
+        {
+          "rank": 11,
+          "term": "Pparg OE mouse GSE10192 sample 2731",
+          "p": 0.002854955454669405,
+          "z": 3.5395136089851005,
+          "combined": 20.7369449779435,
+          "fdr": 0.5183041857249819,
+          "n_genes": 8,
+          "genes": "FHOD3|SH3YL1|MME|GALNT18|ATOH8|EYA4|CSAD|KNG1"
+        },
+        {
+          "rank": 12,
+          "term": "MAP3K7 knockout mouse GSE34417 sample 2057",
+          "p": 0.0039080956383197,
+          "z": 3.353143249742357,
+          "combined": 18.592190386184843,
+          "fdr": 0.565056453935683,
+          "n_genes": 8,
+          "genes": "TOX3|CDH1|KLHL24|IQGAP2|CSAD|DHRS3|LGMN|MXD4"
+        },
+        {
+          "rank": 13,
+          "term": "TP63 knock-down using shRNA targeting p63 transactivating (TA) domain human GSE20286 sample 2453",
+          "p": 0.003978287754944882,
+          "z": 3.3427800847639024,
+          "combined": 18.475223834641557,
+          "fdr": 0.565056453935683,
+          "n_genes": 8,
+          "genes": "PNISR|HSD11B2|SLC38A1|MME|C1S|PCTP|ANK3|FNBP1L"
+        },
+        {
+          "rank": 14,
+          "term": "Cstb KO mouse GSE47516 sample 513",
+          "p": 0.004194727301127921,
+          "z": 3.3120651620566774,
+          "combined": 18.130002740359917,
+          "fdr": 0.565056453935683,
+          "n_genes": 8,
+          "genes": "FHOD3|BBS1|TOX3|HSD11B2|SLC16A12|ATP1A1|FREM1|TRPM3"
+        },
+        {
+          "rank": 15,
+          "term": "HIF1A KD human GSE44943 sample 2235",
+          "p": 0.004244289839276538,
+          "z": 3.6597448353173543,
+          "combined": 19.990187850392456,
+          "fdr": 0.565056453935683,
+          "n_genes": 7,
+          "genes": "SULT1C2|STK33|C1S|CDH1|COBL|KNG1|CPEB4"
+        },
+        {
+          "rank": 16,
+          "term": "Trp53inp2 KO mouse GSE54917 sample 304",
+          "p": 0.0047351030379880425,
+          "z": 3.2425111138809255,
+          "combined": 17.356357174284575,
+          "fdr": 0.5910000479288825,
+          "n_genes": 8,
+          "genes": "KANK1|PNISR|SLC36A2|ABAT|TFCP2L1|CSAD|PPARGC1A|SLC39A14"
+        },
+        {
+          "rank": 17,
+          "term": "Sox9 OE mouse GSE34060 sample 2743",
+          "p": 0.005975008838012371,
+          "z": 3.111678570003591,
+          "combined": 15.932322336496336,
+          "fdr": 0.6790753137685925,
+          "n_genes": 8,
+          "genes": "PARD6B|MME|CDH1|ATP1A1|FNBP1L|FGFR2|DHRS3|CPEB4"
+        },
+        {
+          "rank": 18,
+          "term": "MAP3K7 KD human GSE52452 sample 1810",
+          "p": 0.006120859112586212,
+          "z": 3.4089789214344375,
+          "combined": 17.372336626930295,
+          "fdr": 0.6790753137685925,
+          "n_genes": 7,
+          "genes": "PXK|TENM2|SLC35D1|SLC7A8|KCNJ15|EGFR|DHRS3"
+        },
+        {
+          "rank": 19,
+          "term": "RFWD2 KD human GSE27914 sample 1243",
+          "p": 0.007199962982628126,
+          "z": 3.3016638533879914,
+          "combined": 16.289350920282903,
+          "fdr": 0.7084939001993932,
+          "n_genes": 7,
+          "genes": "ABTB2|HSD11B2|GRB14|KLHL24|CYP3A5|KNG1|DHRS3"
+        },
+        {
+          "rank": 20,
+          "term": "Kras Knock-down, shRNA mouse GSE15326 sample 2247",
+          "p": 0.007222556903761414,
+          "z": 3.0075245996527107,
+          "combined": 14.828739127504457,
+          "fdr": 0.7084939001993932,
+          "n_genes": 8,
+          "genes": "SULT1C2|ATOH8|TMPRSS2|COBL|IQGAP2|PPARGC1A|SGPP2|DHRS3"
+        }
+      ]
+    }
+  }
+}

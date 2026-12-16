@@ -1,0 +1,106 @@
+{
+  "n_donors": 11,
+  "n_endothelial_nuclei": 1702,
+  "n_genes": 35469,
+  "donors": [
+    {
+      "donor_id": "control_1",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 54,
+      "nuclei": 163
+    },
+    {
+      "donor_id": "control_2",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 62,
+      "nuclei": 81
+    },
+    {
+      "donor_id": "control_3",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 61,
+      "nuclei": 259
+    },
+    {
+      "donor_id": "diabetic_1",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 52,
+      "nuclei": 164
+    },
+    {
+      "donor_id": "diabetic_2",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 74,
+      "nuclei": 140
+    },
+    {
+      "donor_id": "diabetic_3",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 57,
+      "nuclei": 142
+    },
+    {
+      "donor_id": "diabetic_4",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 78,
+      "nuclei": 68
+    },
+    {
+      "donor_id": "diabetic_5",
+      "disease": 1,
+      "disease_label": "type 2 diabetes mellitus",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 51,
+      "nuclei": 21
+    },
+    {
+      "donor_id": "healthy_4",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "male",
+      "sex_male": 1,
+      "age": 50,
+      "nuclei": 125
+    },
+    {
+      "donor_id": "healthy_5",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 52,
+      "nuclei": 144
+    },
+    {
+      "donor_id": "healthy_6",
+      "disease": 0,
+      "disease_label": "normal",
+      "sex": "female",
+      "sex_male": 0,
+      "age": 59,
+      "nuclei": 395
+    }
+  ]
+}

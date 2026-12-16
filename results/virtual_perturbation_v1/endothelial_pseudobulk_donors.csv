@@ -1,0 +1,12 @@
+donor_id,disease,disease_label,sex,sex_male,age,nuclei
+control_1,0,normal,male,1,54,163
+control_2,0,normal,male,1,62,81
+control_3,0,normal,female,0,61,259
+diabetic_1,1,type 2 diabetes mellitus,male,1,52,164
+diabetic_2,1,type 2 diabetes mellitus,male,1,74,140
+diabetic_3,1,type 2 diabetes mellitus,female,0,57,142
+diabetic_4,1,type 2 diabetes mellitus,male,1,78,68
+diabetic_5,1,type 2 diabetes mellitus,female,0,51,21
+healthy_4,0,normal,male,1,50,125
+healthy_5,0,normal,female,0,52,144
+healthy_6,0,normal,female,0,59,395
