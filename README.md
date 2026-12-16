@@ -1,0 +1,67 @@
+# IS/AhR endothelial translation-boundary analysis
+
+This repository contains analysis code, locked protocols, aggregate result
+tables, figure-generation code, and verified bibliographic metadata for a study
+of acute indoxyl sulfate-induced endothelial modules across chronic human kidney
+and heart disease contexts.
+
+Manuscript source files, cover letters, supplementary Word documents, and
+unpublished narrative drafts are intentionally excluded.
+
+## Public data accessions
+
+- GSE34259: raw Agilent perturbation scans and GPL6480 annotation
+- GSE116250 and GSE57338: heart-failure development cohorts
+- GSE55296 and GSE161472: independent heart-failure contexts
+- GSE195460: kidney cortex single-nucleus RNA sequencing
+- GSE30528, GSE142025, GSE104948, and GSE104954: external kidney tissue contexts
+- MSigDB 2026.2.Hs Hallmark
+
+Raw third-party data are not redistributed in this repository.
+
+## Repository layout
+
+- `protocol/`: locked module, cohort, scoring, and validation protocols with
+  checksums
+- `scripts/`: analysis and data-validation code
+- `results/`: aggregate donor/sample scores and effect-size tables
+- `paper/scripts/`: figure-generation and reference-verification code
+- `paper/figures/`: publication figure files and editable Draw.io workflow
+- `paper/references_verified.json`: PubMed metadata with Crossref DOI checks
+
+## Main analysis order
+
+1. `scripts/analyze_gse34259_raw_agilent_v1.py`
+2. `scripts/analyze_m0_development_bulk_v1.py`
+3. `scripts/analyze_dcm_ahr_validation_v1.py`
+4. `scripts/analyze_celltype_modules_v1.py`
+5. `scripts/analyze_module_decoupling_v1.py`
+6. `paper/scripts/generate_figures_R.R`
+
+The scripts use explicit project paths from the original analysis environment.
+Adjust the project-root constants when running in another checkout.
+
+## Locked design highlights
+
+- M0 is a six-gene AhR-core score: CYP1A1, CYP1B1, AHRR, TIPARP, NQO1, and F3.
+- M1 is a six-gene endothelial-activation score.
+- Module membership and direction were frozen before heart-disease scoring.
+- The original positive heart-failure hypothesis is reported with its failed
+  Gate 2 outcome.
+- A DCM-specific hypothesis formed afterward is labelled post-development.
+- Kidney composite and submodule results are reported separately.
+- All negative, opposing, and null results are retained in aggregate tables.
+
+## Computational environment
+
+- Python 3.12
+- NumPy, pandas, SciPy, statsmodels, anndata, h5py
+- R 4.6.2 with ggplot2 and patchwork
+- limma-compatible moderated t-statistics implemented through the
+  InMoose-light Python port
+
+## Code and data request
+
+All aggregate files required for the reported effect sizes and figures are
+included. The repository contains no participant-level clinical records or
+unpublished manuscript text.
