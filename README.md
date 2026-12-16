@@ -26,7 +26,9 @@ Raw third-party data are not redistributed in this repository.
 - `scripts/`: analysis and data-validation code
 - `results/`: aggregate donor/sample scores and effect-size tables
 - `paper/scripts/`: figure-generation and reference-verification code
-- `paper/figures/`: publication figure files and editable Draw.io workflow
+- `paper/figures/`: publication figures, editable technical workflow, and
+  Graphical Abstract
+- `paper/source_data/`: source tables used to draw Figures 2–4
 - `paper/references_verified.json`: PubMed metadata with Crossref DOI checks
 
 ## Main analysis order

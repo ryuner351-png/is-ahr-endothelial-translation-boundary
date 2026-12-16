@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net" modified="2026-12-16T00:00:00.000Z" agent="Codex" version="24.0.0" type="device">
+  <diagram id="graphical-abstract" name="Graphical Abstract">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Acute IS/AhR perturbation shows context-dependent translation in chronic human disease" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="25" width="900" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="acute" value="ACUTE PERTURBATION&#xa;GSE34259 raw Agilent scans&#xa;7 IS vs 7 KCl HUVEC&#xa;&#xa;AhR-core M0 induced&#xa;CYP1B1 | CYP1A1 | AHRR&#xa;TIPARP | NQO1 | F3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E8F5;strokeColor=#000000;fontColor=#000000;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="55" y="150" width="300" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="freeze" value="PROTOCOL-LOCKED MODULES&#xa;&#xa;M0: focused AhR core&#xa;M1: endothelial activation&#xa;&#xa;Perturbation-only selection&#xa;Fixed direction and equal weights" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1DD;strokeColor=#000000;fontColor=#000000;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="450" y="150" width="300" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="heart" value="CHRONIC HEART FAILURE&#xa;&#xa;Development: GSE116250 + GSE57338&#xa;M0 direction comparatively negative&#xa;Meta-analysis d = -0.17&#xa;&#xa;Etiology validation&#xa;GSE55296: DCM and ICM both lower&#xa;GSE161472: positive context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5DFDD;strokeColor=#000000;fontColor=#000000;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="845" y="115" width="310" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="kidney" value="KIDNEY ENDOTHELIAL CONTEXT&#xa;&#xa;GSE195460 donor pseudobulk&#xa;Composite score comparatively near zero&#xa;AHR core lower | activation higher&#xa;Activation-AHR paired contrast positive&#xa;&#xa;External glomerular tissues&#xa;Partly reproduce the two-axis pattern" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9E1F4;strokeColor=#000000;fontColor=#000000;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="450" y="430" width="300" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="boundary" value="TRANSLATIONAL BOUNDARY&#xa;&#xa;Acute composite signatures may mask opposing subaxes.&#xa;Tissue, etiology, duration, and cell composition shape translation.&#xa;Chronic disease associations do not establish toxin causality." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1CC;strokeColor=#000000;fontColor=#000000;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="55" y="455" width="300" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="acute" target="freeze"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="freeze" target="heart"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="freeze" target="kidney"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="kidney" target="boundary"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
