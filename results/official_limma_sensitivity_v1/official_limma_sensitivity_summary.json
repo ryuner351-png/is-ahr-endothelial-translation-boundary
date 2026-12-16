@@ -1,0 +1,181 @@
+{
+  "analysis_id": "GSE34259_official_R_limma_sensitivity_v1",
+  "limma_version": "4.0.0",
+  "samples": ["KCl 4 hours replicate 1", "KCl 4 hours replicate 2", "KCl 4 hours replicate 3", "KCl 4 hours replicate 4", "KCl 4 hours replicate 5", "KCl 4 hours replicate 6", "KCl 4 hours replicate 7", "IS 4 hours replicate 1", "IS 4 hours replicate 2", "IS 4 hours replicate 3", "IS 4 hours replicate 4", "IS 4 hours replicate 5", "IS 4 hours replicate 6", "IS 4 hours replicate 7"],
+  "groups": {
+    "KCl": 7,
+    "IS": 7
+  },
+  "array_weights": {
+    "KCl 4 hours replicate 1": 0.27139787853631808,
+    "KCl 4 hours replicate 2": 0.33572053980109945,
+    "KCl 4 hours replicate 3": 1.9069842049092394,
+    "KCl 4 hours replicate 4": 1.7593110573937483,
+    "KCl 4 hours replicate 5": 1.5975933911854514,
+    "KCl 4 hours replicate 6": 2.7664630106717611,
+    "KCl 4 hours replicate 7": 1.3670493371513328,
+    "IS 4 hours replicate 1": 0.27618112328526434,
+    "IS 4 hours replicate 2": 0.35724027870001235,
+    "IS 4 hours replicate 3": 0.48719457795089965,
+    "IS 4 hours replicate 4": 1.8086622487561554,
+    "IS 4 hours replicate 5": 1.4468420113179641,
+    "IS 4 hours replicate 6": 3.0145610425842491,
+    "IS 4 hours replicate 7": 1.4278779080428341
+  },
+  "inmoose_vs_official": {
+    "n_genes": 15066,
+    "pearson_logFC": 1,
+    "spearman_logFC": 0.99999999999999978,
+    "sign_concordance": 1,
+    "max_abs_logFC_difference": 6.9388939039072284e-15,
+    "top100_overlap": 1,
+    "top1000_overlap": 1
+  },
+  "module_markers": [
+    {
+      "gene": "CYP1A1",
+      "official_logFC": 3.1776810000783065,
+      "official_t": 4.5491404772625881,
+      "official_P": 0.00040165658964610605,
+      "official_BH": 0.33618656553379078,
+      "robust_logFC": 3.1776810000783065,
+      "robust_P": 0.00039201119532408178,
+      "weighted_logFC": 3.0289125230591543,
+      "weighted_P": 0.00019384560822918842,
+      "_row": "CYP1A1"
+    },
+    {
+      "gene": "CYP1B1",
+      "official_logFC": 5.9354884122005132,
+      "official_t": 7.9911699232307809,
+      "official_P": 9.8976958943996071e-07,
+      "official_BH": 0.0074559343172512244,
+      "robust_logFC": 5.9354884122005132,
+      "robust_P": 9.5677891596158182e-07,
+      "weighted_logFC": 6.449654878469512,
+      "weighted_P": 1.7375501897895419e-08,
+      "_row": "CYP1B1"
+    },
+    {
+      "gene": "AHRR",
+      "official_logFC": 2.0281144615317017,
+      "official_t": 5.6944325404552636,
+      "official_P": 4.5663058799033574e-05,
+      "official_BH": 0.13759192877324797,
+      "robust_logFC": 2.0281144615317017,
+      "robust_P": 4.7409114371400723e-05,
+      "weighted_logFC": 1.9771760885382808,
+      "weighted_P": 3.4064757572813988e-05,
+      "_row": "AHRR"
+    },
+    {
+      "gene": "TIPARP",
+      "official_logFC": 1.8242701351437483,
+      "official_t": 11.086438729653191,
+      "official_P": 1.534604072674968e-08,
+      "official_BH": 0.00023120344958921067,
+      "robust_logFC": 1.8242701351437483,
+      "robust_P": 1.0505231682153706e-08,
+      "weighted_logFC": 1.8197630507768452,
+      "weighted_P": 3.1037346080038734e-10,
+      "_row": "TIPARP"
+    },
+    {
+      "gene": "NQO1",
+      "official_logFC": 0.54226095538675512,
+      "official_t": 1.6905376745970793,
+      "official_P": 0.11197849871360213,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.54226095538675512,
+      "robust_P": 0.11090331481771606,
+      "weighted_logFC": 0.53611036452006178,
+      "weighted_P": 0.029346867994135297,
+      "_row": "NQO1"
+    },
+    {
+      "gene": "F3",
+      "official_logFC": 1.6607266402840728,
+      "official_t": 5.0406040241267522,
+      "official_P": 0.00015487050528052864,
+      "official_BH": 0.2058608863014372,
+      "robust_logFC": 1.6607266402840728,
+      "robust_P": 0.00017469830725884742,
+      "weighted_logFC": 1.4686287095488089,
+      "weighted_P": 0.00045563013394282466,
+      "_row": "F3"
+    },
+    {
+      "gene": "ICAM1",
+      "official_logFC": 0.69421642950335594,
+      "official_t": 2.6560296809241595,
+      "official_P": 0.018191295482579563,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.69421642950335594,
+      "robust_P": 0.017503797925972692,
+      "weighted_logFC": 0.52240025599589834,
+      "weighted_P": 0.02887724870668619,
+      "_row": "ICAM1"
+    },
+    {
+      "gene": "SELE",
+      "official_logFC": 0.88267533745634541,
+      "official_t": 1.5095254437269348,
+      "official_P": 0.15232390433762771,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.88267533745634541,
+      "robust_P": 0.15129981277518759,
+      "weighted_logFC": 0.73218920654870301,
+      "weighted_P": 0.17309901577218639,
+      "_row": "SELE"
+    },
+    {
+      "gene": "CCL2",
+      "official_logFC": 0.48326260285581918,
+      "official_t": 1.165200565833739,
+      "official_P": 0.26246906454691316,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.48326260285581918,
+      "robust_P": 0.25907601478029102,
+      "weighted_logFC": 0.424591132267713,
+      "weighted_P": 0.29701794321893499,
+      "_row": "CCL2"
+    },
+    {
+      "gene": "CXCL8",
+      "official_logFC": 0.8376044664036173,
+      "official_t": 1.1315427691017681,
+      "official_P": 0.27592089171619905,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.8376044664036173,
+      "robust_P": 0.27536097064695686,
+      "weighted_logFC": 0.85179650051676004,
+      "weighted_P": 0.11623693996002608,
+      "_row": "CXCL8"
+    },
+    {
+      "gene": "IL6",
+      "official_logFC": 0.2806648744591852,
+      "official_t": 1.4487137153191714,
+      "official_P": 0.16837966036826901,
+      "official_BH": 0.9999723950332795,
+      "robust_logFC": 0.2806648744591852,
+      "robust_P": 0.16702284488394165,
+      "weighted_logFC": 0.24769529023609801,
+      "weighted_P": 0.20369362204658015,
+      "_row": "IL6"
+    },
+    {
+      "gene": "PTGS2",
+      "official_logFC": 1.6483307928018489,
+      "official_t": 4.4384843406871335,
+      "official_P": 0.00049961370065019117,
+      "official_BH": 0.39188981250727034,
+      "robust_logFC": 1.6483307928018489,
+      "robust_P": 0.00047909725864522725,
+      "weighted_logFC": 1.6380704487837685,
+      "weighted_P": 8.4954952236870315e-05,
+      "_row": "PTGS2"
+    }
+  ],
+  "interpretation": "Technical sensitivity only; official limma was run on the locked quantile-normalized gene matrix and cannot replace the frozen primary."
+}

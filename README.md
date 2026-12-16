@@ -37,6 +37,8 @@ Raw third-party data are not redistributed in this repository.
 4. `scripts/analyze_celltype_modules_v1.py`
 5. `scripts/analyze_module_decoupling_v1.py`
 6. `paper/scripts/generate_figures_R.R`
+7. `paper/scripts/official_limma_sensitivity.R`
+8. `paper/scripts/statistical_sensitivity_v1.py`
 
 The scripts use explicit project paths from the original analysis environment.
 Adjust the project-root constants when running in another checkout.

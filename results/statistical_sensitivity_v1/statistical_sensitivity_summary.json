@@ -1,0 +1,222 @@
+{
+  "analysis_id": "POST_LOCK_STATISTICAL_SENSITIVITY_v1",
+  "status": "technical sensitivity only; locked primary results remain unchanged",
+  "methods": {
+    "HC3": "heteroscedasticity-consistent ordinary least squares",
+    "permutation": "100,000 Monte Carlo label permutations per two-group contrast",
+    "meta_sensitivity": "Hartung-Knapp-Sidik-Jonkman with t(k-1) inference"
+  },
+  "HC3_all_contrasts": [
+    {
+      "cohort": "GSE116250",
+      "contrast": "HF_vs_NF",
+      "outcome": "M0_AHR_core",
+      "n": 64,
+      "beta_standardized_outcome": -0.23825655484637848,
+      "HC3_se": 0.27593188403609253,
+      "HC3_t": -0.8634614868038011,
+      "HC3_p_two_sided": 0.3878837857265077,
+      "HC3_ci95": [
+        -0.7790731097434025,
+        0.3025600000506456
+      ],
+      "model": "z(outcome) ~ HF + age + sex_male"
+    },
+    {
+      "cohort": "GSE116250",
+      "contrast": "HF_vs_NF",
+      "outcome": "M1_endothelial_activation",
+      "n": 64,
+      "beta_standardized_outcome": 0.4279423484002989,
+      "HC3_se": 0.20102671884558984,
+      "HC3_t": 2.1287834316641496,
+      "HC3_p_two_sided": 0.0332721823271124,
+      "HC3_ci95": [
+        0.033937219532683416,
+        0.8219474772679143
+      ],
+      "model": "z(outcome) ~ HF + age + sex_male"
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "HF_vs_NF",
+      "outcome": "M0_AHR_core",
+      "n": 313,
+      "beta_standardized_outcome": -0.10591564034383795,
+      "HC3_se": 0.13313772529494566,
+      "HC3_t": -0.7955343995039612,
+      "HC3_p_two_sided": 0.42630270906402534,
+      "HC3_ci95": [
+        -0.36686078690551877,
+        0.1550295062178429
+      ],
+      "model": "z(outcome) ~ HF + age + sex_male"
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "HF_vs_NF",
+      "outcome": "M1_endothelial_activation",
+      "n": 313,
+      "beta_standardized_outcome": -0.09225682699270715,
+      "HC3_se": 0.12003114295231875,
+      "HC3_t": -0.7686074190708599,
+      "HC3_p_two_sided": 0.44212639986459623,
+      "HC3_ci95": [
+        -0.3275135442024306,
+        0.1429998902170163
+      ],
+      "model": "z(outcome) ~ HF + age + sex_male"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "DCM_vs_Control",
+      "outcome": "M0_AHR_core",
+      "n": 22,
+      "beta_standardized_outcome": -1.3953703293009,
+      "HC3_se": 0.3743201012282889,
+      "HC3_t": -3.7277461849421147,
+      "HC3_p_two_sided": 0.0001931998040068376,
+      "HC3_ci95": [
+        -2.1290242463977336,
+        -0.6617164122040666
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "DCM_vs_Control",
+      "outcome": "M1_endothelial_activation",
+      "n": 22,
+      "beta_standardized_outcome": -1.5375841187626584,
+      "HC3_se": 0.4098831268965969,
+      "HC3_t": -3.7512744923275454,
+      "HC3_p_two_sided": 0.00017593795398768296,
+      "HC3_ci95": [
+        -2.340940285350649,
+        -0.7342279521746677
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "ICM_vs_Control",
+      "outcome": "M0_AHR_core",
+      "n": 21,
+      "beta_standardized_outcome": -1.3313400683338803,
+      "HC3_se": 0.4193112633801308,
+      "HC3_t": -3.175063931270887,
+      "HC3_p_two_sided": 0.0014980349248967545,
+      "HC3_ci95": [
+        -2.1531750428709255,
+        -0.5095050937968351
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "ICM_vs_Control",
+      "outcome": "M1_endothelial_activation",
+      "n": 21,
+      "beta_standardized_outcome": -1.2626133599837985,
+      "HC3_se": 0.39681997644770095,
+      "HC3_t": -3.181829128882591,
+      "HC3_p_two_sided": 0.001463481330324509,
+      "HC3_ci95": [
+        -2.040366222167325,
+        -0.4848604978002722
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "DCM_vs_ICM",
+      "outcome": "M0_AHR_core",
+      "n": 23,
+      "beta_standardized_outcome": -0.06403026096702,
+      "HC3_se": 0.3064687475486987,
+      "HC3_t": -0.20892916970871694,
+      "HC3_p_two_sided": 0.8345035325003985,
+      "HC3_ci95": [
+        -0.6646979685495674,
+        0.5366374466155274
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE55296",
+      "contrast": "DCM_vs_ICM",
+      "outcome": "M1_endothelial_activation",
+      "n": 23,
+      "beta_standardized_outcome": -0.2749707587788603,
+      "HC3_se": 0.25338931394505126,
+      "HC3_t": -1.0851710930417888,
+      "HC3_p_two_sided": 0.2778458846311578,
+      "HC3_ci95": [
+        -0.7716046881784737,
+        0.22166317062075308
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE161472",
+      "contrast": "HFrEF_vs_NF",
+      "outcome": "M0_AHR_core",
+      "n": 21,
+      "beta_standardized_outcome": 0.5489501107527036,
+      "HC3_se": 0.47722565852501486,
+      "HC3_t": 1.1502946267586933,
+      "HC3_p_two_sided": 0.25002254316075867,
+      "HC3_ci95": [
+        -0.38639499245473574,
+        1.4842952139601429
+      ],
+      "model": "z(outcome) ~ HF"
+    },
+    {
+      "cohort": "GSE161472",
+      "contrast": "HFrEF_vs_NF",
+      "outcome": "M1_endothelial_activation",
+      "n": 21,
+      "beta_standardized_outcome": 0.8029782999797366,
+      "HC3_se": 0.3879972595599147,
+      "HC3_t": 2.069546318163467,
+      "HC3_p_two_sided": 0.03849484956751142,
+      "HC3_ci95": [
+        0.042517645142064575,
+        1.5634389548174086
+      ],
+      "model": "z(outcome) ~ HF"
+    }
+  ],
+  "HKSJ_development_HF": [
+    {
+      "k": 2,
+      "HKSJ_d": -0.17060543777690382,
+      "HKSJ_se": 0.01547173107695853,
+      "HKSJ_ci95": [
+        -0.36719242046377554,
+        0.025981544909967874
+      ],
+      "HKSJ_p_two_sided": 0.057575777678316606,
+      "Q": 0.020956629275250407,
+      "tau2_DL": 0.0,
+      "t_critical_df1": 12.706204736174694,
+      "outcome": "M0_AHR_core"
+    },
+    {
+      "k": 2,
+      "HKSJ_d": 0.07263851966817737,
+      "HKSJ_se": 0.31530635091126286,
+      "HKSJ_ci95": [
+        -3.933708529626471,
+        4.078985568962826
+      ],
+      "HKSJ_p_two_sided": 0.8558540217846997,
+      "Q": 1.0,
+      "tau2_DL": 0.15352413952060784,
+      "t_critical_df1": 12.706204736174694,
+      "outcome": "M1_endothelial_activation"
+    }
+  ],
+  "interpretive_boundary": "HC3, permutation and HKSJ checks assess numerical and small-sample robustness. They do not replace the locked effect sizes or create a new positive endpoint."
+}
