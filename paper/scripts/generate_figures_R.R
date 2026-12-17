@@ -28,39 +28,34 @@ theme_pub <- theme_classic(base_family = "Times New Roman", base_size = 10) +
 
 # Figure 1: technical roadmap
 boxes <- data.frame(
-  xmin = rep(c(1, 5), 5),
-  xmax = rep(c(4, 8), 5),
-  ymin = rep(c(8.4, 6.4, 4.4, 2.4, 0.4), each = 2),
-  ymax = rep(c(9.6, 7.6, 5.6, 3.6, 1.6), each = 2),
+  xmin = c(1, 5, 1, 5, 1, 5, 2.2, 1),
+  xmax = c(4, 8, 4, 8, 4, 8, 7.0, 8),
+  ymin = c(8.7, 8.7, 6.3, 6.3, 3.8, 3.8, 1.8, 0.2),
+  ymax = c(9.8, 9.8, 7.6, 7.6, 5.2, 5.2, 3.0, 1.2),
   label = c(
     "GSE34259 raw Agilent scans\n7 IS vs 7 KCl HUVEC",
     "Gate 1: perturbation-only freeze\nM0 AHR core | M1 activation",
-    "Heart development\nGSE116250 + GSE57338",
-    "Gate 2 outcome\noriginal positive hypothesis failed",
-    "Post-development hypothesis\nDCM-specific AHR suppression",
-    "Locked validation outcome\nspecificity and direction failed",
-    "Kidney endothelial snRNA\nGSE195460 donor pseudobulk",
+    "Heart-failure arm\nGSE116250 + GSE57338",
+    "Kidney arm\nGSE195460 endothelial snRNA",
+    "Gate 2: original positive hypothesis failed\nPost-development: DCM validation\nspecificity and direction failed",
     "Independent kidney contexts\nGSE209781 endothelium + GSE273763 bulk",
     "External human endothelial checks\nAHR ligands | NFKB1 | HIF1A | ARNT",
     "Translational boundary\ncontext-dependent submodule structure"
   ),
-  fill = c(
-    "#D9E8F5", "#D9E8F5", "#E2EED8", "#F5DFDD", "#FFF1CC",
-    "#F5DFDD", "#E9E1F4", "#E9E1F4", "#F3E5D8", "#DDECEF"
-  )
+  fill = c("#D9E8F5", "#D9E8F5", "#E2EED8", "#E9E1F4", "#F5DFDD", "#E9E1F4", "#F3E5D8", "#DDECEF")
 )
 arrows <- data.frame(
-  x = c(4.0, 6.5, 4.0, 6.5, 4.0, 6.5, 4.0, 6.5, 4.0),
-  y = c(9.0, 8.4, 7.0, 6.4, 5.0, 4.4, 3.0, 2.4, 1.0),
-  xend = c(5.0, 2.5, 5.0, 2.5, 5.0, 2.5, 5.0, 2.5, 5.0),
-  yend = c(9.0, 7.6, 7.0, 5.6, 5.0, 3.6, 3.0, 1.6, 1.0)
+  x = c(4.0, 6.0, 6.5, 2.5, 6.5, 2.5, 6.5, 4.6, 4.6),
+  y = c(9.25, 8.7, 8.7, 6.3, 6.3, 3.8, 3.8, 1.8, 1.8),
+  xend = c(5.0, 2.5, 6.5, 2.5, 6.5, 3.4, 5.8, 4.6, 4.6),
+  yend = c(9.25, 7.6, 7.6, 5.2, 5.2, 3.0, 3.0, 1.2, 1.2)
 )
 p1 <- ggplot() +
   geom_rect(data = boxes, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = fill), colour = "black", linewidth = 0.45) +
   geom_text(data = boxes, aes(x = (xmin + xmax) / 2, y = (ymin + ymax) / 2, label = label), family = "Times New Roman", colour = "black", size = 3.1, lineheight = 0.95) +
   geom_segment(data = arrows, aes(x = x, y = y, xend = xend, yend = yend), arrow = arrow(length = unit(0.12, "inches")), colour = "black", linewidth = 0.45) +
   scale_fill_identity() +
-  coord_cartesian(xlim = c(0.5, 8.5), ylim = c(0.2, 10.0), clip = "off") +
+  coord_cartesian(xlim = c(0.5, 8.5), ylim = c(0.0, 10.1), clip = "off") +
   labs(title = "Protocol-locked analytical workflow and translational boundaries") +
   theme_void(base_family = "Times New Roman") +
   theme(plot.title = element_text(face = "bold", colour = "black", size = 13, hjust = 0.5))

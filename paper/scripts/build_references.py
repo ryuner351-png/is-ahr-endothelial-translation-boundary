@@ -24,7 +24,34 @@ PMIDS = [
     "24599027", "34088950", "30419824", "25528681", "33787284",
     "33118835", "39443792", "35732739", "36790929", "31915373",
     "41310709", "40335066", "37587341", "33969404", "36769209",
+    "40089572", "29724730", "39907700", "37586410", "22121215",
+    "29059365", "39571905",
 ]
+ARTICLE_NUMBERS = {
+    "32260489": "229",
+    "36394956": "e158183",
+    "41227374": "1729",
+    "36769209": "2887",
+}
+
+
+def clean_journal(name: str) -> str:
+    lowered = name.lower()
+    if lowered.startswith("advanced science"):
+        return "Advanced Science"
+    if lowered.startswith("journal of molecular medicine"):
+        return "Journal of Molecular Medicine"
+    if lowered.startswith("faseb journal"):
+        return "FASEB Journal"
+    if lowered.startswith("journal of the american society of nephrology"):
+        return "Journal of the American Society of Nephrology"
+    if lowered.startswith("integrative biology"):
+        return "Integrative Biology"
+    if lowered.startswith("plos one") or lowered.startswith("plos one"):
+        return "PLoS One"
+    if lowered.startswith("nucleic acids research"):
+        return "Nucleic Acids Research"
+    return name
 
 
 def normalize(text: str) -> str:
@@ -112,12 +139,16 @@ def main():
         author_text = ", ".join(authors[:6]) + (", et al." if len(authors) > 6 else ".")
         year_match = re.search(r"(19|20)\d{2}", r["pubdate"])
         year = year_match.group(0) if year_match else r["pubdate"]
-        pages = f",{r['pages']}" if r["pages"] else ""
-        volume = f",{r['volume']}" if r["volume"] else ""
+        pages = r["pages"] or ARTICLE_NUMBERS.get(r["pmid"], "")
+        volume = r["volume"]
         issue = f"({r['issue']})" if r["issue"] else ""
+        location = f"{volume}{issue}"
+        if pages:
+            location += f":{pages}"
+        location = f";{location}" if location else ""
         lines.append(
-            f"{r['number']}. {author_text} {r['title']} {r['journal']}. "
-            f"{year}{volume}{issue}{pages}. doi:{r['doi']}."
+            f"{r['number']}. {author_text} {r['title']} {clean_journal(r['journal'])}. "
+            f"{year}{location}. doi:{r['doi']}."
         )
     (OUT / "references_formatted.txt").write_text(
         "\n".join(lines) + "\n", encoding="utf-8"
