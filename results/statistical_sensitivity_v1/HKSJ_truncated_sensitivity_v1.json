@@ -1,0 +1,32 @@
+{
+  "analysis_id": "HKSJ_TRUNCATED_SENSITIVITY_v1",
+  "source": "results\\statistical_sensitivity_v1\\HKSJ_descriptive_meta_sensitivity.csv",
+  "results": [
+    {
+      "outcome": "M0_AHR_core",
+      "k": 2,
+      "hksj_d": -0.17060543777690382,
+      "q_untruncated": 0.020956629275250407,
+      "q_truncated": 1.0,
+      "se_truncated": 0.1068755081674662,
+      "ci95_low": -1.52858752583544,
+      "ci95_high": 1.1873766502816325,
+      "t_critical_df1": 12.706204736174694,
+      "p_two_sided": 0.35627801864184283,
+      "note": "Modified HKSJ variance scaling max(1,q); k=2 makes intervals highly model-dependent."
+    },
+    {
+      "outcome": "M1_endothelial_activation",
+      "k": 2,
+      "hksj_d": 0.07263851966817737,
+      "q_untruncated": 1.0,
+      "q_truncated": 1.0,
+      "se_truncated": 0.31530635091126286,
+      "ci95_low": -3.933708529626471,
+      "ci95_high": 4.078985568962826,
+      "t_critical_df1": 12.706204736174694,
+      "p_two_sided": 0.8558540217846997,
+      "note": "Modified HKSJ variance scaling max(1,q); k=2 makes intervals highly model-dependent."
+    }
+  ]
+}

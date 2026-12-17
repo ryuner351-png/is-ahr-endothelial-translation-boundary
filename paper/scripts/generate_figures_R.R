@@ -34,7 +34,7 @@ boxes <- data.frame(
   ymax = rep(c(9.6, 7.6, 5.6, 3.6, 1.6), each = 2),
   label = c(
     "GSE34259 raw Agilent scans\n7 IS vs 7 KCl HUVEC",
-    "Perturbation-only module freeze\nM0 AHR core | M1 activation",
+    "Gate 1: perturbation-only freeze\nM0 AHR core | M1 activation",
     "Heart development\nGSE116250 + GSE57338",
     "Gate 2 outcome\noriginal positive hypothesis failed",
     "Post-development hypothesis\nDCM-specific AHR suppression",
@@ -118,11 +118,22 @@ dev <- dev_all
 dev <- subset(dev, contrast == "HF_vs_NF" & outcome %in% c("M0_AHR_core", "M1_endothelial_activation"))
 dev$module <- ifelse(dev$outcome == "M0_AHR_core", "M0 AHR", "M1 activation")
 dev$cohort2 <- dev$cohort
-p3a <- ggplot(dev, aes(x = cohen_d, y = cohort2, shape = module)) +
+parse_ci <- function(x) {
+  parts <- strsplit(gsub("\\[|\\]", "", as.character(x)), ",", fixed = TRUE)
+  matrix(as.numeric(unlist(parts)), ncol = 2, byrow = TRUE)
+}
+dev_ci <- parse_ci(dev$cohen_d_ci95)
+dev$ci_low <- dev_ci[, 1]
+dev$ci_high <- dev_ci[, 2]
+dev$y_base <- ifelse(dev$cohort == "GSE57338", 2, 1)
+dev$y_pos <- dev$y_base + ifelse(dev$module == "M0 AHR", -0.12, 0.12)
+p3a <- ggplot(dev, aes(x = cohen_d, y = y_pos, shape = module)) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
-  geom_point(size = 3.2, colour = "black", fill = "white", stroke = 0.9) +
+  geom_errorbar(aes(xmin = ci_low, xmax = ci_high), orientation = "y", width = 0.12, colour = "black", linewidth = 0.45) +
+  geom_point(size = 3.0, colour = "black", fill = "white", stroke = 0.9) +
   scale_shape_manual(values = c("M0 AHR" = 21, "M1 activation" = 22)) +
-  scale_x_continuous(limits = c(-0.5, 0.55), breaks = c(-0.4, -0.2, 0, 0.2, 0.4)) +
+  scale_x_continuous(limits = c(-1.2, 1.2), breaks = c(-1, -0.5, 0, 0.5, 1)) +
+  scale_y_continuous(breaks = c(1, 2), labels = c("GSE116250", "GSE57338")) +
   labs(x = "Cohen's d (HF minus NF)", y = NULL, shape = "Module", title = "Development cohorts") +
   theme_pub + theme(legend.position = "bottom")
 
@@ -162,23 +173,28 @@ p3b <- ggplot(heat_all, aes(x = "M0 AHR core", y = label, fill = d)) +
   geom_text(aes(label = sprintf("%.2f", d), colour = text_colour), family = "Times New Roman", size = 3.0) +
   scale_colour_identity() +
   scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0, limits = c(-2, 1)) +
-  labs(x = NULL, y = NULL, fill = "Cohen's d", title = "Effect-direction map") +
-  theme_pub + theme(axis.text.x = element_text(angle = 35, hjust = 1))
+  labs(x = "M0 (AHR core) module", y = NULL, fill = "Cohen's d", title = "Effect-direction map") +
+  theme_pub + theme(axis.text.x = element_text(angle = 0, hjust = 0.5))
 p3 <- (p3a | p3b) + plot_layout(widths = c(0.9, 1.4)) + plot_annotation(tag_levels = "A")
 ggsave(file.path(outdir, "Figure3_heart_effects_R.png"), p3, width = 9.2, height = 4.9, dpi = 300, bg = "white")
 
 # Figure 4: kidney submodule decoupling and context
 sn <- read.csv(file.path(project, "results", "module_decoupling_v1", "snrna_component_effects_v1.csv"), check.names = FALSE)
-endo <- subset(sn, lineage == "Endothelial" & outcome %in% c("A_AHR_core", "A_endothelial_activation", "A_metabolic_ER_stress_reprogramming", "Module_A", "generic_inflammation", "generic_ECM_EMT"))
+endo <- subset(sn, lineage == "Endothelial" & outcome %in% c("A_AHR_core", "A_endothelial_activation", "A_metabolic_ER_stress_reprogramming", "Module_A", "generic_inflammation", "generic_ECM_EMT", "endothelial_content_proxy"))
 map <- c(
   A_AHR_core = "AHR core", A_endothelial_activation = "Activation",
   A_metabolic_ER_stress_reprogramming = "Metabolic/ER", Module_A = "Composite",
-  generic_inflammation = "Generic inflammation", generic_ECM_EMT = "Generic ECM/EMT"
+  generic_inflammation = "Generic inflammation", generic_ECM_EMT = "Generic ECM/EMT",
+  endothelial_content_proxy = "Endothelial content proxy"
 )
 endo$label <- unname(map[endo$outcome])
-endo$label <- factor(endo$label, levels = tail(endo$label[order(endo$cohen_d)], 6))
+endo$label <- factor(endo$label, levels = tail(endo$label[order(endo$cohen_d)], 7))
+endo_ci <- parse_ci(endo$cohen_d_ci95)
+endo$ci_low <- endo_ci[, 1]
+endo$ci_high <- endo_ci[, 2]
 p4a <- ggplot(endo, aes(x = cohen_d, y = label)) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
+  geom_errorbar(aes(xmin = ci_low, xmax = ci_high), orientation = "y", width = 0.18, colour = "black", linewidth = 0.45) +
   geom_segment(aes(x = 0, xend = cohen_d, y = label, yend = label), colour = "grey45", linewidth = 0.8) +
   geom_point(size = 3.0, shape = 21, fill = "black", colour = "black") +
   labs(x = "Cohen's d (DKD minus control)", y = NULL, title = "Endothelial donor pseudobulk") +
@@ -216,11 +232,21 @@ indep_row <- data.frame(
 )
 bb <- rbind(bb[, c("context", "module", "cohen_d")], indep_row)
 bb$text_colour <- ifelse(bb$cohen_d < -1.2, "white", "black")
+context_order <- c(
+  "GSE30528 glomerulus (GPL571)",
+  "GSE104948 glomerulus (GPL22945)",
+  "GSE104948 glomerulus (GPL24120)",
+  "GSE104954 tubule (GPL22945)",
+  "GSE104954 tubule (GPL24120)",
+  "GSE142025 whole kidney",
+  "GSE273763 independent bulk"
+)
+bb$context <- factor(bb$context, levels = rev(context_order))
 p4c <- ggplot(bb, aes(x = module, y = context, fill = cohen_d)) +
   geom_tile(colour = "white", linewidth = 0.8) +
   geom_text(aes(label = sprintf("%.2f", cohen_d), colour = text_colour), family = "Times New Roman", size = 2.9) +
   scale_colour_identity() +
-  scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0) +
+  scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0, limits = c(-2.2, 2.2), oob = scales::squish) +
   labs(x = NULL, y = NULL, fill = "Cohen's d", title = "External kidney tissue contexts") +
   theme_pub
 
@@ -232,12 +258,14 @@ rep4$label <- c(
   paired_decoupling_activation_minus_AHR = "Activation - AHR"
 )[rep4$module]
 rep4$label <- factor(rep4$label, levels = c("Activation - AHR", "Activation", "AHR core"))
-p4d <- ggplot(rep4, aes(x = hedges_g, y = label, fill = hedges_g)) +
+p4d <- ggplot(rep4, aes(x = mean_difference_dkd_minus_control, y = label, fill = hedges_g)) +
   geom_col(width = 0.58, colour = "black", linewidth = 0.25) +
+  geom_errorbar(aes(xmin = welch_ci95_low, xmax = welch_ci95_high), orientation = "y", width = 0.16, colour = "black", linewidth = 0.55) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
-  scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0) +
+  geom_text(aes(label = sprintf("g=%.2f", hedges_g)), family = "Times New Roman", size = 2.7, nudge_x = 0.07, nudge_y = 0.28) +
+  scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0, limits = c(-0.2, 0.9)) +
   labs(
-    x = "Hedges' g (DKD minus control)",
+    x = "Mean difference (DKD minus control; Welch 95% CI)",
     y = NULL,
     title = "GSE209781 independent endothelial replication (3 vs 3)"
   ) +
@@ -300,7 +328,12 @@ p5d <- ggplot(decision, aes(x = "Evidence status", y = node, fill = fill)) +
   geom_text(aes(label = paste(status, evidence, sep = "\n")), family = "Times New Roman", colour = "black", size = 2.8, lineheight = 0.95) +
   scale_fill_identity() +
   labs(x = NULL, y = NULL, title = "Candidate decision") +
-  theme_pub
+  theme_pub +
+  theme(
+    axis.line.x = element_blank(),
+    axis.ticks.x = element_blank(),
+    axis.text.x = element_blank()
+  )
 
 p5 <- ((p5a | p5b) / (p5c | p5d)) + plot_layout(heights = c(1, 1)) + plot_annotation(tag_levels = "A")
 ggsave(file.path(outdir, "Figure5_candidate_node_validation_R.png"), p5, width = 10.0, height = 7.0, dpi = 300, bg = "white")
