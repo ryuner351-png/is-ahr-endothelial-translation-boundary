@@ -37,7 +37,7 @@ boxes <- data.frame(
     "Gate 1: perturbation-only freeze\nM0 AHR core | M1 activation",
     "Heart-failure arm\nGSE116250 + GSE57338",
     "Kidney arm\nGSE195460 endothelial snRNA",
-    "Gate 2: original positive hypothesis failed\nPost-development: DCM validation\nspecificity and direction failed",
+    "Gate 2: original positive hypothesis failed\nGSE55296 + GSE161472 post-development validation\nspecificity and direction failed",
     "Independent kidney contexts\nGSE209781 endothelium + GSE273763 bulk",
     "External human endothelial checks\nAHR ligands | NFKB1 | HIF1A | ARNT",
     "Translational boundary\ncontext-dependent submodule structure"
@@ -45,7 +45,7 @@ boxes <- data.frame(
   fill = c("#D9E8F5", "#D9E8F5", "#E2EED8", "#E9E1F4", "#F5DFDD", "#E9E1F4", "#F3E5D8", "#DDECEF")
 )
 arrows <- data.frame(
-  x = c(4.0, 6.0, 6.5, 2.5, 6.5, 2.5, 6.5, 4.6, 4.6),
+  x = c(4.0, 6.5, 6.5, 2.5, 6.5, 2.5, 6.5, 4.6, 4.6),
   y = c(9.25, 8.7, 8.7, 6.3, 6.3, 3.8, 3.8, 1.8, 1.8),
   xend = c(5.0, 2.5, 6.5, 2.5, 6.5, 3.4, 5.8, 4.6, 4.6),
   yend = c(9.25, 7.6, 7.6, 5.2, 5.2, 3.0, 3.0, 1.2, 1.2)
@@ -78,13 +78,14 @@ p2a <- ggplot(markers, aes(x = log2FC, y = gene, fill = module_label)) +
   geom_vline(xintercept = 0.5, linetype = 2, colour = "black", linewidth = 0.35) +
   scale_fill_manual(values = c("M0 AHR core" = "#5C84B2", "M1 activation" = "#D58A84")) +
   labs(x = expression(IS~vs~KCl~log[2]~fold~change), y = NULL, fill = "Frozen module", title = "Primary perturbation effect") +
-  theme_pub + theme(legend.position = "bottom")
+  theme_pub + theme(legend.position = "bottom", axis.text.y = element_text(face = "italic"))
 p2b <- ggplot(markers, aes(x = log2FC, y = no_quantile_log2FC, shape = module_label, fill = module_label)) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, linewidth = 0.35) +
   geom_point(size = 2.8, colour = "black", stroke = 0.5) +
   geom_label_repel(
     aes(label = gene),
     family = "Times New Roman",
+    fontface = "italic",
     size = 2.4,
     colour = "black",
     fill = "white",
@@ -161,14 +162,24 @@ heat2 <- data.frame(
   d = val_m0$cohen_d
 )
 heat_all <- rbind(heat[, c("label", "d")], heat2)
-heat_all$label <- factor(heat_all$label, levels = rev(heat_all$label))
+heat_order <- c(
+  "GSE57338 DCM vs NF",
+  "GSE57338 ICM vs NF",
+  "GSE116250 DCM vs NF",
+  "GSE116250 ICM vs NF",
+  "GSE55296 DCM vs control",
+  "GSE55296 ICM vs control",
+  "GSE55296 DCM vs ICM",
+  "GSE161472 HFrEF vs NF"
+)
+heat_all$label <- factor(heat_all$label, levels = rev(heat_order))
 heat_all$text_colour <- ifelse(heat_all$d > 0.7, "black", ifelse(heat_all$d < -1.2, "white", "black"))
 p3b <- ggplot(heat_all, aes(x = "M0 AHR core", y = label, fill = d)) +
   geom_tile(colour = "white", linewidth = 0.8) +
   geom_text(aes(label = sprintf("%.2f", d), colour = text_colour), family = "Times New Roman", size = 3.0) +
   scale_colour_identity() +
   scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0, limits = c(-2, 1)) +
-  labs(x = "M0 (AHR core) module", y = NULL, fill = "Cohen's d", title = "Effect-direction map") +
+  labs(x = NULL, y = NULL, fill = "Cohen's d", title = "Effect-direction map") +
   theme_pub + theme(axis.text.x = element_text(angle = 0, hjust = 0.5))
 p3 <- (p3a | p3b) + plot_layout(widths = c(0.9, 1.4)) + plot_annotation(tag_levels = "A")
 ggsave(file.path(outdir, "Figure3_heart_effects_R.png"), p3, width = 9.2, height = 4.9, dpi = 300, bg = "white")
@@ -190,7 +201,6 @@ endo$ci_high <- endo_ci[, 2]
 p4a <- ggplot(endo, aes(x = cohen_d, y = label)) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
   geom_errorbar(aes(xmin = ci_low, xmax = ci_high), orientation = "y", width = 0.18, colour = "black", linewidth = 0.45) +
-  geom_segment(aes(x = 0, xend = cohen_d, y = label, yend = label), colour = "grey45", linewidth = 0.8) +
   geom_point(size = 3.0, shape = 21, fill = "black", colour = "black") +
   labs(x = "Cohen's d (DKD minus control)", y = NULL, title = "Endothelial donor pseudobulk") +
   theme_pub
@@ -257,8 +267,9 @@ p4d <- ggplot(rep4, aes(x = mean_difference_dkd_minus_control, y = label, fill =
   geom_col(width = 0.58, colour = "black", linewidth = 0.25) +
   geom_errorbar(aes(xmin = welch_ci95_low, xmax = welch_ci95_high), orientation = "y", width = 0.16, colour = "black", linewidth = 0.55) +
   geom_vline(xintercept = 0, colour = "black", linewidth = 0.4) +
-  geom_text(aes(label = sprintf("g=%.2f", hedges_g)), family = "Times New Roman", size = 2.7, nudge_x = 0.07, nudge_y = 0.28) +
+  geom_text(aes(x = 3.35, label = sprintf("g=%.2f", hedges_g)), family = "Times New Roman", size = 2.7) +
   scale_fill_gradient2(low = "#315B8A", mid = "white", high = "#B24A45", midpoint = 0, limits = c(-0.2, 0.9)) +
+  scale_x_continuous(limits = c(-1.9, 3.9), breaks = c(-1.5, -1, 0, 1, 2, 3)) +
   labs(
     x = "Mean difference (DKD minus control; Welch 95% CI)",
     y = NULL,
